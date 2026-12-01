@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:27:19.798935+00:00",
+  "updated_at": "2026-12-01T15:21:37.520638+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -20,8 +20,8 @@
     12
   ],
   "total_games": 179,
-  "completed_games": 178,
-  "hinge_games_count": 121,
+  "completed_games": 179,
+  "hinge_games_count": 122,
   "games": [
     {
       "event_id": "401873079",
@@ -7083,6 +7083,468 @@
           "home_wp": 0.0981,
           "delta_wp": -0.0537,
           "label": "F.Mendoza kneels to LV 39 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873094",
+      "week": 12,
+      "season_type": "REG",
+      "name": "Carolina Panthers at Tampa Bay Buccaneers",
+      "short_name": "CAR @ TB",
+      "date": "2026-12-01T01:15Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "27",
+        "abbreviation": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "score": 20,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+      },
+      "away_team": {
+        "id": "29",
+        "abbreviation": "CAR",
+        "name": "Carolina Panthers",
+        "score": 38,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+      },
+      "win_probability": {
+        "home_wp": 0.0,
+        "away_wp": 1.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873094",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018730942292",
+          "qtr": 3,
+          "clock": "14:45",
+          "description": "B.Irving right guard for 69 yards, TOUCHDOWN. C.McLaughlin extra point is GOOD, Center-E.Deckers, Holder-R.Dixon.",
+          "home_wp_before": 0.3392,
+          "home_wp_after": 0.5133,
+          "delta_wp": 0.1741,
+          "abs_delta_wp": 0.1741,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094",
+          "play_label": "Bucky Irving TD (69 yds)",
+          "video_query": "Bucky Irving 69 yard touchdown run Panthers Buccaneers",
+          "video_query_v2": "Bucky Irving 69 yard touchdown run Panthers Buccaneers",
+          "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/3ae06138-3854-4ce3-b529-e77af59688fe/3ae06138-3854-4ce3-b529-e77af59688fe.mp4",
+          "video_source": "ESPN Video Oficial",
+          "video_title": "Bucky Irving takes it 69 yards to the house for a Bucs TD",
+          "has_direct_video": true,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Bucky+Irving+69+yard+touchdown+run+Panthers+Buccaneers&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Bucky+Irving+69+yard+touchdown+run+Panthers+Buccaneers&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018730942292",
+        "qtr": 3,
+        "clock": "14:45",
+        "description": "B.Irving right guard for 69 yards, TOUCHDOWN. C.McLaughlin extra point is GOOD, Center-E.Deckers, Holder-R.Dixon.",
+        "home_wp_before": 0.3392,
+        "home_wp_after": 0.5133,
+        "delta_wp": 0.1741,
+        "abs_delta_wp": 0.1741,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094",
+        "play_label": "Bucky Irving TD (69 yds)",
+        "video_query": "Bucky Irving 69 yard touchdown run Panthers Buccaneers",
+        "video_query_v2": "Bucky Irving 69 yard touchdown run Panthers Buccaneers",
+        "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/3ae06138-3854-4ce3-b529-e77af59688fe/3ae06138-3854-4ce3-b529-e77af59688fe.mp4",
+        "video_source": "ESPN Video Oficial",
+        "video_title": "Bucky Irving takes it 69 yards to the house for a Bucs TD",
+        "has_direct_video": true,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Bucky+Irving+69+yard+touchdown+run+Panthers+Buccaneers&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Bucky+Irving+69+yard+touchdown+run+Panthers+Buccaneers&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187309440",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.6591,
+          "delta_wp": -0.0195,
+          "label": "C.McLaughlin kicks 61 yards from TB 35 to CAR 4. A.Tyus to CAR 28 for 24 yards (J.Trotter)",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873094186",
+          "qtr": 1,
+          "clock": "12:50",
+          "home_wp": 0.6849,
+          "delta_wp": 0.0094,
+          "label": "B.Irving up the middle to TB 22 for 5 yards (T.Moehrig).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873094333",
+          "qtr": 1,
+          "clock": "9:19",
+          "home_wp": 0.6461,
+          "delta_wp": -0.0486,
+          "label": "C.McLaughlin 50 yard field goal is No Good, Wide Left, Center-E.Deckers, Holder-R.Dixon.",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873094462",
+          "qtr": 1,
+          "clock": "7:02",
+          "home_wp": 0.5718,
+          "delta_wp": -0.0533,
+          "label": "(Shotgun) B.Young pass short middle to D.Waller to TB 23 for 14 yards (J.Parrish).",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873094608",
+          "qtr": 1,
+          "clock": "4:19",
+          "home_wp": 0.5507,
+          "delta_wp": 0.0112,
+          "label": "(Shotgun) C.Hubbard right guard to TB 7 for no gain (Y.Diaby).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873094730",
+          "qtr": 1,
+          "clock": "2:11",
+          "home_wp": 0.5665,
+          "delta_wp": -0.048,
+          "label": "B.Mayfield sacked at TB 26 for -8 yards (J.Phillips).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873094875",
+          "qtr": 1,
+          "clock": "0:02",
+          "home_wp": 0.5253,
+          "delta_wp": -0.0294,
+          "label": "(No Huddle, Shotgun) PENALTY on TB-E.Simmons, Encroachment, 5 yards, enforced at CAR 35 - ",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873094963",
+          "qtr": 2,
+          "clock": "13:46",
+          "home_wp": 0.5349,
+          "delta_wp": -0.0163,
+          "label": "(Shotgun) C.Hubbard up the middle to CAR 49 for 6 yards (J.Trotter).",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873094985",
+          "qtr": 2,
+          "clock": "13:09",
+          "home_wp": 0.4153,
+          "delta_wp": -0.1196,
+          "label": "(Shotgun) C.Hubbard right guard to TB 3 for 48 yards (K.Scott).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018730941030",
+          "qtr": 2,
+          "clock": "12:35",
+          "home_wp": 0.3827,
+          "delta_wp": 0.0,
+          "label": "PENALTY on CAR-R.Hunt, False Start, 5 yards, enforced at TB 15 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018730941162",
+          "qtr": 2,
+          "clock": "10:57",
+          "home_wp": 0.4026,
+          "delta_wp": -0.0232,
+          "label": "(Shotgun) B.Mayfield scrambles up the middle to CAR 28 for 2 yards (Z.Wheatley; D.Brown).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018730941309",
+          "qtr": 2,
+          "clock": "9:20",
+          "home_wp": 0.3676,
+          "delta_wp": 0.03,
+          "label": "(Shotgun) B.Young pass incomplete deep middle to D.Waller (K.Scott).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018730941451",
+          "qtr": 2,
+          "clock": "7:25",
+          "home_wp": 0.3037,
+          "delta_wp": -0.0307,
+          "label": "(Shotgun) B.Mayfield sacked at TB 17 for -5 yards (P.Umanmielen).",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018730941587",
+          "qtr": 2,
+          "clock": "4:35",
+          "home_wp": 0.2734,
+          "delta_wp": -0.0422,
+          "label": "B.Young pass deep left to J.Coker to TB 46 for 29 yards (I.Melifonwu).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018730941760",
+          "qtr": 2,
+          "clock": "1:57",
+          "home_wp": 0.1464,
+          "delta_wp": -0.0014,
+          "label": "R.Fitzgerald kicks 64 yards from CAR 35 to TB 1. S.Tucker to TB 22 for 21 yards (B.Tremayn",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018730941927",
+          "qtr": 2,
+          "clock": "1:04",
+          "home_wp": 0.1303,
+          "delta_wp": -0.0216,
+          "label": "(Shotgun) B.Mayfield sacked at CAR 46 for -6 yards (T.Dodson).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018730942089",
+          "qtr": 2,
+          "clock": "0:28",
+          "home_wp": 0.2055,
+          "delta_wp": 0.0116,
+          "label": "(Shotgun) B.Mayfield pass short left to E.Egbuka to CAR 8 for 7 yards (W.Lee).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018730942269",
+          "qtr": 3,
+          "clock": "15:00",
+          "home_wp": 0.3392,
+          "delta_wp": 0.0422,
+          "label": "R.Fitzgerald kicks 62 yards from CAR 35 to TB 3. S.Tucker to TB 31 for 28 yards (A.Tyus; N",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018730942292",
+          "qtr": 3,
+          "clock": "14:45",
+          "home_wp": 0.5133,
+          "delta_wp": 0.1741,
+          "label": "Bucky Irving TD (69 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 20,
+          "play_id": "4018730942398",
+          "qtr": 3,
+          "clock": "13:58",
+          "home_wp": 0.5266,
+          "delta_wp": -0.018,
+          "label": "(Shotgun) B.Young pass short left to J.Coker to CAR 37 for 11 yards (R.Bain) [Y.Diaby].PEN",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018730942434",
+          "qtr": 3,
+          "clock": "13:33",
+          "home_wp": 0.4102,
+          "delta_wp": -0.1164,
+          "label": "(Shotgun) B.Young pass deep right to J.Coker to TB 24 for 45 yards (Z.McCollum).",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018730942459",
+          "qtr": 3,
+          "clock": "12:52",
+          "home_wp": 0.4469,
+          "delta_wp": 0.0367,
+          "label": "(No Huddle) C.Hubbard up the middle to TB 19 for 5 yards (A.Anzalone).PENALTY on CAR, Ille",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018730942567",
+          "qtr": 3,
+          "clock": "10:35",
+          "home_wp": 0.4361,
+          "delta_wp": 0.0684,
+          "label": "(Shotgun) C.Hubbard right tackle to TB 5 for 2 yards (A.Anzalone; C.Kancey).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018730942589",
+          "qtr": 3,
+          "clock": "9:37",
+          "home_wp": 0.325,
+          "delta_wp": -0.1111,
+          "label": "C.Bullock and S.Forsythe reported in as eligible.  C.Hubbard right guard to TB 3 for 2 yar",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018730942615",
+          "qtr": 3,
+          "clock": "8:50",
+          "home_wp": 0.3251,
+          "delta_wp": 0.0001,
+          "label": "T.Etienne up the middle to TB 2 for 1 yard (V.Vea; T.Smith).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018730942751",
+          "qtr": 3,
+          "clock": "6:38",
+          "home_wp": 0.1803,
+          "delta_wp": -0.0922,
+          "label": "B.Mayfield pass deep left intended for C.Godwin INTERCEPTED by Z.Wheatley at CAR 39. Z.Whe",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018730942935",
+          "qtr": 3,
+          "clock": "3:54",
+          "home_wp": 0.0667,
+          "delta_wp": -0.0011,
+          "label": "Official Timeout at 03:54.",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018730943067",
+          "qtr": 3,
+          "clock": "3:01",
+          "home_wp": 0.1041,
+          "delta_wp": 0.0626,
+          "label": "R.Dixon punts 44 yards to CAR 32, Center-E.Deckers. T.Etienne MUFFS catch, RECOVERED by TB",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018730943214",
+          "qtr": 3,
+          "clock": "0:41",
+          "home_wp": 0.1168,
+          "delta_wp": -0.0151,
+          "label": "(No Huddle) B.Irving left tackle to CAR 8 for 3 yards (T.Wharton; W.Lee).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018730943383",
+          "qtr": 4,
+          "clock": "14:03",
+          "home_wp": 0.077,
+          "delta_wp": 0.018,
+          "label": "T.Etienne right guard to TB 14 for -4 yards (J.Trotter).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018730943539",
+          "qtr": 4,
+          "clock": "12:32",
+          "home_wp": 0.016,
+          "delta_wp": -0.0113,
+          "label": "(Shotgun) B.Mayfield sacked at TB 26 for -9 yards (T.Wharton).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018730943694",
+          "qtr": 4,
+          "clock": "10:20",
+          "home_wp": 0.0464,
+          "delta_wp": 0.0164,
+          "label": "(No Huddle, Shotgun) B.Mayfield pass short right to T.Johnson to CAR 18 for 23 yards (Z.Wh",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018730943838",
+          "qtr": 4,
+          "clock": "7:51",
+          "home_wp": 0.0027,
+          "delta_wp": -0.0028,
+          "label": "B.Young pass short right to M.Evans ran ob at CAR 32 for 7 yards (Z.McCollum).",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018730943959",
+          "qtr": 4,
+          "clock": "4:36",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) B.Mayfield pass short right to C.Otton to TB 11 for 6 yards (W.Lee). FUMBLES (W.",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018730944136",
+          "qtr": 4,
+          "clock": "2:48",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) B.Mayfield pass incomplete short left to B.Sharp.",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018730944294",
+          "qtr": 4,
+          "clock": "1:14",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) B.Mayfield pass incomplete deep right to E.Egbuka.",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018730944410",
+          "qtr": 4,
+          "clock": "0:03",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) B.Mayfield pass short middle to S.Tucker to CAR 16 for 9 yards (B.Mar",
           "is_critical": false
         }
       ]
@@ -60902,66 +61364,6 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873094",
-      "week": 12,
-      "season_type": "REG",
-      "name": "Carolina Panthers at Tampa Bay Buccaneers",
-      "short_name": "CAR @ TB",
-      "date": "2026-12-01T01:15Z",
-      "status": {
-        "state": "pre",
-        "detail": "11/30 - 8:15 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "27",
-        "abbreviation": "TB",
-        "name": "Tampa Bay Buccaneers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-      },
-      "away_team": {
-        "id": "29",
-        "abbreviation": "CAR",
-        "name": "Carolina Panthers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873094/panthers-buccaneers",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873094",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873094"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
           "is_critical": false
         }
       ]
