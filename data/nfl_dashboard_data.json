@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05 05:50 ART",
-  "updated_iso": "2026-12-05T05:50:39.649448-03:00",
+  "updated_at": "2026-12-05 14:48 ART",
+  "updated_iso": "2026-12-05T14:48:13.021234-03:00",
   "season": 2026,
   "current_week": 13,
   "available_weeks": [
@@ -25,7 +25,7 @@
   ],
   "has_live_games": false,
   "model_learning": {
-    "updated_at": "2026-12-05 05:50 ART",
+    "updated_at": "2026-12-05 14:48 ART",
     "active_model_version": "v3.0-self-learning-bayesian",
     "last_completed_week": 13,
     "completed_games_audited": 179,
@@ -3138,8 +3138,8 @@
             "status_code": "IR",
             "default_weight": 1.0,
             "injury_type": "Knee - ACL",
-            "report_date": "2026-12-01",
-            "comment": "The Browns placed Watson (knee) on injured reserve Tuesday.",
+            "report_date": "2026-12-05",
+            "comment": "Watson is expected to be sidelined for the entire 2027 season while recovering from multiple knee surgeries, Tom Pelissero of Netflix reports.",
             "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/3122840.png",
             "games_played": 10,
             "team_games": 11,
@@ -5050,8 +5050,8 @@
             "status_code": "Q",
             "default_weight": 0.35,
             "injury_type": "Hamstring",
-            "report_date": "2026-12-04",
-            "comment": "[NFL.com: Full Participation in Practice] Harrison (hamstring) is listed as questionable for Sunday night's game against the Steelers.",
+            "report_date": "2026-12-05",
+            "comment": "[NFL.com: Full Participation in Practice] Harrison (hamstring) is questionable for Sunday's game against the Steelers but is expected to play, Aaron Wilson of KPRC 2 Houston reports.",
             "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/4432708.png",
             "games_played": 8,
             "team_games": 11,
@@ -17206,34 +17206,6 @@
       }
     },
     {
-      "id": "00-0032378",
-      "name": "DeForest Buckner",
-      "pos": "DT",
-      "team": "SF",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sracvriikwkhdfa47cdn",
-      "games": 11,
-      "primary_label": "Sacks / INTs",
-      "primary_val": "6.0 / 0",
-      "secondary_label": "QB Hits / TFL",
-      "secondary_val": "13 / 6",
-      "percentile": 95,
-      "metrics": {
-        "Sacks": 6.0,
-        "QB Hits": 13,
-        "Tackles For Loss": 6,
-        "Tackles Totales": 47,
-        "Tackles Solo": 19,
-        "Intercepciones": 0,
-        "Pases Defendidos": 3,
-        "Fumbles Forzados": 0
-      },
-      "links": {
-        "nfl": "https://www.nfl.com/players/deforest-buckner/stats/",
-        "ngs": "https://nextgenstats.nfl.com/",
-        "rbsdm": "https://rbsdm.com/stats/stats/"
-      }
-    },
-    {
       "id": "00-0039112",
       "name": "Lukas Van Ness",
       "pos": "LB",
@@ -17257,6 +17229,34 @@
       },
       "links": {
         "nfl": "https://www.nfl.com/players/lukas-van-ness/stats/",
+        "ngs": "https://nextgenstats.nfl.com/",
+        "rbsdm": "https://rbsdm.com/stats/stats/"
+      }
+    },
+    {
+      "id": "00-0032378",
+      "name": "DeForest Buckner",
+      "pos": "DT",
+      "team": "SF",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sracvriikwkhdfa47cdn",
+      "games": 11,
+      "primary_label": "Sacks / INTs",
+      "primary_val": "6.0 / 0",
+      "secondary_label": "QB Hits / TFL",
+      "secondary_val": "13 / 6",
+      "percentile": 95,
+      "metrics": {
+        "Sacks": 6.0,
+        "QB Hits": 13,
+        "Tackles For Loss": 6,
+        "Tackles Totales": 47,
+        "Tackles Solo": 19,
+        "Intercepciones": 0,
+        "Pases Defendidos": 3,
+        "Fumbles Forzados": 0
+      },
+      "links": {
+        "nfl": "https://www.nfl.com/players/deforest-buckner/stats/",
         "ngs": "https://nextgenstats.nfl.com/",
         "rbsdm": "https://rbsdm.com/stats/stats/"
       }
@@ -17738,34 +17738,6 @@
       }
     },
     {
-      "id": "00-0032762",
-      "name": "Chris Jones",
-      "pos": "DE",
-      "team": "KC",
-      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oxaqzhq5bvdoqfcvgy3g",
-      "games": 10,
-      "primary_label": "Sacks / INTs",
-      "primary_val": "5.5 / 0",
-      "secondary_label": "QB Hits / TFL",
-      "secondary_val": "11 / 5",
-      "percentile": 91,
-      "metrics": {
-        "Sacks": 5.5,
-        "QB Hits": 11,
-        "Tackles For Loss": 5,
-        "Tackles Totales": 25,
-        "Tackles Solo": 11,
-        "Intercepciones": 0,
-        "Pases Defendidos": 4,
-        "Fumbles Forzados": 0
-      },
-      "links": {
-        "nfl": "https://www.nfl.com/players/chris-jones/stats/",
-        "ngs": "https://nextgenstats.nfl.com/",
-        "rbsdm": "https://rbsdm.com/stats/stats/"
-      }
-    },
-    {
       "id": "00-0033131",
       "name": "Maliek Collins",
       "pos": "DT",
@@ -17789,6 +17761,34 @@
       },
       "links": {
         "nfl": "https://www.nfl.com/players/maliek-collins/stats/",
+        "ngs": "https://nextgenstats.nfl.com/",
+        "rbsdm": "https://rbsdm.com/stats/stats/"
+      }
+    },
+    {
+      "id": "00-0032762",
+      "name": "Chris Jones",
+      "pos": "DE",
+      "team": "KC",
+      "headshot": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oxaqzhq5bvdoqfcvgy3g",
+      "games": 10,
+      "primary_label": "Sacks / INTs",
+      "primary_val": "5.5 / 0",
+      "secondary_label": "QB Hits / TFL",
+      "secondary_val": "11 / 5",
+      "percentile": 91,
+      "metrics": {
+        "Sacks": 5.5,
+        "QB Hits": 11,
+        "Tackles For Loss": 5,
+        "Tackles Totales": 25,
+        "Tackles Solo": 11,
+        "Intercepciones": 0,
+        "Pases Defendidos": 4,
+        "Fumbles Forzados": 0
+      },
+      "links": {
+        "nfl": "https://www.nfl.com/players/chris-jones/stats/",
         "ngs": "https://nextgenstats.nfl.com/",
         "rbsdm": "https://rbsdm.com/stats/stats/"
       }
@@ -30352,7 +30352,7 @@
       "home_record": "1-10",
       "spread": "WAS -3.5",
       "spread_line_aw": 3.5,
-      "over_under": 43.5,
+      "over_under": 42.5,
       "venue": "Nissan Stadium",
       "away_rest": 7,
       "home_rest": 7,
@@ -30584,7 +30584,7 @@
       "home_record": "7-4",
       "spread": "HOU -1.5",
       "spread_line_aw": 1.5,
-      "over_under": 37.5,
+      "over_under": 36.5,
       "venue": "Acrisure Stadium",
       "away_rest": 7,
       "home_rest": 9,
@@ -30613,7 +30613,7 @@
       "home_record": "6-5",
       "spread": "SEA -6.5",
       "spread_line_aw": -6.5,
-      "over_under": 51.5,
+      "over_under": 52.5,
       "venue": "Lumen Field",
       "away_rest": 11,
       "home_rest": 8,
@@ -32919,7 +32919,19 @@
   ],
   "news": [
     {
-      "id": "news-5",
+      "id": "news-3",
+      "title": "NFL Network; Jaguars, Jessie Bates agree to three-year, $66 million extension NFLN: Jaguars, Bates agree to 3-year, $66M extension",
+      "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
+      "url": "https://www.nfl.com/news/nfl-network-jaguars-s-jessie-bates-agree-to-three-year-66-million-contract-extension",
+      "source": "NFL.com News",
+      "source_home": "https://www.nfl.com/news/",
+      "published": "Hoy",
+      "impact_score": 99,
+      "category": "💰 Impacto Salarial (Cap / Contrato)",
+      "team": "JAX"
+    },
+    {
+      "id": "news-6",
       "title": "Rams DE Myles Garrett week to week with hamstring strain after loss to Chiefs Rams’ Myles Garrett week to week with hamstring injury",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/rams-de-myles-garrett-week-to-week-with-hamstring-strain-after-loss-to-chiefs",
@@ -32931,7 +32943,7 @@
       "team": "KC"
     },
     {
-      "id": "news-8",
+      "id": "news-9",
       "title": "Falcons QB Penix Jr. (back) undergoing MRI, questionable to play Sunday vs. Lions ATL’s Penix (back) undergoing MRI, questionable for Sun.",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-back-undergoing-mri-questionable-to-play-sunday-vs-lions",
@@ -32943,7 +32955,43 @@
       "team": "ATL"
     },
     {
-      "id": "news-25",
+      "id": "news-13",
+      "title": "Jaguars sign safety Jessie Bates to 3-year, $66M extension",
+      "summary": "The Jaguars have signed safety Jessie Bates III to a three-year contract extension worth $66 million, Bates' agent told ESPN's Adam Schefter.",
+      "url": "https://www.espn.com/nfl/story/_/id/50692102/jaguars-sign-safety-jessie-bates-3-year-66m-extension",
+      "source": "ESPN NFL",
+      "source_home": "https://www.espn.com/nfl/",
+      "published": "2026-12-05T16:32",
+      "impact_score": 99,
+      "category": "💰 Impacto Salarial (Cap / Contrato)",
+      "team": "JAX"
+    },
+    {
+      "id": "news-17",
+      "title": "Brock Purdy's ankle better as 49ers list QB as questionable for personal reasons",
+      "summary": "49ers coach Kyle Shanahan says Brock Purdy is \"good to go\" following an ankle injury, though the 49ers have listed the quarterback as questionable for personal reasons.",
+      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
+      "source": "ESPN NFL",
+      "source_home": "https://www.espn.com/nfl/",
+      "published": "2026-12-05T12:56",
+      "impact_score": 99,
+      "category": "🚨 Lesión Clave / Parte Médico",
+      "team": "SF"
+    },
+    {
+      "id": "news-18",
+      "title": "Jaguars, Jessie Bates agree to three-year contract extension",
+      "summary": "When the Jaguars traded for safety Jessie Bates last month, he was in the final year of his contract.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-jessie-bates-agree-to-three-year-contract-extension",
+      "source": "ProFootballTalk (PFT)",
+      "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
+      "published": "Sat, 05 Dec 2026 10:24:03 -0500",
+      "impact_score": 99,
+      "category": "💰 Impacto Salarial (Cap / Contrato)",
+      "team": "JAX"
+    },
+    {
+      "id": "news-21",
       "title": "49ers QB Brock Purdy questionable to return vs. Giants with wife expecting second child",
       "summary": "Brock Purdy missed last week's game with an ankle injury but remains one of the leading contenders for the NFL's MVP award.",
       "url": "https://www.nytimes.com/athletic/7837226/2026/12/04/brock-purdy-49ers-quarterback-giants-mac-jones/",
@@ -32955,19 +33003,7 @@
       "team": "NYG"
     },
     {
-      "id": "news-27",
-      "title": "Matthew Stafford",
-      "summary": "This is a relief. After yesterday’s game, Rams coach Sean McVay said Stafford would likely undergo imaging on his throwing shoulder. Apparently, imaging was deemed unnecessary. Next week’s injury report could reveal new info, but for now, i",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news",
-      "source": "NBC Sports Rotoworld",
-      "source_home": "https://www.nbcsports.com/fantasy/football/player-news",
-      "published": "Última hora",
-      "impact_score": 99,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "LA"
-    },
-    {
-      "id": "news-26",
+      "id": "news-22",
       "title": "With Michael Penix Jr. questionable, Andy Dalton could start for Falcons vs. Lions",
       "summary": "Dalton, who joined the Falcons midseason, hasn't won a game as a starter since Week 3 of the 2024 season.",
       "url": "https://www.nytimes.com/athletic/7836977/2026/12/04/andy-dalton-falcons-quarterback-michael-penix-jr/",
@@ -32980,6 +33016,18 @@
     },
     {
       "id": "news-14",
+      "title": "Bengals' Joe Burrow navigates ankle injury like wily vet",
+      "summary": "Joe Burrow has dealt with enough injuries in his career to know when something is worth worrying about.",
+      "url": "https://www.espn.com/nfl/story/_/id/50686588/bengals-joe-burrow-navigates-ankle",
+      "source": "ESPN NFL",
+      "source_home": "https://www.espn.com/nfl/",
+      "published": "2026-12-05T11:00",
+      "impact_score": 78,
+      "category": "🚨 Lesión Clave / Parte Médico",
+      "team": "CIN"
+    },
+    {
+      "id": "news-16",
       "title": "Giants rule out Cam Skattebo vs. 49ers; Malik Nabers, Abdul Carter questionable",
       "summary": "The Giants have some real injury concerns entering Sunday's game against the 49ers, including running back Cam Skattebo being declared out and wide receiver Malik Nabers and outside linebacker Abdul Carter listed as questionable.",
       "url": "https://www.espn.com/nfl/story/_/id/50686885/giants-rule-cam-skattebo-49ers-game-malik-nabers-abdul-carter-questionable",
@@ -32991,67 +33039,7 @@
       "team": "NYG"
     },
     {
-      "id": "news-15",
-      "title": "49ers QB Brock Purdy (ankle) 'good to go' vs. Giants, says Kyle Shanahan",
-      "summary": "49ers head coach Kyle Shanahan says QB Brock Purdy is \"good to go\" against the Giants after missing last week's game with an ankle injury.",
-      "url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
-      "source": "ESPN NFL",
-      "source_home": "https://www.espn.com/nfl/",
-      "published": "2026-12-05T01:00",
-      "impact_score": 78,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "NYG"
-    },
-    {
-      "id": "news-17",
-      "title": "Bears rule out TE Colston Loveland; RT Wright questionable after practice injury",
-      "summary": "The Bears will be without tight end Colston Loveland and have listed right tackle Darnell Wright and cornerback Kyler Gordon as questionable against the Jaguars.",
-      "url": "https://www.espn.com/nfl/story/_/id/50686323/bears-te-loveland-rt-wright-cb-gordon-questionable",
-      "source": "ESPN NFL",
-      "source_home": "https://www.espn.com/nfl/",
-      "published": "2026-12-04T20:50",
-      "impact_score": 78,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "CHI"
-    },
-    {
-      "id": "news-19",
-      "title": "Sources: Seahawks QB Drew Lock to have elbow surgery, out for rest of 2026",
-      "summary": "Drew Lock is scheduled to undergo a season-ending elbow tendon repair next week, sources told ESPN and NFL Network, giving the quarterback a recovery time frame to throw before next season's OTAs.",
-      "url": "https://www.espn.com/nfl/story/_/id/50686168/sources-qb-drew-lock-elbow-surgery-season",
-      "source": "ESPN NFL",
-      "source_home": "https://www.espn.com/nfl/",
-      "published": "2026-12-04T20:14",
-      "impact_score": 78,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "SEA"
-    },
-    {
-      "id": "news-23",
-      "title": "Myles Garrett week-to-week with a hamstring strain",
-      "summary": "Garrett was injured in Thursday night's loss to the Chiefs.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
-      "source": "ProFootballTalk (PFT)",
-      "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
-      "published": "Fri, 04 Dec 2026 17:56:52 -0500",
-      "impact_score": 78,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "KC"
-    },
-    {
-      "id": "news-24",
-      "title": "49ers WR Mike Evans is questionable",
-      "summary": "The 49ers will have quarterback Brock Purdy (ankle) for Sunday's game against the Giants.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-wr-mike-evans-is-questionable",
-      "source": "ProFootballTalk (PFT)",
-      "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
-      "published": "Fri, 04 Dec 2026 17:02:45 -0500",
-      "impact_score": 78,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "NYG"
-    },
-    {
-      "id": "news-4",
+      "id": "news-5",
       "title": "Purdy (personal) questionable to play vs. Giants; wife is due soon with second child Purdy (personal) questionable to play Sunday vs. Giants",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
@@ -33075,6 +33063,30 @@
       "team": "NYG"
     },
     {
+      "id": "news-20",
+      "title": "Jaguars, Jessie Bates III agree to 3-year, $66 million extension",
+      "summary": "An extension was expected given the draft capital the Jaguars gave up for the three-time second-team All-Pro.",
+      "url": "https://www.nytimes.com/athletic/7838521/2026/12/05/jaguars-jessie-bates-contract-extension/",
+      "source": "The Athletic NFL",
+      "source_home": "https://www.nytimes.com/athletic/nfl/",
+      "published": "Sat, 05 Dec 2026 16:11:17 GMT",
+      "impact_score": 74,
+      "category": "💰 Impacto Salarial (Cap / Contrato)",
+      "team": "JAX"
+    },
+    {
+      "id": "news-23",
+      "title": "Christian Watson",
+      "summary": "Watson was limited in practice all week after suffering a concussion against the Rams in Week 12. He cleared concussion protocol and will play in Week 13’s matchup with the Saints. Now that he’s been cleared, Watson is a low-end WR1. - Nick",
+      "url": "https://www.nbcsports.com/fantasy/football/player-news",
+      "source": "NBC Sports Rotoworld",
+      "source_home": "https://www.nbcsports.com/fantasy/football/player-news",
+      "published": "Última hora",
+      "impact_score": 73,
+      "category": "🚨 Lesión Clave / Parte Médico",
+      "team": "LA"
+    },
+    {
       "id": "news-11",
       "title": "NFL Week 13 injury report: Player statuses for remaining games Week 13 injury report: Player statuses for all 14 games",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
@@ -33087,19 +33099,7 @@
       "team": ""
     },
     {
-      "id": "news-20",
-      "title": "Chip Kelly returns to Oregon, as the offensive coordinator",
-      "summary": "Fourteen years after he left to become the head coach of the Eagles, Chip Kelly is returning to Oregon.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chip-kelly-returns-to-oregon-as-the-offensive-coordinator",
-      "source": "ProFootballTalk (PFT)",
-      "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
-      "published": "Fri, 04 Dec 2026 21:08:22 -0500",
-      "impact_score": 50,
-      "category": "🔄 Trade / Movimiento de Roster",
-      "team": "PHI"
-    },
-    {
-      "id": "news-13",
+      "id": "news-15",
       "title": "Los Angeles Rams star Myles Garrett week-to-week with hamstring strain",
       "summary": "Outside linebacker Myles Garrett, 30, is week-to-week with a hamstring strain, a Los Angeles Rams spokesperson said Friday, a day after the veteran said he \"tweaked\" both of his hamstrings on separate plays in a loss to the Kansas City Chiefs.",
       "url": "https://www.espn.com/nfl/story/_/id/50687151/rams-star-myles-garrett-week-week-hamstring-strain",
@@ -33111,19 +33111,7 @@
       "team": "KC"
     },
     {
-      "id": "news-16",
-      "title": "Bengals' Taylor 'feels good' about QB Burrow, WR Higgins playing vs. Browns",
-      "summary": "Bengals QB Joe Burrow and WR Tee Higgins are listed as questionable, but coach Zac Taylor says he \"feels good\" about the pair's chances to play against the Browns.",
-      "url": "https://www.espn.com/nfl/story/_/id/50686423/bengals-taylor-feels-good-burrow-higgins-playing",
-      "source": "ESPN NFL",
-      "source_home": "https://www.espn.com/nfl/",
-      "published": "2026-12-04T21:01",
-      "impact_score": 48,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": "CIN"
-    },
-    {
-      "id": "news-3",
+      "id": "news-4",
       "title": "Wk 13 picks: JAX or CHI in interconference gem? Can plucky Giants upset 10-1 49ers? Week 13 picks: Jags-Bears winner? Can NYG upset SF?",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season",
@@ -33135,7 +33123,7 @@
       "team": "CHI"
     },
     {
-      "id": "news-7",
+      "id": "news-8",
       "title": "Justin Herbert practices again, trending toward playing Sunday for Chargers Justin Herbert practices again, trending toward playing Sunday for Chargers",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/justin-herbert-practices-again-trending-toward-playing-sunday-for-chargers",
@@ -33159,46 +33147,46 @@
       "team": "KC"
     },
     {
-      "id": "news-21",
-      "title": "Jim Mora sues Colorado State",
-      "summary": "Former Colorado State coach Jim Mora, fired this week for cause, has fired back.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
+      "id": "news-19",
+      "title": "49ers could finish this season with the best red zone touchdown rate ever",
+      "summary": "The 49ers have scored touchdowns on 81.8 percent of their red zone possessions, the highest rate on record.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
       "source": "ProFootballTalk (PFT)",
       "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
-      "published": "Fri, 04 Dec 2026 19:42:25 -0500",
-      "impact_score": 32,
-      "category": "🔄 Trade / Movimiento de Roster",
-      "team": ""
-    },
-    {
-      "id": "news-18",
-      "title": "Pat McAfee bummed out by Drew Lock's season-ending injury",
-      "summary": "Pat McAfee bummed out by Drew Lock's season-ending injury",
-      "url": "https://www.espn.com/video/clip/_/id/50686296/pat-mcafee-bummed-drew-lock-season-ending-injury",
-      "source": "ESPN NFL",
-      "source_home": "https://www.espn.com/nfl/",
-      "published": "2026-12-04T20:13",
-      "impact_score": 30,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": ""
-    },
-    {
-      "id": "news-22",
-      "title": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
-      "summary": "Purdy and his wife reportedly are expecting their second child.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
-      "source": "ProFootballTalk (PFT)",
-      "source_home": "https://www.nbcsports.com/nfl/profootballtalk",
-      "published": "Fri, 04 Dec 2026 19:10:12 -0500",
-      "impact_score": 30,
-      "category": "🚨 Lesión Clave / Parte Médico",
-      "team": ""
+      "published": "Sat, 05 Dec 2026 04:15:01 -0500",
+      "impact_score": 40,
+      "category": "📊 Impacto Táctico",
+      "team": "SF"
     },
     {
       "id": "news-1",
       "title": "Scout’s Notebook: Super Bowl LXI's five true contenders",
       "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
       "url": "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february",
+      "source": "NFL.com News",
+      "source_home": "https://www.nfl.com/news/",
+      "published": "Hoy",
+      "impact_score": 28,
+      "category": "📊 Impacto Táctico",
+      "team": ""
+    },
+    {
+      "id": "news-2",
+      "title": "Week 13 bold predictions: ANOTHER game-winning drive for the Iceman?",
+      "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
+      "url": "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push",
+      "source": "NFL.com News",
+      "source_home": "https://www.nfl.com/news/",
+      "published": "Hoy",
+      "impact_score": 28,
+      "category": "📊 Impacto Táctico",
+      "team": ""
+    },
+    {
+      "id": "news-7",
+      "title": "Fantasy sleepers: 10 sneaky-good lineup plays for Week 13 Fantasy sleepers: 10 sneaky-good lineup plays for Wk 13",
+      "summary": "Cobertura oficial y reportes de vestuario desde NFL.com News.",
+      "url": "https://www.nfl.com/news/nfl-week-13-fantasy-sleepers-qb-sam-darnold-wr-khalil-shakir-have-favorable-matchups",
       "source": "NFL.com News",
       "source_home": "https://www.nfl.com/news/",
       "published": "Hoy",
@@ -33419,7 +33407,7 @@
       "headline": "Evaluación Médica en Eagles: Saquon Barkley (#26, PHI) bajo observación",
       "body": "🚨 [Parte Médico NFL · Rotoworld] Saquon Barkley (#26, Philadelphia Eagles) es evaluado en la banca por el cuerpo médico tras molestias en el isquiotibial/espalda luego del duelo divisional ante Dallas.",
       "page_link": "https://genesisfinal.github.io/nfl-analytics-engine/#news",
-      "source_link": "https://www.nfl.com/news/rams-de-myles-garrett-week-to-week-with-hamstring-strain-after-loss-to-chiefs",
+      "source_link": "https://www.nfl.com/news/nfl-network-jaguars-s-jessie-bates-agree-to-three-year-66-million-contract-extension",
       "source_name": "NBC Sports Rotoworld",
       "illustration": "assets/clay/clay_w8_phi_was.jpg",
       "clay_prompt": "3D claymation (caricatura de plastilina) full-bleed widescreen 16:9 illustration extending to the edges with NO border or frame: Philadelphia Eagles star player in midnight green jersey with white numerals and black/silver trim with number 26 and metallic midnight green helmet with silver Eagles wings making an explosive play with ONE single brown leather football on the NFL stadium turf. Handcrafted plasticine clay texture, authentic NFL helmets and jersey numbers, natural two-arm anatomy, dramatic stadium floodlights, vibrant turf."
