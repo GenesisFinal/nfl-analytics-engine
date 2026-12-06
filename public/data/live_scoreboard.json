@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:19:07.080110+00:00",
+  "updated_at": "2026-12-06T21:05:26.930073+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -21,9 +21,3300 @@
     13
   ],
   "total_games": 193,
-  "completed_games": 180,
-  "hinge_games_count": 122,
+  "completed_games": 182,
+  "hinge_games_count": 126,
   "games": [
+    {
+      "event_id": "401873098",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Detroit Lions at Atlanta Falcons",
+      "short_name": "DET @ ATL",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "in",
+        "detail": "2:35 - 4th",
+        "period": 4,
+        "clock": "2:35",
+        "completed": false
+      },
+      "home_team": {
+        "id": "1",
+        "abbreviation": "ATL",
+        "name": "Atlanta Falcons",
+        "score": 12,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+      },
+      "away_team": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions",
+        "score": 20,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+      },
+      "win_probability": {
+        "home_wp": 0.0145,
+        "away_wp": 0.9855
+      },
+      "game_links": {
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873098",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873098",
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873098"
+      },
+      "critical_moments": [],
+      "hinge_play": {
+        "play_id": "4018730982383",
+        "qtr": 3,
+        "clock": "13:10",
+        "description": "A.Dalton pass deep right intended for Z.Branch INTERCEPTED by D.White (T.Williams) at DET 22. D.White to DET 31 for 9 yards (C.Woerner).",
+        "home_wp_before": 0.1996,
+        "home_wp_after": 0.1457,
+        "delta_wp": -0.0539,
+        "abs_delta_wp": 0.0539,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873098",
+        "play_label": "Devin White INT a Andy Dalton",
+        "video_query": "Devin White Andy Dalton interception Lions Falcons",
+        "video_query_v2": "Devin White Andy Dalton interception Lions Falcons",
+        "video_url": "https://www.youtube.com/results?search_query=Devin+White+Andy+Dalton+interception+Lions+Falcons&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Devin White INT a Andy Dalton (DET @ ATL Q3)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Devin+White+Andy+Dalton+interception+Lions+Falcons&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Devin+White+Andy+Dalton+interception+Lions+Falcons&f=video",
+        "exceeds_threshold": false
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187309840",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.1831,
+          "delta_wp": -0.0127,
+          "label": "J.Moody kicks 65 yards from ATL 35 to DET 0. D.Carter to DET 27 for 27 yards (Y.Abdullah; ",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873098163",
+          "qtr": 1,
+          "clock": "13:49",
+          "home_wp": 0.1914,
+          "delta_wp": -0.0128,
+          "label": "M.Penix sacked at ATL 18 for 0 yards (D.White).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873098254",
+          "qtr": 1,
+          "clock": "12:25",
+          "home_wp": 0.1882,
+          "delta_wp": 0.0098,
+          "label": "J.Gibbs left guard to DET 40 for 1 yard (Z.Harrison).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873098387",
+          "qtr": 1,
+          "clock": "9:13",
+          "home_wp": 0.117,
+          "delta_wp": -0.0452,
+          "label": "J.Goff pass deep middle to I.TeSlaa for 38 yards, TOUCHDOWN. J.Bates extra point is GOOD, ",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873098502",
+          "qtr": 1,
+          "clock": "7:52",
+          "home_wp": 0.1026,
+          "delta_wp": -0.0129,
+          "label": "(Shotgun) A.Dalton pass incomplete deep left to D.London.",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873098599",
+          "qtr": 1,
+          "clock": "7:04",
+          "home_wp": 0.1746,
+          "delta_wp": 0.0486,
+          "label": "(Shotgun) J.Goff sacked in End Zone for -7 yards, SAFETY (Z.Smith).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873098716",
+          "qtr": 1,
+          "clock": "6:06",
+          "home_wp": 0.1527,
+          "delta_wp": -0.0125,
+          "label": "B.Robinson left end to DET 48 for no gain (T.Lacy).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873098837",
+          "qtr": 1,
+          "clock": "3:21",
+          "home_wp": 0.141,
+          "delta_wp": 0.0158,
+          "label": "PENALTY on DET-L.Borom, False Start, 5 yards, enforced at DET 32 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873098957",
+          "qtr": 1,
+          "clock": "1:02",
+          "home_wp": 0.1242,
+          "delta_wp": 0.0131,
+          "label": "S.Vaki right guard to ATL 42 for no gain (B.Asamoah; C.Thomas).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018730981098",
+          "qtr": 2,
+          "clock": "14:05",
+          "home_wp": 0.1402,
+          "delta_wp": -0.0142,
+          "label": "Z.Branch right end to ATL 23 for -3 yards (C.Clark).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018730981196",
+          "qtr": 2,
+          "clock": "13:02",
+          "home_wp": 0.1309,
+          "delta_wp": -0.0025,
+          "label": "J.Goff pass short right to J.Gibbs pushed ob at DET 35 for 6 yards (X.Watts).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018730981324",
+          "qtr": 2,
+          "clock": "9:46",
+          "home_wp": 0.1562,
+          "delta_wp": 0.0023,
+          "label": "(Run formation) PENALTY on DET-C.Mahogany, False Start, 4 yards, enforced at DET 49 - No P",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018730981435",
+          "qtr": 2,
+          "clock": "8:46",
+          "home_wp": 0.1307,
+          "delta_wp": -0.0118,
+          "label": "(Shotgun) A.Dalton pass incomplete deep right to B.Robinson.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018730981544",
+          "qtr": 2,
+          "clock": "7:45",
+          "home_wp": 0.1558,
+          "delta_wp": 0.0196,
+          "label": "(Shotgun) J.Gibbs right tackle to DET 49 for 2 yards (X.Watts; J.Pearce).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018730981728",
+          "qtr": 2,
+          "clock": "6:10",
+          "home_wp": 0.1546,
+          "delta_wp": -0.0053,
+          "label": "(Shotgun) A.Dalton pass incomplete short left to B.Robinson.",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018730981844",
+          "qtr": 2,
+          "clock": "3:43",
+          "home_wp": 0.1296,
+          "delta_wp": -0.0195,
+          "label": "J.Gibbs right tackle to DET 43 for 19 yards (A.Terrell).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018730981986",
+          "qtr": 2,
+          "clock": "1:43",
+          "home_wp": 0.15,
+          "delta_wp": 0.0047,
+          "label": "(Shotgun) J.Goff pass incomplete deep right to S.LaPorta (D.Hellams).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018730982108",
+          "qtr": 2,
+          "clock": "0:34",
+          "home_wp": 0.1395,
+          "delta_wp": -0.0099,
+          "label": "J.Bailey punts 53 yards to DET 27, Center-L.McCullough. D.Carter ran ob at DET 34 for 7 ya",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018730982270",
+          "qtr": 3,
+          "clock": "15:00",
+          "home_wp": 0.1882,
+          "delta_wp": 0.0268,
+          "label": "J.Bates kicks 61 yards from DET 35 to ATL 4. K.Herbert to ATL 25 for 21 yards (S.Vaki; E.O",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018730982397",
+          "qtr": 3,
+          "clock": "12:56",
+          "home_wp": 0.1469,
+          "delta_wp": 0.0012,
+          "label": "Official Timeout at 12:56.",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018730982495",
+          "qtr": 3,
+          "clock": "12:07",
+          "home_wp": 0.1769,
+          "delta_wp": -0.0001,
+          "label": "Official Timeout at 12:07.",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018730982614",
+          "qtr": 3,
+          "clock": "9:40",
+          "home_wp": 0.2409,
+          "delta_wp": 0.0188,
+          "label": "A.Dalton pass short right to J.Miller to DET 31 for 8 yards (T.Nowaske).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018730982711",
+          "qtr": 3,
+          "clock": "7:23",
+          "home_wp": 0.2574,
+          "delta_wp": 0.0298,
+          "label": "(Shotgun) A.Dalton pass incomplete deep left to D.London.PENALTY on DET-A.Cisco, Defensive",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018730982842",
+          "qtr": 3,
+          "clock": "5:49",
+          "home_wp": 0.1708,
+          "delta_wp": 0.0001,
+          "label": "Official Timeout at 05:49.",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018730982962",
+          "qtr": 3,
+          "clock": "2:55",
+          "home_wp": 0.0981,
+          "delta_wp": 0.0072,
+          "label": "J.Gibbs left guard to ATL 14 for 2 yards (A.Terrell).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018730983097",
+          "qtr": 3,
+          "clock": "0:58",
+          "home_wp": 0.0499,
+          "delta_wp": -0.0052,
+          "label": "(No Huddle, Shotgun) A.Dalton pass incomplete short right to B.Robinson.",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018730983251",
+          "qtr": 4,
+          "clock": "14:21",
+          "home_wp": 0.0171,
+          "delta_wp": -0.006,
+          "label": "S.Vaki up the middle to ATL 14 for 13 yards (X.Watts).",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018730983352",
+          "qtr": 4,
+          "clock": "11:16",
+          "home_wp": 0.016,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 11:16.",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018730983469",
+          "qtr": 4,
+          "clock": "9:35",
+          "home_wp": 0.0097,
+          "delta_wp": -0.0088,
+          "label": "(Shotgun) A.Dalton pass short middle to K.Pitts to ATL 46 for 3 yards (B.Branch).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018730983604",
+          "qtr": 4,
+          "clock": "7:01",
+          "home_wp": 0.0378,
+          "delta_wp": -0.0057,
+          "label": "(No Huddle, Shotgun) A.Dalton pass incomplete short left to Z.Branch.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018730983721",
+          "qtr": 4,
+          "clock": "6:40",
+          "home_wp": 0.0437,
+          "delta_wp": -0.0266,
+          "label": "J.Goff pass short right to T.Conklin to DET 38 for 11 yards (B.Asamoah).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018730983836",
+          "qtr": 4,
+          "clock": "4:14",
+          "home_wp": 0.0455,
+          "delta_wp": -0.0139,
+          "label": "A.Dalton pass incomplete short left to B.Robinson.",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018730983966",
+          "qtr": 4,
+          "clock": "3:40",
+          "home_wp": 0.0059,
+          "delta_wp": 0.0018,
+          "label": "J.Bates 32 yard field goal is GOOD, Center-H.Hatten, Holder-J.Fox.",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018730984088",
+          "qtr": 4,
+          "clock": "3:06",
+          "home_wp": 0.0225,
+          "delta_wp": -0.0037,
+          "label": "(Shotgun) A.Dalton pass incomplete deep left to C.Blair (D.Reed).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018730984200",
+          "qtr": 4,
+          "clock": "2:35",
+          "home_wp": 0.0145,
+          "delta_wp": -0.0074,
+          "label": "(Shotgun) A.Dalton pass incomplete deep right to C.Blair.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873100",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Jacksonville Jaguars at Chicago Bears",
+      "short_name": "JAX @ CHI",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "in",
+        "detail": "2:16 - 4th",
+        "period": 4,
+        "clock": "2:16",
+        "completed": false
+      },
+      "home_team": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears",
+        "score": 27,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+      },
+      "away_team": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars",
+        "score": 9,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+      },
+      "win_probability": {
+        "home_wp": 0.999,
+        "away_wp": 0.001
+      },
+      "game_links": {
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873100",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873100",
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873100"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018731002159",
+          "qtr": 2,
+          "clock": "0:34",
+          "description": "(No Huddle, Shotgun) C.Williams pass deep right to R.Odunze for 49 yards, TOUCHDOWN. C.Santos extra point is GOOD, Center-S.Daly, Holder-T.Taylor.",
+          "home_wp_before": 0.2765,
+          "home_wp_after": 0.4235,
+          "delta_wp": 0.147,
+          "abs_delta_wp": 0.147,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873100",
+          "play_label": "Caleb Williams a Rome Odunze TD (49 yds)",
+          "video_query": "Caleb Williams Rome Odunze 49 yard touchdown Jaguars Bears",
+          "video_query_v2": "Caleb Williams Rome Odunze 49 yard touchdown Jaguars Bears",
+          "video_url": "https://www.youtube.com/results?search_query=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Caleb Williams a Rome Odunze TD (49 yds) (JAX @ CHI Q2)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&f=video"
+        },
+        {
+          "play_id": "4018731002676",
+          "qtr": 3,
+          "clock": "13:59",
+          "description": "T.Lawrence pass short right intended for J.Cameron INTERCEPTED by C.Phillips (A.Booker) at JAX 47. C.Phillips to JAX 32 for 15 yards (T.Lawrence).",
+          "home_wp_before": 0.4789,
+          "home_wp_after": 0.6171,
+          "delta_wp": 0.1382,
+          "abs_delta_wp": 0.1382,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873100",
+          "play_label": "Clark Phillips III INT a Trevor Lawrence",
+          "video_query": "Clark Phillips III Trevor Lawrence interception Jaguars Bears",
+          "video_query_v2": "Clark Phillips III Trevor Lawrence interception Jaguars Bears",
+          "video_url": "https://www.youtube.com/results?search_query=Clark+Phillips+III+Trevor+Lawrence+interception+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Clark Phillips III INT a Trevor Lawrence (JAX @ CHI Q3)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Clark+Phillips+III+Trevor+Lawrence+interception+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Clark+Phillips+III+Trevor+Lawrence+interception+Jaguars+Bears&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018731002159",
+        "qtr": 2,
+        "clock": "0:34",
+        "description": "(No Huddle, Shotgun) C.Williams pass deep right to R.Odunze for 49 yards, TOUCHDOWN. C.Santos extra point is GOOD, Center-S.Daly, Holder-T.Taylor.",
+        "home_wp_before": 0.2765,
+        "home_wp_after": 0.4235,
+        "delta_wp": 0.147,
+        "abs_delta_wp": 0.147,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873100",
+        "play_label": "Caleb Williams a Rome Odunze TD (49 yds)",
+        "video_query": "Caleb Williams Rome Odunze 49 yard touchdown Jaguars Bears",
+        "video_query_v2": "Caleb Williams Rome Odunze 49 yard touchdown Jaguars Bears",
+        "video_url": "https://www.youtube.com/results?search_query=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Caleb Williams a Rome Odunze TD (49 yds) (JAX @ CHI Q2)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Caleb+Williams+Rome+Odunze+49+yard+touchdown+Jaguars+Bears&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187310040",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.4653,
+          "delta_wp": -0.022,
+          "label": "C.Santos kicks 60 yards from CHI 35 to JAX 5. A.Huzzie pushed ob at JAX 28 for 23 yards (E",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873100168",
+          "qtr": 1,
+          "clock": "13:26",
+          "home_wp": 0.5076,
+          "delta_wp": 0.0006,
+          "label": "D.Swift left end to CHI 31 for 5 yards (J.Bates).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873100268",
+          "qtr": 1,
+          "clock": "11:30",
+          "home_wp": 0.4888,
+          "delta_wp": 0.02,
+          "label": "J.Monheim reported in as eligible.  T.Lawrence pass incomplete deep right to N.Boerkircher",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873100419",
+          "qtr": 1,
+          "clock": "10:23",
+          "home_wp": 0.5133,
+          "delta_wp": -0.0156,
+          "label": "L.Cooke punts 52 yards to CHI 30, Center-R.Matiscik, out of bounds.",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873100515",
+          "qtr": 1,
+          "clock": "9:00",
+          "home_wp": 0.4515,
+          "delta_wp": -0.0131,
+          "label": "T.Taylor punts 28 yards to JAX 38, Center-S.Daly, downed by CHI-R.Johnson.",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873100611",
+          "qtr": 1,
+          "clock": "6:57",
+          "home_wp": 0.4189,
+          "delta_wp": -0.0343,
+          "label": "(Shotgun) T.Lawrence pass short left to J.Meyers to CHI 40 for 8 yards (M.Muhammad) [A.Boo",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873100745",
+          "qtr": 1,
+          "clock": "3:42",
+          "home_wp": 0.345,
+          "delta_wp": 0.0252,
+          "label": "Official Timeout at 03:42.",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873100894",
+          "qtr": 1,
+          "clock": "2:49",
+          "home_wp": 0.3739,
+          "delta_wp": 0.0359,
+          "label": "(Shotgun) C.Williams pass short right to K.Monangai to CHI 46 for 13 yards (J.Hines-Allen;",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018731001026",
+          "qtr": 1,
+          "clock": "1:33",
+          "home_wp": 0.3288,
+          "delta_wp": -0.0001,
+          "label": "Official Timeout at 01:33.",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731001198",
+          "qtr": 1,
+          "clock": "0:22",
+          "home_wp": 0.3308,
+          "delta_wp": -0.0154,
+          "label": "D.Swift left guard to CHI 27 for 1 yard (J.Davis).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731001341",
+          "qtr": 2,
+          "clock": "13:28",
+          "home_wp": 0.2731,
+          "delta_wp": -0.025,
+          "label": "A.Abdullah left end pushed ob at CHI 48 for 19 yards (M.Muhammad).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731001460",
+          "qtr": 2,
+          "clock": "11:16",
+          "home_wp": 0.2767,
+          "delta_wp": 0.0202,
+          "label": "(Shotgun) T.Lawrence pass incomplete short middle to J.Meyers [T.Edwards].",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731001594",
+          "qtr": 2,
+          "clock": "8:21",
+          "home_wp": 0.2432,
+          "delta_wp": -0.0084,
+          "label": "(Shotgun) T.Lawrence pass short middle to C.Rodriguez to CHI 15 for 5 yards (A.Booker).",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731001692",
+          "qtr": 2,
+          "clock": "7:29",
+          "home_wp": 0.2495,
+          "delta_wp": -0.0155,
+          "label": "C.Williams pass incomplete deep middle to Z.Thomas.",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731001796",
+          "qtr": 2,
+          "clock": "6:30",
+          "home_wp": 0.2488,
+          "delta_wp": 0.0115,
+          "label": "T.Lawrence pass short left to A.Abdullah to JAX 15 for 2 yards (C.Phillips).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731001907",
+          "qtr": 2,
+          "clock": "4:43",
+          "home_wp": 0.2343,
+          "delta_wp": 0.0004,
+          "label": "D.Swift right guard to CHI 18 for 4 yards (J.Davis).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731002028",
+          "qtr": 2,
+          "clock": "2:55",
+          "home_wp": 0.2172,
+          "delta_wp": -0.0148,
+          "label": "(Shotgun) T.Lawrence pass short left to N.Boerkircher to JAX 36 for 7 yards (A.Booker).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731002134",
+          "qtr": 2,
+          "clock": "1:18",
+          "home_wp": 0.2765,
+          "delta_wp": 0.0237,
+          "label": "(Shotgun) C.Williams pass short right to L.Burden to JAX 49 for 14 yards (T.Hunter) [J.Hin",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731002159",
+          "qtr": 2,
+          "clock": "0:34",
+          "home_wp": 0.4235,
+          "delta_wp": 0.147,
+          "label": "Caleb Williams a Rome Odunze TD (49 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 20,
+          "play_id": "4018731002363",
+          "qtr": 2,
+          "clock": "0:18",
+          "home_wp": 0.491,
+          "delta_wp": -0.0344,
+          "label": "(Shotgun) C.Williams sacked ob at JAX 19 for 0 yards (J.Lewis).PENALTY on CHI-T.Benedet, O",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731002543",
+          "qtr": 3,
+          "clock": "14:53",
+          "home_wp": 0.5328,
+          "delta_wp": -0.0458,
+          "label": "C.Williams pass incomplete short left.",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731002638",
+          "qtr": 3,
+          "clock": "14:21",
+          "home_wp": 0.4789,
+          "delta_wp": -0.0296,
+          "label": "A.Abdullah left end to JAX 20 for -2 yards (G.Jarrett).PENALTY on CHI-A.Booker, Horse Coll",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731002676",
+          "qtr": 3,
+          "clock": "13:59",
+          "home_wp": 0.6171,
+          "delta_wp": 0.1382,
+          "label": "Clark Phillips III INT a Trevor Lawrence",
+          "is_critical": true
+        },
+        {
+          "step": 24,
+          "play_id": "4018731002703",
+          "qtr": 3,
+          "clock": "13:43",
+          "home_wp": 0.7299,
+          "delta_wp": 0.1128,
+          "label": "C.Williams pass deep right to Z.Thomas for 32 yards, TOUCHDOWN. C.Santos extra point is GO",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731002790",
+          "qtr": 3,
+          "clock": "13:09",
+          "home_wp": 0.7315,
+          "delta_wp": -0.006,
+          "label": "A.Abdullah right tackle to JAX 28 for 4 yards (M.Sweat).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731002882",
+          "qtr": 3,
+          "clock": "10:54",
+          "home_wp": 0.8039,
+          "delta_wp": 0.0221,
+          "label": "(Shotgun) C.Williams pass short middle to Z.Thomas to 50 for 7 yards (F.Oluokun).",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731003012",
+          "qtr": 3,
+          "clock": "9:21",
+          "home_wp": 0.7649,
+          "delta_wp": 0.0099,
+          "label": "T.Taylor punts 36 yards to JAX 11, Center-S.Daly, fair catch by A.Huzzie.",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731003116",
+          "qtr": 3,
+          "clock": "7:19",
+          "home_wp": 0.7228,
+          "delta_wp": -0.0435,
+          "label": "(Shotgun) T.Lawrence pass short middle to T.Koziol to JAX 45 for 13 yards (T.Edwards).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731003236",
+          "qtr": 3,
+          "clock": "4:29",
+          "home_wp": 0.7578,
+          "delta_wp": 0.0366,
+          "label": "A.Abdullah left tackle to CHI 44 for -3 yards (C.Phillips; T.Edwards).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731003337",
+          "qtr": 3,
+          "clock": "2:54",
+          "home_wp": 0.8567,
+          "delta_wp": 0.0496,
+          "label": "(Shotgun) C.Williams pass deep middle to R.Odunze to JAX 42 for 19 yards (F.Oluokun).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731003507",
+          "qtr": 4,
+          "clock": "15:00",
+          "home_wp": 0.871,
+          "delta_wp": -0.0015,
+          "label": "K.Monangai right guard to JAX 27 for 2 yards (V.Miller). JAX-J.Davis was injured during th",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731003613",
+          "qtr": 4,
+          "clock": "13:08",
+          "home_wp": 0.8459,
+          "delta_wp": 0.0675,
+          "label": "J.Monheim reported in as eligible.  T.Lawrence sacked at JAX 26 for -12 yards (J.Johnson).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731003739",
+          "qtr": 4,
+          "clock": "11:01",
+          "home_wp": 0.9107,
+          "delta_wp": 0.0004,
+          "label": "D.Swift right guard to JAX 30 for 4 yards (F.Oluokun).",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731003867",
+          "qtr": 4,
+          "clock": "8:36",
+          "home_wp": 0.9281,
+          "delta_wp": 0.0011,
+          "label": "K.Monangai left tackle to JAX 20 for 3 yards (F.Oluokun; T.Walker).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731003977",
+          "qtr": 4,
+          "clock": "7:15",
+          "home_wp": 0.9379,
+          "delta_wp": -0.0018,
+          "label": "T.Lawrence pass short left to J.Meyers to JAX 32 for 6 yards (T.Edwards).",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018731004100",
+          "qtr": 4,
+          "clock": "5:00",
+          "home_wp": 0.9726,
+          "delta_wp": 0.0139,
+          "label": "(Shotgun) PENALTY on JAX-D.Faalele, False Start, 5 yards, enforced at CHI 40 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731004219",
+          "qtr": 4,
+          "clock": "3:22",
+          "home_wp": 0.998,
+          "delta_wp": 0.002,
+          "label": "K.Monangai right end pushed ob at 50 for 6 yards (M.Brown).",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018731004297",
+          "qtr": 4,
+          "clock": "2:16",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) C.Williams pass deep right to R.Odunze for 44 yards, TOUCHDOWN.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873097",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Cincinnati Bengals at Cleveland Browns",
+      "short_name": "CIN @ CLE",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "in",
+        "detail": "5:36 - 4th",
+        "period": 4,
+        "clock": "5:36",
+        "completed": false
+      },
+      "home_team": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "name": "Cleveland Browns",
+        "score": 24,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+      },
+      "away_team": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals",
+        "score": 10,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+      },
+      "win_probability": {
+        "home_wp": 0.9983,
+        "away_wp": 0.0017
+      },
+      "game_links": {
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873097",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873097",
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873097"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018730971657",
+          "qtr": 2,
+          "clock": "5:29",
+          "description": "S.Sanders FUMBLES (Aborted) at CIN 15, touched at CIN 17, RECOVERED by CIN-M.Murphy at CIN 19.",
+          "home_wp_before": 0.5018,
+          "home_wp_after": 0.3471,
+          "delta_wp": -0.1547,
+          "abs_delta_wp": 0.1547,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873097",
+          "play_label": "Fumble: Shedeur Sanders / Myles Murphy",
+          "video_query": "Shedeur Sanders Myles Murphy fumble Bengals Browns",
+          "video_query_v2": "Shedeur Sanders Myles Murphy fumble Bengals Browns",
+          "video_url": "https://www.youtube.com/results?search_query=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Fumble: Shedeur Sanders / Myles Murphy (CIN @ CLE Q2)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018730971657",
+        "qtr": 2,
+        "clock": "5:29",
+        "description": "S.Sanders FUMBLES (Aborted) at CIN 15, touched at CIN 17, RECOVERED by CIN-M.Murphy at CIN 19.",
+        "home_wp_before": 0.5018,
+        "home_wp_after": 0.3471,
+        "delta_wp": -0.1547,
+        "abs_delta_wp": 0.1547,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873097",
+        "play_label": "Fumble: Shedeur Sanders / Myles Murphy",
+        "video_query": "Shedeur Sanders Myles Murphy fumble Bengals Browns",
+        "video_query_v2": "Shedeur Sanders Myles Murphy fumble Bengals Browns",
+        "video_url": "https://www.youtube.com/results?search_query=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Fumble: Shedeur Sanders / Myles Murphy (CIN @ CLE Q2)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Shedeur+Sanders+Myles+Murphy+fumble+Bengals+Browns&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187309740",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.1182,
+          "delta_wp": -0.009,
+          "label": "A.Szmyt kicks 61 yards from CLV 35 to CIN 4. D.Meyers to CIN 27 for 23 yards (T.Wallace; W",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873097179",
+          "qtr": 1,
+          "clock": "13:10",
+          "home_wp": 0.2261,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 13:10.",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873097293",
+          "qtr": 1,
+          "clock": "11:06",
+          "home_wp": 0.1721,
+          "delta_wp": 0.0028,
+          "label": "(Shotgun) J.Burrow pass short middle to J.Endries to CLV 15 for 4 yards (Q.Williams; C.Sch",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873097401",
+          "qtr": 1,
+          "clock": "9:33",
+          "home_wp": 0.1528,
+          "delta_wp": 0.0078,
+          "label": "E.McPherson kicks 61 yards from CIN 35 to CLV 4. D.Sampson to CLV 34 for 30 yards (J.Giles",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873097451",
+          "qtr": 1,
+          "clock": "8:46",
+          "home_wp": 0.138,
+          "delta_wp": 0.0051,
+          "label": "(Shotgun) S.Sanders pass short right to H.Fannin to CLV 34 for 6 yards (B.Carter; J.Allen)",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873097476",
+          "qtr": 1,
+          "clock": "7:56",
+          "home_wp": 0.247,
+          "delta_wp": 0.109,
+          "label": "(Shotgun) S.Sanders pass short middle to K.Concepcion for 66 yards, TOUCHDOWN. A.Szmyt ext",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873097517",
+          "qtr": 1,
+          "clock": "7:56",
+          "home_wp": 0.247,
+          "delta_wp": 0.0,
+          "label": "A.Szmyt kicks 63 yards from CLV 35 to CIN 2. D.Meyers to CIN 22 for 20 yards (D.McMillon; ",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873097631",
+          "qtr": 1,
+          "clock": "6:52",
+          "home_wp": 0.2827,
+          "delta_wp": 0.0008,
+          "label": "Official Timeout at 06:52.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873097753",
+          "qtr": 1,
+          "clock": "4:43",
+          "home_wp": 0.2839,
+          "delta_wp": -0.035,
+          "label": "(Shotgun) Q.Judkins right end pushed ob at CIN 40 for 5 yards (D.Hill).PENALTY on CLV-B.Wh",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "401873097859",
+          "qtr": 1,
+          "clock": "2:49",
+          "home_wp": 0.3041,
+          "delta_wp": 0.021,
+          "label": "J.Burrow sacked at CIN 10 for -1 yards (S.Williams).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018730971025",
+          "qtr": 2,
+          "clock": "15:00",
+          "home_wp": 0.2763,
+          "delta_wp": 0.0474,
+          "label": "(Shotgun) J.Burrow sacked at CLV 41 for -7 yards (J.Verse).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018730971116",
+          "qtr": 2,
+          "clock": "13:56",
+          "home_wp": 0.2924,
+          "delta_wp": 0.0,
+          "label": "PENALTY on CLV-I.Bond, False Start, 1 yard, enforced at CLV 2 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018730971234",
+          "qtr": 2,
+          "clock": "12:51",
+          "home_wp": 0.2895,
+          "delta_wp": 0.0012,
+          "label": "Official Timeout at 12:51.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018730971376",
+          "qtr": 2,
+          "clock": "10:51",
+          "home_wp": 0.3017,
+          "delta_wp": 0.0291,
+          "label": "(Shotgun) S.Perine right tackle to CIN 44 for -2 yards (Q.Williams, J.Verse).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018730971464",
+          "qtr": 2,
+          "clock": "9:50",
+          "home_wp": 0.3443,
+          "delta_wp": 0.02,
+          "label": "S.Sanders pass short right to H.Fannin pushed ob at CLV 21 for 9 yards (D.Turner; J.Battle",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018730971605",
+          "qtr": 2,
+          "clock": "6:50",
+          "home_wp": 0.4297,
+          "delta_wp": -0.0034,
+          "label": "(Shotgun) S.Sanders pass short left to H.Fannin to CIN 26 for 2 yards (S.Bozeman).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018730971630",
+          "qtr": 2,
+          "clock": "6:05",
+          "home_wp": 0.5018,
+          "delta_wp": 0.0721,
+          "label": "(Shotgun) S.Sanders scrambles left end pushed ob at CIN 10 for 16 yards (B.Cook).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018730971657",
+          "qtr": 2,
+          "clock": "5:29",
+          "home_wp": 0.3471,
+          "delta_wp": -0.1547,
+          "label": "Fumble: Shedeur Sanders / Myles Murphy",
+          "is_critical": true
+        },
+        {
+          "step": 19,
+          "play_id": "4018730971737",
+          "qtr": 2,
+          "clock": "5:14",
+          "home_wp": 0.3936,
+          "delta_wp": 0.018,
+          "label": "(Shotgun) J.Burrow pass incomplete deep left to M.Tinsley.",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018730971890",
+          "qtr": 2,
+          "clock": "3:25",
+          "home_wp": 0.3494,
+          "delta_wp": -0.0076,
+          "label": "C.Bojorquez punts 40 yards to CIN 18, Center-R.Sunahara. D.Meyers ran ob at CIN 28 for 10 ",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018730972023",
+          "qtr": 2,
+          "clock": "1:24",
+          "home_wp": 0.3208,
+          "delta_wp": -0.0096,
+          "label": "(Shotgun) J.Burrow pass short left to J.Chase to CLV 46 for 6 yards (T.Campbell).",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018730972197",
+          "qtr": 2,
+          "clock": "0:26",
+          "home_wp": 0.2687,
+          "delta_wp": -0.0042,
+          "label": "(Shotgun) J.Burrow pass incomplete short right to J.Chase.PENALTY on CLV-M.Harden, Defensi",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018730972346",
+          "qtr": 2,
+          "clock": "0:05",
+          "home_wp": 0.3039,
+          "delta_wp": 0.0012,
+          "label": "E.McPherson kicks 65 yards from CIN 35 to end zone, Touchback to the CLV 35.",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018730972466",
+          "qtr": 3,
+          "clock": "13:35",
+          "home_wp": 0.3843,
+          "delta_wp": -0.0117,
+          "label": "D.Sampson right end to CIN 33 for 2 yards (B.Cook).",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018730972596",
+          "qtr": 3,
+          "clock": "10:48",
+          "home_wp": 0.5875,
+          "delta_wp": 0.0034,
+          "label": "Official Timeout at 10:48.",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018730972706",
+          "qtr": 3,
+          "clock": "9:14",
+          "home_wp": 0.5808,
+          "delta_wp": 0.0374,
+          "label": "J.Burrow pass incomplete short left to D.Sample [S.Williams].",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018730972822",
+          "qtr": 3,
+          "clock": "7:39",
+          "home_wp": 0.6422,
+          "delta_wp": 0.0026,
+          "label": "(Field Goal formation) PENALTY on CIN, Delay of Game, 5 yards, enforced at CLV 38 - No Pla",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018730972923",
+          "qtr": 3,
+          "clock": "6:15",
+          "home_wp": 0.7128,
+          "delta_wp": 0.0489,
+          "label": "(6:15) (Shotgun) S.Sanders pass deep right to K.Concepcion ran ob at CLV 39 for 19 yards.\n",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018730973068",
+          "qtr": 3,
+          "clock": "3:37",
+          "home_wp": 0.8568,
+          "delta_wp": 0.0682,
+          "label": "(Shotgun) S.Sanders pass deep left to H.Fannin ran ob at CIN 6 for 21 yards [J.Allen].",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018730973207",
+          "qtr": 3,
+          "clock": "1:21",
+          "home_wp": 0.8426,
+          "delta_wp": 0.0251,
+          "label": "A.Szmyt 28 yard field goal is GOOD, Center-R.Sunahara, Holder-C.Bojorquez.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018730973305",
+          "qtr": 3,
+          "clock": "0:28",
+          "home_wp": 0.8088,
+          "delta_wp": 0.0033,
+          "label": "Official Timeout at 00:28.",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018730973442",
+          "qtr": 4,
+          "clock": "13:31",
+          "home_wp": 0.8972,
+          "delta_wp": 0.0257,
+          "label": "(Shotgun) J.Burrow sacked at CIN 47 for -8 yards (sack split by J.Verse and I.McGuire).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018730973545",
+          "qtr": 4,
+          "clock": "12:04",
+          "home_wp": 0.8804,
+          "delta_wp": 0.026,
+          "label": "Q.Judkins left guard to CLV 7 for 6 yards (B.Cook; S.Bozeman).",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018730973640",
+          "qtr": 4,
+          "clock": "11:11",
+          "home_wp": 0.8953,
+          "delta_wp": 0.0154,
+          "label": "(Shotgun) J.Burrow pass incomplete short left to D.Meyers (M.Harden).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018730973758",
+          "qtr": 4,
+          "clock": "8:54",
+          "home_wp": 0.9118,
+          "delta_wp": -0.003,
+          "label": "(Shotgun) S.Sanders pass short left to K.Concepcion to CLV 12 for -1 yards (S.Bozeman).",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018730973896",
+          "qtr": 4,
+          "clock": "7:07",
+          "home_wp": 0.9593,
+          "delta_wp": 0.0108,
+          "label": "(Shotgun) J.Burrow pass incomplete deep right to J.Chase.",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018730974049",
+          "qtr": 4,
+          "clock": "5:42",
+          "home_wp": 0.9972,
+          "delta_wp": 0.0017,
+          "label": "Q.Judkins up the middle to CIN 16 for 6 yards (B.Hill).",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873099",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Green Bay Packers at New Orleans Saints",
+      "short_name": "GB @ NO",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "in",
+        "detail": "2:16 - 4th",
+        "period": 4,
+        "clock": "2:16",
+        "completed": false
+      },
+      "home_team": {
+        "id": "18",
+        "abbreviation": "NO",
+        "name": "New Orleans Saints",
+        "score": 20,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+      },
+      "away_team": {
+        "id": "9",
+        "abbreviation": "GB",
+        "name": "Green Bay Packers",
+        "score": 33,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+      },
+      "win_probability": {
+        "home_wp": 0.001,
+        "away_wp": 0.999
+      },
+      "game_links": {
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873099",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873099",
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873099"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018730992577",
+          "qtr": 3,
+          "clock": "6:14",
+          "description": "J.Love pass deep left to C.Watson for 57 yards, TOUCHDOWN. T.Smack extra point is GOOD, Center-M.Orzech, Holder-D.Whelan.",
+          "home_wp_before": 0.3004,
+          "home_wp_after": 0.1621,
+          "delta_wp": -0.1383,
+          "abs_delta_wp": 0.1383,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873099",
+          "play_label": "Jordan Love a Christian Watson TD (57 yds)",
+          "video_query": "Jordan Love Christian Watson 57 yard touchdown Packers Saints",
+          "video_query_v2": "Jordan Love Christian Watson 57 yard touchdown Packers Saints",
+          "video_url": "https://www.youtube.com/results?search_query=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Jordan Love a Christian Watson TD (57 yds) (GB @ NO Q3)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018730992577",
+        "qtr": 3,
+        "clock": "6:14",
+        "description": "J.Love pass deep left to C.Watson for 57 yards, TOUCHDOWN. T.Smack extra point is GOOD, Center-M.Orzech, Holder-D.Whelan.",
+        "home_wp_before": 0.3004,
+        "home_wp_after": 0.1621,
+        "delta_wp": -0.1383,
+        "abs_delta_wp": 0.1383,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873099",
+        "play_label": "Jordan Love a Christian Watson TD (57 yds)",
+        "video_query": "Jordan Love Christian Watson 57 yard touchdown Packers Saints",
+        "video_query_v2": "Jordan Love Christian Watson 57 yard touchdown Packers Saints",
+        "video_url": "https://www.youtube.com/results?search_query=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Jordan Love a Christian Watson TD (57 yds) (GB @ NO Q3)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Jordan+Love+Christian+Watson+57+yard+touchdown+Packers+Saints&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187309940",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.2836,
+          "delta_wp": 0.0232,
+          "label": "T.Smack kicks 58 yards from GB 35 to NO 7. B.Brown to NO 34 for 27 yards (E.Williams). NO-",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873099147",
+          "qtr": 1,
+          "clock": "13:59",
+          "home_wp": 0.2401,
+          "delta_wp": -0.0065,
+          "label": "(Shotgun) S.Rattler sacked at NO 26 for -1 yards (M.Parsons).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873099301",
+          "qtr": 1,
+          "clock": "11:31",
+          "home_wp": 0.2754,
+          "delta_wp": 0.0198,
+          "label": "(Shotgun) J.Love pass short left to C.Watson to GB 48 for 6 yards (J.Sanker). GB-S.Rhyan w",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873099409",
+          "qtr": 1,
+          "clock": "9:39",
+          "home_wp": 0.1908,
+          "delta_wp": -0.0651,
+          "label": "(Shotgun) S.Rattler Aborted. E.McCoy FUMBLES at NO 13, touched at NO 12, RECOVERED by GB-T",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873099547",
+          "qtr": 1,
+          "clock": "9:04",
+          "home_wp": 0.1357,
+          "delta_wp": 0.0003,
+          "label": "(Shotgun) S.Rattler pass short right to N.Fant ran ob at NO 17 for 2 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873099670",
+          "qtr": 1,
+          "clock": "6:05",
+          "home_wp": 0.1922,
+          "delta_wp": 0.002,
+          "label": "A.Estime left guard to GB 40 for 2 yards (K.Brooks).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873099797",
+          "qtr": 1,
+          "clock": "3:34",
+          "home_wp": 0.2685,
+          "delta_wp": 0.0018,
+          "label": "Official Timeout at 03:34.",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873099923",
+          "qtr": 1,
+          "clock": "2:15",
+          "home_wp": 0.2908,
+          "delta_wp": -0.0092,
+          "label": "D.Whelan punts 45 yards to NO 17, Center-M.Orzech, fair catch by J.Price.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018730991020",
+          "qtr": 1,
+          "clock": "0:13",
+          "home_wp": 0.3048,
+          "delta_wp": -0.0019,
+          "label": "A.Estime left guard to NO 32 for 4 yards (M.Smith).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018730991162",
+          "qtr": 2,
+          "clock": "12:46",
+          "home_wp": 0.2669,
+          "delta_wp": 0.0022,
+          "label": "(Shotgun) A.Estime right guard to NO 26 for 4 yards (K.Brooks; Z.Franklin).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018730991267",
+          "qtr": 2,
+          "clock": "10:42",
+          "home_wp": 0.2568,
+          "delta_wp": 0.0042,
+          "label": "(Shotgun) J.Jacobs right guard to NO 47 for 4 yards (K.Elliss).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018730991388",
+          "qtr": 2,
+          "clock": "7:33",
+          "home_wp": 0.252,
+          "delta_wp": 0.0476,
+          "label": "(Shotgun) J.Love pass incomplete short left to J.Jacobs.",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018730991492",
+          "qtr": 2,
+          "clock": "6:41",
+          "home_wp": 0.2234,
+          "delta_wp": -0.008,
+          "label": "(Shotgun) S.Rattler pass incomplete short right to J.Johnson.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018730991610",
+          "qtr": 2,
+          "clock": "3:58",
+          "home_wp": 0.289,
+          "delta_wp": -0.0233,
+          "label": "(No Huddle) A.Estime right guard to GB 33 for -1 yards (L.Van Ness).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018730991730",
+          "qtr": 2,
+          "clock": "2:18",
+          "home_wp": 0.3722,
+          "delta_wp": -0.0125,
+          "label": "W.Sherman reported in as eligible.  T.Etienne left tackle to GB 11 for no gain (D.Dennis-S",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018730991892",
+          "qtr": 2,
+          "clock": "1:01",
+          "home_wp": 0.316,
+          "delta_wp": 0.0283,
+          "label": "C.Smyth 25 yard field goal is GOOD, Center-Z.Wood, Holder-R.Wright.",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018730992007",
+          "qtr": 2,
+          "clock": "0:32",
+          "home_wp": 0.3224,
+          "delta_wp": 0.0573,
+          "label": "(Shotgun) J.Love pass deep left intended for C.Watson INTERCEPTED by J.Blackmon (K.McKinst",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018730992160",
+          "qtr": 3,
+          "clock": "14:33",
+          "home_wp": 0.1976,
+          "delta_wp": -0.0854,
+          "label": "(No Huddle, Shotgun) J.Love pass deep right to M.Golden to NO 4 for 53 yards (J.Howden).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018730992261",
+          "qtr": 3,
+          "clock": "12:47",
+          "home_wp": 0.2594,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 12:47.",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018730992367",
+          "qtr": 3,
+          "clock": "10:36",
+          "home_wp": 0.3314,
+          "delta_wp": 0.0224,
+          "label": "W.Sherman reported in as eligible.  A.Estime right guard to GB 32 for 7 yards (E.Williams)",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018730992492",
+          "qtr": 3,
+          "clock": "7:15",
+          "home_wp": 0.323,
+          "delta_wp": -0.0806,
+          "label": "W.Sherman reported in as eligible.  A.Kamara right end to GB 9 for -3 yards (E.Williams, M",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018730992536",
+          "qtr": 3,
+          "clock": "6:30",
+          "home_wp": 0.3004,
+          "delta_wp": -0.0385,
+          "label": "C.Smyth kicks 59 yards from NO 35 to GB 6. S.Moore to GB 28 for 22 yards (A.Jennings).PENA",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018730992577",
+          "qtr": 3,
+          "clock": "6:14",
+          "home_wp": 0.1621,
+          "delta_wp": -0.1383,
+          "label": "Jordan Love a Christian Watson TD (57 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 24,
+          "play_id": "4018730992611",
+          "qtr": 3,
+          "clock": "6:14",
+          "home_wp": 0.1389,
+          "delta_wp": -0.0232,
+          "label": "Official Timeout at 06:14.",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018730992732",
+          "qtr": 3,
+          "clock": "4:58",
+          "home_wp": 0.1577,
+          "delta_wp": 0.0264,
+          "label": "R.Wright punts 59 yards to GB 5, Center-Z.Wood. S.Moore ran ob at GB 5 for no gain.",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018730992849",
+          "qtr": 3,
+          "clock": "4:01",
+          "home_wp": 0.1289,
+          "delta_wp": -0.0037,
+          "label": "C.Brooks up the middle to GB 28 for 5 yards (J.Blackmon).",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018730992956",
+          "qtr": 3,
+          "clock": "1:53",
+          "home_wp": 0.1268,
+          "delta_wp": 0.0227,
+          "label": "(Shotgun) C.Brooks left guard to NO 35 for 2 yards (K.Elliss; P.Werner).",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018730993142",
+          "qtr": 4,
+          "clock": "15:00",
+          "home_wp": 0.0383,
+          "delta_wp": 0.0031,
+          "label": "T.Smack kicks 61 yards from GB 35 to NO 4. B.Lance to NO 29 for 25 yards (K.Oladapo).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018730993263",
+          "qtr": 4,
+          "clock": "12:59",
+          "home_wp": 0.1153,
+          "delta_wp": 0.0331,
+          "label": "(No Huddle, Shotgun) S.Rattler pass short left to D.Vele for 8 yards, TOUCHDOWN. C.Smyth e",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018730993391",
+          "qtr": 4,
+          "clock": "11:46",
+          "home_wp": 0.08,
+          "delta_wp": 0.0077,
+          "label": "(No Huddle) J.Jacobs left guard to NO 32 for 1 yard (J.Ridgeway).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018730993490",
+          "qtr": 4,
+          "clock": "10:19",
+          "home_wp": 0.0744,
+          "delta_wp": 0.0137,
+          "label": "T.Smack kicks 57 yards from GB 35 to NO 8. B.Lance MUFFS catch, and recovers at NO 7. B.La",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018730993634",
+          "qtr": 4,
+          "clock": "9:19",
+          "home_wp": 0.05,
+          "delta_wp": 0.0092,
+          "label": "J.Love pass incomplete deep right to M.Golden.",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018730993769",
+          "qtr": 4,
+          "clock": "8:08",
+          "home_wp": 0.0605,
+          "delta_wp": -0.0018,
+          "label": "D.Whelan punts 55 yards to NO 21, Center-M.Orzech. J.Price to NO 30 for 9 yards (N.Niemann",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018730993930",
+          "qtr": 4,
+          "clock": "6:55",
+          "home_wp": 0.0338,
+          "delta_wp": -0.01,
+          "label": "J.Love pass short left to M.Golden pushed ob at GB 12 for 8 yards (K.McKinstry). ** Injury",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018730994061",
+          "qtr": 4,
+          "clock": "4:10",
+          "home_wp": 0.0035,
+          "delta_wp": -0.0073,
+          "label": "(Shotgun) J.Love pass deep middle to C.Watson to NO 34 for 24 yards (J.Blackmon).",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018730994207",
+          "qtr": 4,
+          "clock": "3:05",
+          "home_wp": 0.001,
+          "delta_wp": -0.0027,
+          "label": "T.Smack kicks 65 yards from GB 35 to NO 0. B.Lance to NO 22 for 22 yards (B.Sorrell). FUMB",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018730994268",
+          "qtr": 4,
+          "clock": "2:16",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "K.Johnson left end ran ob at NO 9 for 6 yards (D.Richardson).",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873095",
+      "week": 13,
+      "season_type": "REG",
+      "name": "San Francisco 49ers at New York Giants",
+      "short_name": "SF @ NYG",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "in",
+        "detail": "2:00 - 4th",
+        "period": 4,
+        "clock": "2:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants",
+        "score": 23,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+      },
+      "away_team": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers",
+        "score": 33,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+      },
+      "win_probability": {
+        "home_wp": 0.001,
+        "away_wp": 0.999
+      },
+      "game_links": {
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873095",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873095",
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873095"
+      },
+      "critical_moments": [],
+      "hinge_play": {
+        "play_id": "4018730953902",
+        "qtr": 4,
+        "clock": "5:59",
+        "description": "B.Purdy pass deep left to G.Kittle to NYG 17 for 48 yards (J.Holland).",
+        "home_wp_before": 0.1789,
+        "home_wp_after": 0.0928,
+        "delta_wp": -0.0861,
+        "abs_delta_wp": 0.0861,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873095",
+        "play_label": "Brock Purdy a George Kittle (48 yds)",
+        "video_query": "Brock Purdy George Kittle 48 yard catch 49ers Giants",
+        "video_query_v2": "Brock Purdy George Kittle 48 yard catch 49ers Giants",
+        "video_url": "https://www.youtube.com/results?search_query=Brock+Purdy+George+Kittle+48+yard+catch+49ers+Giants&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Brock Purdy a George Kittle (48 yds) (SF @ NYG Q4)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Brock+Purdy+George+Kittle+48+yard+catch+49ers+Giants&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Brock+Purdy+George+Kittle+48+yard+catch+49ers+Giants&f=video",
+        "exceeds_threshold": false
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187309540",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.1735,
+          "delta_wp": 0.0116,
+          "label": "C.Waitman kicks 59 yards from SF 35 to NYG 6. X.Gipson to NYG 27 for 21 yards (S.Neal).",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873095137",
+          "qtr": 1,
+          "clock": "12:42",
+          "home_wp": 0.2215,
+          "delta_wp": -0.022,
+          "label": "(Shotgun) J.McCarthy pass incomplete short right to M.Fields.",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873095237",
+          "qtr": 1,
+          "clock": "11:58",
+          "home_wp": 0.2054,
+          "delta_wp": 0.0091,
+          "label": "D.Zvada 31 yard field goal is GOOD, Center-B.Mann, Holder-J.Stout.",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873095322",
+          "qtr": 1,
+          "clock": "11:22",
+          "home_wp": 0.1816,
+          "delta_wp": -0.0076,
+          "label": "(Shotgun) B.Purdy pass short right to M.Evans pushed ob at NYG 48 for 10 yards (P.Adebo).",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873095473",
+          "qtr": 1,
+          "clock": "9:21",
+          "home_wp": 0.1279,
+          "delta_wp": -0.0113,
+          "label": "B.Purdy pass short right to L.Farrell for 1 yard, TOUCHDOWN. E.Pineiro extra point is No G",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873095573",
+          "qtr": 1,
+          "clock": "9:09",
+          "home_wp": 0.1592,
+          "delta_wp": 0.0188,
+          "label": "(Shotgun) D.Singletary right guard to 50 for 11 yards (F.Warner).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873095687",
+          "qtr": 1,
+          "clock": "7:02",
+          "home_wp": 0.1795,
+          "delta_wp": 0.0134,
+          "label": "(Shotgun) J.McCarthy pass short middle to M.Fields to SF 26 for 6 yards (J.Brown).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873095796",
+          "qtr": 1,
+          "clock": "4:55",
+          "home_wp": 0.226,
+          "delta_wp": 0.0019,
+          "label": "A.Stinnie reported in as eligible.  PENALTY on SF, Defensive Too Many Men on Field, 0 yard",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873095892",
+          "qtr": 1,
+          "clock": "4:34",
+          "home_wp": 0.2536,
+          "delta_wp": 0.0181,
+          "label": "C.McCaffrey right end to SF 33 for -1 yards (A.Phillips, A.Reese).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018730951007",
+          "qtr": 1,
+          "clock": "2:55",
+          "home_wp": 0.2771,
+          "delta_wp": 0.0007,
+          "label": "Official Timeout at 02:55.",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018730951099",
+          "qtr": 1,
+          "clock": "1:30",
+          "home_wp": 0.2944,
+          "delta_wp": 0.0155,
+          "label": "(Shotgun) J.McCarthy pass short right to I.Likely to NYG 42 for 7 yards (J.Brown).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018730951198",
+          "qtr": 1,
+          "clock": "0:03",
+          "home_wp": 0.2553,
+          "delta_wp": -0.0297,
+          "label": "(Shotgun) B.Purdy pass short right to J.Watkins ran ob at SF 30 for 12 yards (P.Adebo).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018730951324",
+          "qtr": 2,
+          "clock": "13:02",
+          "home_wp": 0.2604,
+          "delta_wp": 0.0177,
+          "label": "(Shotgun) B.Purdy pass incomplete short middle to C.McCaffrey (A.Reese).",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018730951431",
+          "qtr": 2,
+          "clock": "10:58",
+          "home_wp": 0.19,
+          "delta_wp": 0.0097,
+          "label": "C.McCaffrey right tackle to NYG 4 for no gain (A.Washington).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018730951529",
+          "qtr": 2,
+          "clock": "10:08",
+          "home_wp": 0.1537,
+          "delta_wp": -0.0138,
+          "label": "(Shotgun) J.McCarthy pass short left to I.Likely to NYG 25 for -1 yards (D.Greenlaw).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018730951637",
+          "qtr": 2,
+          "clock": "7:46",
+          "home_wp": 0.1801,
+          "delta_wp": -0.0252,
+          "label": "A.Stinnie reported in as eligible.  P.Mafah up the middle to SF 24 for 13 yards (M.Sigle).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018730951754",
+          "qtr": 2,
+          "clock": "6:24",
+          "home_wp": 0.2231,
+          "delta_wp": 0.0087,
+          "label": "(Shotgun) J.McCarthy pass short right to G.Desrosiers to SF 29 for 3 yards (J.Brown).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018730951850",
+          "qtr": 2,
+          "clock": "4:21",
+          "home_wp": 0.2603,
+          "delta_wp": -0.0014,
+          "label": "A.Stinnie reported in as eligible.  P.Mafah up the middle to SF 13 for 5 yards (D.Lenoir; ",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018730951954",
+          "qtr": 2,
+          "clock": "2:06",
+          "home_wp": 0.2987,
+          "delta_wp": -0.0267,
+          "label": "Official Timeout at 02:06.",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018730952048",
+          "qtr": 2,
+          "clock": "0:57",
+          "home_wp": 0.2439,
+          "delta_wp": 0.0094,
+          "label": "(No Huddle, Shotgun) B.Purdy scrambles up the middle to NYG 31 for 2 yards (D.Smoot).",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018730952173",
+          "qtr": 2,
+          "clock": "0:27",
+          "home_wp": 0.2128,
+          "delta_wp": -0.0365,
+          "label": "(Shotgun) B.Purdy pass incomplete deep left to M.Evans.PENALTY on NYG-D.Banks, Defensive P",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018730952288",
+          "qtr": 2,
+          "clock": "0:08",
+          "home_wp": 0.1533,
+          "delta_wp": -0.0752,
+          "label": "(Shotgun) B.Purdy pass short left to G.Kittle for 4 yards, TOUCHDOWN. E.Pineiro extra poin",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018730952422",
+          "qtr": 3,
+          "clock": "14:52",
+          "home_wp": 0.1565,
+          "delta_wp": 0.0119,
+          "label": "K.Black right end to SF 18 for 5 yards (S.Harris; D.Banks).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018730952512",
+          "qtr": 3,
+          "clock": "12:46",
+          "home_wp": 0.164,
+          "delta_wp": 0.0079,
+          "label": "B.Purdy pass incomplete short right [A.Phillips].",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018730952586",
+          "qtr": 3,
+          "clock": "11:51",
+          "home_wp": 0.1643,
+          "delta_wp": -0.0146,
+          "label": "(Shotgun) J.McCarthy pass incomplete short right to I.Likely (J.Brown) [N.Bosa].  The inco",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018730952722",
+          "qtr": 3,
+          "clock": "10:15",
+          "home_wp": 0.1678,
+          "delta_wp": -0.0088,
+          "label": "J.McCarthy pass incomplete short middle to M.Fields (D.Greenlaw).",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018730952816",
+          "qtr": 3,
+          "clock": "8:03",
+          "home_wp": 0.183,
+          "delta_wp": -0.0314,
+          "label": "(Shotgun) J.McCarthy pass incomplete short middle to I.Likely (J.Brown) [F.Warner].",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018730952891",
+          "qtr": 3,
+          "clock": "7:15",
+          "home_wp": 0.128,
+          "delta_wp": -0.0078,
+          "label": "K.Black up the middle to SF 47 for 6 yards (A.Washington).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018730952973",
+          "qtr": 3,
+          "clock": "5:13",
+          "home_wp": 0.0877,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 05:13.",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018730953070",
+          "qtr": 3,
+          "clock": "4:04",
+          "home_wp": 0.1219,
+          "delta_wp": -0.0049,
+          "label": "E.Pineiro 21 yard field goal is GOOD, Center-J.Weeks, Holder-C.Waitman.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018730953148",
+          "qtr": 3,
+          "clock": "3:51",
+          "home_wp": 0.1132,
+          "delta_wp": -0.0006,
+          "label": "(Shotgun) D.Singletary up the middle to NYG 32 for 3 yards (J.Brown; F.Warner).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018730953300",
+          "qtr": 3,
+          "clock": "2:32",
+          "home_wp": 0.0853,
+          "delta_wp": 0.0025,
+          "label": "J.Stout punts 56 yards to SF 27, Center-B.Mann. J.Cowing to SF 34 for 7 yards (C.Hood).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018730953408",
+          "qtr": 3,
+          "clock": "0:15",
+          "home_wp": 0.1018,
+          "delta_wp": 0.0039,
+          "label": "(Shotgun) PENALTY on SF, Delay of Game, 5 yards, enforced at NYG 46 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018730953529",
+          "qtr": 4,
+          "clock": "12:55",
+          "home_wp": 0.0416,
+          "delta_wp": -0.0159,
+          "label": "C.McCaffrey right end pushed ob at NYG 15 for 7 yards (A.Washington).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018730953606",
+          "qtr": 4,
+          "clock": "11:31",
+          "home_wp": 0.0572,
+          "delta_wp": 0.0055,
+          "label": "C.Waitman kicks 58 yards from SF 35 to NYG 7. G.Desrosiers to NYG 29 for 22 yards (J.James",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018730953692",
+          "qtr": 4,
+          "clock": "10:21",
+          "home_wp": 0.0622,
+          "delta_wp": -0.0005,
+          "label": "J.Winston left guard to NYG 40 for 2 yards (J.Dugger).",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018730953807",
+          "qtr": 4,
+          "clock": "8:09",
+          "home_wp": 0.1948,
+          "delta_wp": 0.0047,
+          "label": "D.Zvada kicks 61 yards from NYG 35 to SF 4. J.Watkins to SF 21 for 17 yards (T.Ford).",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018730953902",
+          "qtr": 4,
+          "clock": "5:59",
+          "home_wp": 0.0928,
+          "delta_wp": -0.0861,
+          "label": "B.Purdy pass deep left to G.Kittle to NYG 17 for 48 yards (J.Holland).",
+          "is_critical": false
+        },
+        {
+          "step": 39,
+          "play_id": "4018730954020",
+          "qtr": 4,
+          "clock": "4:24",
+          "home_wp": 0.0728,
+          "delta_wp": 0.0102,
+          "label": "(Shotgun) C.McCaffrey right guard to NYG 5 for no gain (K.Thibodeaux; B.Jamison-Travis).",
+          "is_critical": false
+        },
+        {
+          "step": 40,
+          "play_id": "4018730954129",
+          "qtr": 4,
+          "clock": "3:28",
+          "home_wp": 0.0149,
+          "delta_wp": 0.0027,
+          "label": "(Shotgun) J.McCarthy scrambles up the middle to NYG 40 for 6 yards (D.Greenlaw).",
+          "is_critical": false
+        },
+        {
+          "step": 41,
+          "play_id": "4018730954234",
+          "qtr": 4,
+          "clock": "2:40",
+          "home_wp": 0.001,
+          "delta_wp": -0.0029,
+          "label": "C.McCaffrey left end to NYG 49 for 18 yards (J.Holland).",
+          "is_critical": false
+        },
+        {
+          "step": 42,
+          "play_id": "4018730954307",
+          "qtr": 4,
+          "clock": "2:24",
+          "home_wp": 0.001,
+          "delta_wp": -0.0002,
+          "label": "(Shotgun) K.Black right tackle to NYG 42 for 9 yards (K.Thibodeaux; A.Reese).",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873102",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Washington Commanders at Tennessee Titans",
+      "short_name": "WSH @ TEN",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans",
+        "score": 27,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+      },
+      "away_team": {
+        "id": "28",
+        "abbreviation": "WSH",
+        "name": "Washington Commanders",
+        "score": 20,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+      },
+      "win_probability": {
+        "home_wp": 1.0,
+        "away_wp": 0.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873102"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018731023460",
+          "qtr": 4,
+          "clock": "8:50",
+          "description": "M.Mariota sacked at WAS 49 for -5 yards (J.Johnson). FUMBLES (J.Johnson) [J.Johnson], touched at 50, RECOVERED by TEN-K.Winston at WAS 45.Penalty on WAS-S.Diggs, Illegal Shift, declined.",
+          "home_wp_before": 0.5488,
+          "home_wp_after": 0.7258,
+          "delta_wp": 0.177,
+          "abs_delta_wp": 0.177,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
+          "play_label": "Fumble: Marcus Mariota / Kevin Winston Jr.",
+          "video_query": "Marcus Mariota Kevin Winston Jr. fumble Commanders Titans",
+          "video_query_v2": "Marcus Mariota Kevin Winston Jr. fumble Commanders Titans",
+          "video_url": "https://www.youtube.com/results?search_query=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Fumble: Marcus Mariota / Kevin Winston Jr. (WSH @ TEN Q4)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&f=video"
+        },
+        {
+          "play_id": "4018731023696",
+          "qtr": 4,
+          "clock": "3:34",
+          "description": "(Shotgun) C.Ward pass short right to E.Ayomanor for 15 yards, TOUCHDOWN. J.Slye extra point is GOOD, Center-M.Cox, Holder-T.Morstead.PENALTY on TEN-J.Hudson, Unnecessary Roughness, 15 yards, enforced between downs.",
+          "home_wp_before": 0.8266,
+          "home_wp_after": 0.9812,
+          "delta_wp": 0.1546,
+          "abs_delta_wp": 0.1546,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
+          "play_label": "Cam Ward a Elic Ayomanor TD (15 yds)",
+          "video_query": "Cam Ward Elic Ayomanor 15 yard touchdown Commanders Titans",
+          "video_query_v2": "Cam Ward Elic Ayomanor 15 yard touchdown Commanders Titans",
+          "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/fffd14c8-e6b5-4a24-9d7b-d753a2e098a1/fffd14c8-e6b5-4a24-9d7b-d753a2e098a1.mp4",
+          "video_source": "ESPN Video Oficial",
+          "video_title": "Cam Ward finds Elic Ayomanor to pad the Titans' lead late",
+          "has_direct_video": true,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Cam+Ward+Elic+Ayomanor+15+yard+touchdown+Commanders+Titans&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Cam+Ward+Elic+Ayomanor+15+yard+touchdown+Commanders+Titans&f=video"
+        },
+        {
+          "play_id": "40187310279",
+          "qtr": 1,
+          "clock": "14:42",
+          "description": "(Shotgun) C.Ward pass short right to C.Tate for 83 yards, TOUCHDOWN. J.Slye extra point is GOOD, Center-M.Cox, Holder-T.Morstead.",
+          "home_wp_before": 0.3762,
+          "home_wp_after": 0.5303,
+          "delta_wp": 0.1541,
+          "abs_delta_wp": 0.1541,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
+          "play_label": "Cam Ward a Carnell Tate TD (83 yds)",
+          "video_query": "Cam Ward Carnell Tate 83 yard touchdown Commanders Titans",
+          "video_query_v2": "Cam Ward Carnell Tate 83 yard touchdown Commanders Titans",
+          "video_url": "https://www.youtube.com/results?search_query=Cam+Ward+Carnell+Tate+83+yard+touchdown+Commanders+Titans&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Cam Ward a Carnell Tate TD (83 yds) (WSH @ TEN Q1)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Cam+Ward+Carnell+Tate+83+yard+touchdown+Commanders+Titans&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Cam+Ward+Carnell+Tate+83+yard+touchdown+Commanders+Titans&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018731023460",
+        "qtr": 4,
+        "clock": "8:50",
+        "description": "M.Mariota sacked at WAS 49 for -5 yards (J.Johnson). FUMBLES (J.Johnson) [J.Johnson], touched at 50, RECOVERED by TEN-K.Winston at WAS 45.Penalty on WAS-S.Diggs, Illegal Shift, declined.",
+        "home_wp_before": 0.5488,
+        "home_wp_after": 0.7258,
+        "delta_wp": 0.177,
+        "abs_delta_wp": 0.177,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
+        "play_label": "Fumble: Marcus Mariota / Kevin Winston Jr.",
+        "video_query": "Marcus Mariota Kevin Winston Jr. fumble Commanders Titans",
+        "video_query_v2": "Marcus Mariota Kevin Winston Jr. fumble Commanders Titans",
+        "video_url": "https://www.youtube.com/results?search_query=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Fumble: Marcus Mariota / Kevin Winston Jr. (WSH @ TEN Q4)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Marcus+Mariota+Kevin+Winston+Jr.+fumble+Commanders+Titans&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187310240",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.3762,
+          "delta_wp": 0.0082,
+          "label": "D.Stevens kicks 65 yards from WAS 35 to TEN 0. J.Chestnut pushed ob at TEN 27 for 27 yards",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "40187310279",
+          "qtr": 1,
+          "clock": "14:42",
+          "home_wp": 0.5303,
+          "delta_wp": 0.1541,
+          "label": "Cam Ward a Carnell Tate TD (83 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 3,
+          "play_id": "401873102212",
+          "qtr": 1,
+          "clock": "14:00",
+          "home_wp": 0.5737,
+          "delta_wp": 0.0193,
+          "label": "(Shotgun) J.Daniels pass incomplete short right to C.Okonkwo (C.Flott). WAS-J.Daniels was ",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873102333",
+          "qtr": 1,
+          "clock": "13:00",
+          "home_wp": 0.5352,
+          "delta_wp": 0.0098,
+          "label": "T.Morstead punts 45 yards to WAS 21, Center-M.Cox, fair catch by N.DeGennaro.",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873102461",
+          "qtr": 1,
+          "clock": "11:28",
+          "home_wp": 0.5633,
+          "delta_wp": 0.0003,
+          "label": "Official Timeout at 11:28.",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873102597",
+          "qtr": 1,
+          "clock": "9:16",
+          "home_wp": 0.5753,
+          "delta_wp": 0.0156,
+          "label": "(Shotgun) C.Ward pass short right to D.Bellinger to TEN 40 for 7 yards (T.Amos).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873102758",
+          "qtr": 1,
+          "clock": "6:46",
+          "home_wp": 0.6303,
+          "delta_wp": 0.0112,
+          "label": "J.Slye 28 yard field goal is GOOD, Center-M.Cox, Holder-T.Morstead.",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873102934",
+          "qtr": 1,
+          "clock": "5:55",
+          "home_wp": 0.6163,
+          "delta_wp": 0.0115,
+          "label": "(Shotgun) J.Croskey-Merritt up the middle to TEN 39 for 1 yard (J.Johnson; J.Martin).",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018731021067",
+          "qtr": 1,
+          "clock": "2:56",
+          "home_wp": 0.6167,
+          "delta_wp": 0.0113,
+          "label": "(Shotgun) C.Ward pass short left to C.Tate to TEN 20 for 11 yards (T.Amos; J.Reaves).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731021211",
+          "qtr": 1,
+          "clock": "0:33",
+          "home_wp": 0.6734,
+          "delta_wp": 0.0055,
+          "label": "T.Pollard up the middle to TEN 21 for 6 yards (D.Wise).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731021363",
+          "qtr": 2,
+          "clock": "12:49",
+          "home_wp": 0.665,
+          "delta_wp": 0.0005,
+          "label": "Official Timeout at 12:49.",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731021482",
+          "qtr": 2,
+          "clock": "10:50",
+          "home_wp": 0.6948,
+          "delta_wp": -0.0158,
+          "label": "T.Pollard up the middle to TEN 38 for 1 yard (D.Wise).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731021632",
+          "qtr": 2,
+          "clock": "7:07",
+          "home_wp": 0.7625,
+          "delta_wp": 0.0131,
+          "label": "J.Slye 27 yard field goal is GOOD, Center-M.Cox, Holder-T.Morstead.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731021748",
+          "qtr": 2,
+          "clock": "5:17",
+          "home_wp": 0.7484,
+          "delta_wp": 0.0187,
+          "label": "(Shotgun) M.Mariota pass incomplete deep left to D.Brown (C.Flott).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731021888",
+          "qtr": 2,
+          "clock": "3:16",
+          "home_wp": 0.7859,
+          "delta_wp": -0.0087,
+          "label": "(No Huddle, Shotgun) T.Pollard right guard to TEN 21 for 2 yards (S.Styles).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731022038",
+          "qtr": 2,
+          "clock": "0:39",
+          "home_wp": 0.7743,
+          "delta_wp": -0.0117,
+          "label": "(Shotgun) M.Mariota scrambles right end ran ob at WAS 49 for 10 yards (A.Hill).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731022208",
+          "qtr": 2,
+          "clock": "0:00",
+          "home_wp": 0.7749,
+          "delta_wp": 0.0338,
+          "label": "D.Stevens 42 yard field goal is GOOD, Center-T.Ott, Holder-T.Way.",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731022365",
+          "qtr": 3,
+          "clock": "12:32",
+          "home_wp": 0.6504,
+          "delta_wp": -0.0413,
+          "label": "M.Mariota pass deep right to S.Diggs to TEN 28 for 21 yards (T.Adams).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731022510",
+          "qtr": 3,
+          "clock": "8:36",
+          "home_wp": 0.5423,
+          "delta_wp": -0.0522,
+          "label": "J.Croskey-Merritt right guard for 3 yards, TOUCHDOWN. D.Stevens extra point is GOOD, Cente",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731022649",
+          "qtr": 3,
+          "clock": "6:35",
+          "home_wp": 0.5268,
+          "delta_wp": -0.0529,
+          "label": "(No Huddle, Shotgun) C.Ward pass short right to X.Restrepo to WAS 46 for 3 yards (N.Cross)",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731022796",
+          "qtr": 3,
+          "clock": "3:56",
+          "home_wp": 0.7016,
+          "delta_wp": 0.055,
+          "label": "(No Huddle, Shotgun) C.Ward pass short middle to X.Restrepo to WAS 15 for 14 yards (J.Reav",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731022935",
+          "qtr": 3,
+          "clock": "0:23",
+          "home_wp": 0.8229,
+          "delta_wp": 0.0891,
+          "label": "(Shotgun) C.Ward scrambles up the middle for 3 yards, TOUCHDOWN. J.Slye extra point is GOO",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731023086",
+          "qtr": 4,
+          "clock": "14:03",
+          "home_wp": 0.7172,
+          "delta_wp": -0.056,
+          "label": "(No Huddle, Shotgun) M.Mariota pass short right to B.Sinnott pushed ob at TEN 20 for 18 ya",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731023111",
+          "qtr": 4,
+          "clock": "13:24",
+          "home_wp": 0.5964,
+          "delta_wp": -0.1208,
+          "label": "(Shotgun) M.Mariota scrambles up the middle for 20 yards, TOUCHDOWN. D.Stevens extra point",
+          "is_critical": true
+        },
+        {
+          "step": 25,
+          "play_id": "4018731023231",
+          "qtr": 4,
+          "clock": "12:20",
+          "home_wp": 0.5612,
+          "delta_wp": -0.0761,
+          "label": "(No Huddle, Shotgun) T.Pollard up the middle to TEN 39 for no gain (F.Luvu).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731023379",
+          "qtr": 4,
+          "clock": "9:44",
+          "home_wp": 0.591,
+          "delta_wp": -0.0022,
+          "label": "T.Morstead punts 40 yards to WAS 15, Center-M.Cox. M.Sainristil to WAS 21 for 6 yards (E.H",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731023437",
+          "qtr": 4,
+          "clock": "8:55",
+          "home_wp": 0.5488,
+          "delta_wp": 0.053,
+          "label": "(Shotgun) M.Mariota pass incomplete deep left to T.Burks.",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731023460",
+          "qtr": 4,
+          "clock": "8:50",
+          "home_wp": 0.7258,
+          "delta_wp": 0.177,
+          "label": "Fumble: Marcus Mariota / Kevin Winston Jr.",
+          "is_critical": true
+        },
+        {
+          "step": 29,
+          "play_id": "4018731023523",
+          "qtr": 4,
+          "clock": "8:01",
+          "home_wp": 0.7335,
+          "delta_wp": 0.0479,
+          "label": "(No Huddle, Shotgun) C.Ward pass incomplete short right to C.Tate.PENALTY on WAS-C.Omenihu",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731023674",
+          "qtr": 4,
+          "clock": "4:21",
+          "home_wp": 0.8266,
+          "delta_wp": -0.0203,
+          "label": "(Shotgun) T.Pollard left guard to WAS 15 for no gain (F.Luvu).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731023696",
+          "qtr": 4,
+          "clock": "3:34",
+          "home_wp": 0.9812,
+          "delta_wp": 0.1546,
+          "label": "Cam Ward a Elic Ayomanor TD (15 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 32,
+          "play_id": "4018731023859",
+          "qtr": 4,
+          "clock": "2:31",
+          "home_wp": 0.9737,
+          "delta_wp": 0.0057,
+          "label": "(Shotgun) M.Mariota pass incomplete short right.",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731024015",
+          "qtr": 4,
+          "clock": "1:53",
+          "home_wp": 0.9527,
+          "delta_wp": -0.0463,
+          "label": "C.Ward kneels to WAS 49 for -1 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731024066",
+          "qtr": 4,
+          "clock": "0:38",
+          "home_wp": 0.9875,
+          "delta_wp": 0.0191,
+          "label": "C.Ward kneels to TEN 49 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873101",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+      "short_name": "LAC @ TB",
+      "date": "2026-12-06T18:00Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "27",
+        "abbreviation": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "score": 20,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+      },
+      "away_team": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers",
+        "score": 12,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "win_probability": {
+        "home_wp": 1.0,
+        "away_wp": 0.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873101",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873101"
+      },
+      "critical_moments": [],
+      "hinge_play": {
+        "play_id": "4018731011581",
+        "qtr": 2,
+        "clock": "2:58",
+        "description": "B.Mayfield pass short left to B.Irving to LAC 44 for 11 yards (E.Molden).",
+        "home_wp_before": 0.6897,
+        "home_wp_after": 0.7935,
+        "delta_wp": 0.1038,
+        "abs_delta_wp": 0.1038,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873101",
+        "play_label": "Baker Mayfield a Bucky Irving (11 yds)",
+        "video_query": "Baker Mayfield Bucky Irving 11 yard catch Chargers Buccaneers",
+        "video_query_v2": "Baker Mayfield Bucky Irving 11 yard catch Chargers Buccaneers",
+        "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/41e81dcc-be76-4658-ac7a-f9a874dac6f3/41e81dcc-be76-4658-ac7a-f9a874dac6f3.mp4",
+        "video_source": "ESPN Video Oficial",
+        "video_title": "Baker Mayfield connects with Bucky Irving for Bucs TD",
+        "has_direct_video": true,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Baker+Mayfield+Bucky+Irving+11+yard+catch+Chargers+Buccaneers&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Baker+Mayfield+Bucky+Irving+11+yard+catch+Chargers+Buccaneers&f=video",
+        "exceeds_threshold": false
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187310140",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.7346,
+          "delta_wp": 0.0175,
+          "label": "C.Dicker kicks 66 yards from LAC 35 to TB -1. K.Johnson to TB 28 for 29 yards (K.Williamso",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873101132",
+          "qtr": 1,
+          "clock": "13:03",
+          "home_wp": 0.7274,
+          "delta_wp": -0.02,
+          "label": "B.Irving left tackle to TB 42 for -1 yards (K.Mack, M.Wax).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873101228",
+          "qtr": 1,
+          "clock": "10:28",
+          "home_wp": 0.7745,
+          "delta_wp": 0.0282,
+          "label": "(Shotgun) B.Mayfield scrambles up the middle to LAC 31 for 7 yards (T.Dye).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873101320",
+          "qtr": 1,
+          "clock": "8:15",
+          "home_wp": 0.7562,
+          "delta_wp": 0.0265,
+          "label": "C.McLaughlin 49 yard field goal is GOOD, Center-E.Deckers, Holder-R.Dixon.",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873101397",
+          "qtr": 1,
+          "clock": "7:40",
+          "home_wp": 0.7541,
+          "delta_wp": 0.0058,
+          "label": "(Shotgun) O.Hampton right end to LAC 33 for 3 yards (J.Trotter).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873101488",
+          "qtr": 1,
+          "clock": "4:47",
+          "home_wp": 0.7135,
+          "delta_wp": 0.0102,
+          "label": "(Shotgun) J.Herbert pass short right to D.Njoku to TB 23 for no gain (J.Trotter; Z.McCollu",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873101556",
+          "qtr": 1,
+          "clock": "3:55",
+          "home_wp": 0.7293,
+          "delta_wp": 0.0178,
+          "label": "C.Dicker kicks 63 yards from LAC 35 to TB 2. S.Tucker to TB 38 for 36 yards (R.Mickens).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873101658",
+          "qtr": 1,
+          "clock": "1:43",
+          "home_wp": 0.7396,
+          "delta_wp": -0.0221,
+          "label": "PENALTY on TB-E.Egbuka, False Start, 5 yards, enforced at LAC 27 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873101772",
+          "qtr": 2,
+          "clock": "14:57",
+          "home_wp": 0.6992,
+          "delta_wp": -0.059,
+          "label": "(Shotgun) B.Mayfield pass short right to C.Godwin to LAC 2 for 8 yards (C.Hart). FUMBLES (",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "401873101934",
+          "qtr": 2,
+          "clock": "13:04",
+          "home_wp": 0.6562,
+          "delta_wp": -0.0073,
+          "label": "O.Hampton right end to LAC 30 for -1 yards (J.Trotter).PENALTY on TB-V.Vea, Defensive Hold",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731011031",
+          "qtr": 2,
+          "clock": "11:49",
+          "home_wp": 0.7155,
+          "delta_wp": -0.0001,
+          "label": "Official Timeout at 11:49.",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731011143",
+          "qtr": 2,
+          "clock": "10:08",
+          "home_wp": 0.7427,
+          "delta_wp": -0.009,
+          "label": "B.Irving left guard to LAC 31 for 2 yards (J.Caldwell; G.Smith).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731011274",
+          "qtr": 2,
+          "clock": "8:34",
+          "home_wp": 0.7381,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 08:34.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731011355",
+          "qtr": 2,
+          "clock": "7:24",
+          "home_wp": 0.69,
+          "delta_wp": -0.0191,
+          "label": "O.Hampton left tackle to TB 41 for 6 yards (T.Smith).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731011440",
+          "qtr": 2,
+          "clock": "5:05",
+          "home_wp": 0.7713,
+          "delta_wp": -0.0002,
+          "label": "Official Timeout at 05:05.",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731011552",
+          "qtr": 2,
+          "clock": "3:08",
+          "home_wp": 0.7795,
+          "delta_wp": 0.044,
+          "label": "B.Irving up the middle to TB 44 for no gain (T.Jefferson).The Replay Official reviewed the",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731011567",
+          "qtr": 2,
+          "clock": "3:01",
+          "home_wp": 0.6897,
+          "delta_wp": -0.0898,
+          "label": "Official Timeout at 03:01.",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731011581",
+          "qtr": 2,
+          "clock": "2:58",
+          "home_wp": 0.7935,
+          "delta_wp": 0.1038,
+          "label": "B.Mayfield pass short left to B.Irving to LAC 44 for 11 yards (E.Molden).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731011662",
+          "qtr": 2,
+          "clock": "2:00",
+          "home_wp": 0.8069,
+          "delta_wp": 0.0328,
+          "label": "(Shotgun) B.Mayfield pass short middle to C.Otton to LAC 34 for 10 yards (R.Mickens).",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731011784",
+          "qtr": 2,
+          "clock": "0:47",
+          "home_wp": 0.8295,
+          "delta_wp": 0.0566,
+          "label": "(Shotgun) B.Mayfield pass deep right to T.Hurst pushed ob at LAC 16 for 20 yards (R.Micken",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731011885",
+          "qtr": 2,
+          "clock": "0:28",
+          "home_wp": 0.8753,
+          "delta_wp": -0.0009,
+          "label": "(Shotgun) J.Herbert pass short middle to Q.Johnston to LAC 33 for 5 yards (I.Melifonwu).",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731012011",
+          "qtr": 2,
+          "clock": "0:03",
+          "home_wp": 0.8806,
+          "delta_wp": -0.0101,
+          "label": "B.Mayfield kneels to TB 2 for no gain.",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731012143",
+          "qtr": 3,
+          "clock": "14:07",
+          "home_wp": 0.8691,
+          "delta_wp": 0.0035,
+          "label": "(Shotgun) K.Mitchell right end to LAC 44 for 1 yard (Z.McCollum).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731012235",
+          "qtr": 3,
+          "clock": "11:57",
+          "home_wp": 0.8289,
+          "delta_wp": -0.0281,
+          "label": "(Shotgun) J.Herbert pass short left to D.Njoku ran ob at TB 23 for 12 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731012339",
+          "qtr": 3,
+          "clock": "9:23",
+          "home_wp": 0.825,
+          "delta_wp": 0.0153,
+          "label": "O.Hampton left tackle to TB 11 for 1 yard (C.Rozeboom; J.Parrish).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731012418",
+          "qtr": 3,
+          "clock": "7:16",
+          "home_wp": 0.8495,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 07:16.",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731012508",
+          "qtr": 3,
+          "clock": "6:22",
+          "home_wp": 0.8781,
+          "delta_wp": 0.0481,
+          "label": "(Shotgun) B.Mayfield pass deep middle to T.Hurst to TB 45 for 17 yards (E.Molden; G.Smith)",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731012600",
+          "qtr": 3,
+          "clock": "4:04",
+          "home_wp": 0.8752,
+          "delta_wp": 0.0015,
+          "label": "(Shotgun) B.Irving right guard to LAC 40 for 4 yards (K.Mack).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731012686",
+          "qtr": 3,
+          "clock": "2:32",
+          "home_wp": 0.7941,
+          "delta_wp": 0.0319,
+          "label": "O.Hampton right end to TB 30 for -2 yards (Z.McCollum, R.Bain).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731012795",
+          "qtr": 4,
+          "clock": "15:00",
+          "home_wp": 0.7781,
+          "delta_wp": 0.0171,
+          "label": "(Shotgun) J.Herbert pass incomplete short right to L.McConkey.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731012861",
+          "qtr": 4,
+          "clock": "14:49",
+          "home_wp": 0.8119,
+          "delta_wp": 0.0227,
+          "label": "C.Dicker kicks 58 yards from LAC 35 to TB 7. K.Johnson ran ob at TB 37 for 30 yards (T.Jef",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731012965",
+          "qtr": 4,
+          "clock": "12:40",
+          "home_wp": 0.8084,
+          "delta_wp": -0.0227,
+          "label": "B.Mayfield pass incomplete deep left [J.Eboigbe].",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731013055",
+          "qtr": 4,
+          "clock": "11:02",
+          "home_wp": 0.8399,
+          "delta_wp": -0.0113,
+          "label": "(Shotgun) E.Egbuka pass incomplete deep right to C.Godwin [A.Smith].",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731013164",
+          "qtr": 4,
+          "clock": "8:59",
+          "home_wp": 0.9195,
+          "delta_wp": 0.0331,
+          "label": "(Shotgun) B.Mayfield pass short left to E.Egbuka to LAC 4 for 6 yards (C.Hart).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731013260",
+          "qtr": 4,
+          "clock": "6:54",
+          "home_wp": 0.8657,
+          "delta_wp": 0.0005,
+          "label": "Official Timeout at 06:54.",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018731013361",
+          "qtr": 4,
+          "clock": "6:50",
+          "home_wp": 0.9677,
+          "delta_wp": 0.0045,
+          "label": "(Shotgun) J.Herbert pass short left to T.Harris to LAC 23 for 3 yards (J.Parrish).",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731013458",
+          "qtr": 4,
+          "clock": "5:07",
+          "home_wp": 0.9509,
+          "delta_wp": -0.0077,
+          "label": "(No Huddle, Shotgun) J.Herbert pass short middle to Q.Johnston to TB 45 for 15 yards (J.Pa",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018731013560",
+          "qtr": 4,
+          "clock": "3:52",
+          "home_wp": 0.9608,
+          "delta_wp": 0.0096,
+          "label": "(Shotgun) J.Herbert pass incomplete deep right to T.Harris (K.Scott) [A.Muhammad].",
+          "is_critical": false
+        },
+        {
+          "step": 39,
+          "play_id": "4018731013647",
+          "qtr": 4,
+          "clock": "3:32",
+          "home_wp": 0.9609,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 03:32.",
+          "is_critical": false
+        },
+        {
+          "step": 40,
+          "play_id": "4018731013741",
+          "qtr": 4,
+          "clock": "3:15",
+          "home_wp": 0.9831,
+          "delta_wp": 0.0145,
+          "label": "(Shotgun) B.Mayfield pass short left to E.Egbuka to TB 44 for 4 yards (D.Phillips).",
+          "is_critical": false
+        },
+        {
+          "step": 41,
+          "play_id": "4018731013857",
+          "qtr": 4,
+          "clock": "1:16",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "B.Mayfield kneels to LAC 36 for -1 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 42,
+          "play_id": "4018731013879",
+          "qtr": 4,
+          "clock": "0:39",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "B.Mayfield kneels to LAC 37 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
     {
       "event_id": "401873096",
       "week": 13,
@@ -61806,426 +65097,6 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873098",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Detroit Lions at Atlanta Falcons",
-      "short_name": "DET @ ATL",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "1",
-        "abbreviation": "ATL",
-        "name": "Atlanta Falcons",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
-      },
-      "away_team": {
-        "id": "8",
-        "abbreviation": "DET",
-        "name": "Detroit Lions",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873098/lions-falcons",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873098",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873098"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873100",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Jacksonville Jaguars at Chicago Bears",
-      "short_name": "JAX @ CHI",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "3",
-        "abbreviation": "CHI",
-        "name": "Chicago Bears",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
-      },
-      "away_team": {
-        "id": "30",
-        "abbreviation": "JAX",
-        "name": "Jacksonville Jaguars",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873100/jaguars-bears",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873100",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873100"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873097",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Cincinnati Bengals at Cleveland Browns",
-      "short_name": "CIN @ CLE",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "5",
-        "abbreviation": "CLE",
-        "name": "Cleveland Browns",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
-      },
-      "away_team": {
-        "id": "4",
-        "abbreviation": "CIN",
-        "name": "Cincinnati Bengals",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873097/bengals-browns",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873097",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873097"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873102",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Washington Commanders at Tennessee Titans",
-      "short_name": "WSH @ TEN",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "10",
-        "abbreviation": "TEN",
-        "name": "Tennessee Titans",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-      },
-      "away_team": {
-        "id": "28",
-        "abbreviation": "WSH",
-        "name": "Washington Commanders",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873102/commanders-titans",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873102",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873102"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873099",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Green Bay Packers at New Orleans Saints",
-      "short_name": "GB @ NO",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "18",
-        "abbreviation": "NO",
-        "name": "New Orleans Saints",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
-      },
-      "away_team": {
-        "id": "9",
-        "abbreviation": "GB",
-        "name": "Green Bay Packers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873099/packers-saints",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873099",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873099"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873095",
-      "week": 13,
-      "season_type": "REG",
-      "name": "San Francisco 49ers at New York Giants",
-      "short_name": "SF @ NYG",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "19",
-        "abbreviation": "NYG",
-        "name": "New York Giants",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-      },
-      "away_team": {
-        "id": "25",
-        "abbreviation": "SF",
-        "name": "San Francisco 49ers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873095/49ers-giants",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873095",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873095"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873101",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
-      "short_name": "LAC @ TB",
-      "date": "2026-12-06T18:00Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/6 - 1:00 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "27",
-        "abbreviation": "TB",
-        "name": "Tampa Bay Buccaneers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
-      },
-      "away_team": {
-        "id": "24",
-        "abbreviation": "LAC",
-        "name": "Los Angeles Chargers",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873101/chargers-buccaneers",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873101",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873101"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
           "is_critical": false
         }
       ]
