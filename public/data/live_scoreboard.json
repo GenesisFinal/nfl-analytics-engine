@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:22:47.770394+00:00",
+  "updated_at": "2026-12-08T10:32:02.201511+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -21,8 +21,8 @@
     13
   ],
   "total_games": 193,
-  "completed_games": 192,
-  "hinge_games_count": 129,
+  "completed_games": 193,
+  "hinge_games_count": 130,
   "games": [
     {
       "event_id": "401873096",
@@ -6120,6 +6120,508 @@
           "home_wp": 1.0,
           "delta_wp": 0.0437,
           "label": "C.Boswell 32 yard field goal is GOOD, Center-C.Kuntz, Holder-C.Johnston.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873108",
+      "week": 13,
+      "season_type": "REG",
+      "name": "Dallas Cowboys at Seattle Seahawks",
+      "short_name": "DAL @ SEA",
+      "date": "2026-12-08T01:15Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks",
+        "score": 36,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+      },
+      "away_team": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys",
+        "score": 10,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+      },
+      "win_probability": {
+        "home_wp": 1.0,
+        "away_wp": 0.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873108",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873108"
+      },
+      "critical_moments": [
+        {
+          "play_id": "401873108116",
+          "qtr": 1,
+          "clock": "13:32",
+          "description": "(Shotgun) D.Prescott pass deep left to C.Lamb for 67 yards, TOUCHDOWN. B.Aubrey extra point is GOOD, Center-T.Sieg, Holder-B.Anger.",
+          "home_wp_before": 0.5793,
+          "home_wp_after": 0.4313,
+          "delta_wp": -0.148,
+          "abs_delta_wp": 0.148,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873108",
+          "play_label": "Dak Prescott a CeeDee Lamb TD (67 yds)",
+          "video_query": "Dak Prescott CeeDee Lamb 67 yard touchdown Cowboys Seahawks",
+          "video_query_v2": "Dak Prescott CeeDee Lamb 67 yard touchdown Cowboys Seahawks",
+          "video_url": "https://www.youtube.com/results?search_query=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Dak Prescott a CeeDee Lamb TD (67 yds) (DAL @ SEA Q1)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "401873108116",
+        "qtr": 1,
+        "clock": "13:32",
+        "description": "(Shotgun) D.Prescott pass deep left to C.Lamb for 67 yards, TOUCHDOWN. B.Aubrey extra point is GOOD, Center-T.Sieg, Holder-B.Anger.",
+        "home_wp_before": 0.5793,
+        "home_wp_after": 0.4313,
+        "delta_wp": -0.148,
+        "abs_delta_wp": 0.148,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873108",
+        "play_label": "Dak Prescott a CeeDee Lamb TD (67 yds)",
+        "video_query": "Dak Prescott CeeDee Lamb 67 yard touchdown Cowboys Seahawks",
+        "video_query_v2": "Dak Prescott CeeDee Lamb 67 yard touchdown Cowboys Seahawks",
+        "video_url": "https://www.youtube.com/results?search_query=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Dak Prescott a CeeDee Lamb TD (67 yds) (DAL @ SEA Q1)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Dak+Prescott+CeeDee+Lamb+67+yard+touchdown+Cowboys+Seahawks&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187310841",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5758,
+          "delta_wp": -0.019,
+          "label": "J.Myers kicks 61 yards from SEA 35 to DAL 4. C.Brown pushed ob at DAL 26 for 22 yards (B.R",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "40187310891",
+          "qtr": 1,
+          "clock": "14:23",
+          "home_wp": 0.5793,
+          "delta_wp": -0.0085,
+          "label": "J.Williams left end to DAL 33 for 5 yards (E.Jones).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873108116",
+          "qtr": 1,
+          "clock": "13:32",
+          "home_wp": 0.4313,
+          "delta_wp": -0.148,
+          "label": "Dak Prescott a CeeDee Lamb TD (67 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 4,
+          "play_id": "401873108150",
+          "qtr": 1,
+          "clock": "13:32",
+          "home_wp": 0.4293,
+          "delta_wp": -0.002,
+          "label": "Official Timeout at 13:32.",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873108244",
+          "qtr": 1,
+          "clock": "12:08",
+          "home_wp": 0.552,
+          "delta_wp": 0.0255,
+          "label": "(Shotgun) S.Darnold pass short left to V.Jones pushed ob at DAL 10 for 8 yards (C.Durant).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873108375",
+          "qtr": 1,
+          "clock": "10:28",
+          "home_wp": 0.5741,
+          "delta_wp": 0.0193,
+          "label": "Z.Charbonnet left end for 2 yards, TOUCHDOWN. J.Myers extra point is GOOD, Center-J.Bobenm",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873108476",
+          "qtr": 1,
+          "clock": "9:38",
+          "home_wp": 0.5458,
+          "delta_wp": -0.0195,
+          "label": "B.Jones reported in as eligible.  D.Prescott pass short left to C.Lamb pushed ob at DAL 45",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873108587",
+          "qtr": 1,
+          "clock": "7:19",
+          "home_wp": 0.4737,
+          "delta_wp": -0.0407,
+          "label": "(Shotgun) J.Williams up the middle to SEA 21 for 7 yards (D.Witherspoon, J.Love).  The bal",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "401873108689",
+          "qtr": 1,
+          "clock": "5:04",
+          "home_wp": 0.5337,
+          "delta_wp": 0.0811,
+          "label": "D.Prescott pass incomplete short left to B.Spann-Ford.",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "401873108762",
+          "qtr": 1,
+          "clock": "4:49",
+          "home_wp": 0.5167,
+          "delta_wp": -0.0044,
+          "label": "Z.Charbonnet left guard to SEA 25 for 4 yards (J.Bullard).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "401873108859",
+          "qtr": 1,
+          "clock": "2:59",
+          "home_wp": 0.5634,
+          "delta_wp": 0.0347,
+          "label": "(Shotgun) S.Darnold pass short right to J.Smith-Njigba to DAL 47 for 5 yards (C.Downs).PEN",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "401873108977",
+          "qtr": 1,
+          "clock": "0:52",
+          "home_wp": 0.6478,
+          "delta_wp": -0.003,
+          "label": "Z.Charbonnet up the middle to DAL 1 for 1 yard (S.James).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731081108",
+          "qtr": 2,
+          "clock": "14:25",
+          "home_wp": 0.6934,
+          "delta_wp": 0.0115,
+          "label": "(Shotgun) D.Prescott pass incomplete deep left to G.Pickens.",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731081194",
+          "qtr": 2,
+          "clock": "13:29",
+          "home_wp": 0.7593,
+          "delta_wp": 0.0437,
+          "label": "S.Darnold pass deep right to A.Barner to DAL 31 for 34 yards (D.Winters).",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731081296",
+          "qtr": 2,
+          "clock": "10:56",
+          "home_wp": 0.8033,
+          "delta_wp": -0.0001,
+          "label": "Z.Charbonnet up the middle to DAL 2 for 2 yards (M.Lawrence; E.Garcia).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731081392",
+          "qtr": 2,
+          "clock": "10:05",
+          "home_wp": 0.8146,
+          "delta_wp": -0.0023,
+          "label": "(Shotgun) D.Prescott scrambles up the middle to DAL 41 for 5 yards (M.Morris).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731081492",
+          "qtr": 2,
+          "clock": "8:39",
+          "home_wp": 0.8687,
+          "delta_wp": -0.0061,
+          "label": "(Shotgun) S.Darnold pass incomplete deep left to J.Smith-Njigba (J.Porter).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731081604",
+          "qtr": 2,
+          "clock": "7:13",
+          "home_wp": 0.9039,
+          "delta_wp": -0.0038,
+          "label": "(Shotgun) Z.Charbonnet left guard to DAL 9 for 5 yards (D.Winters; P.Locke).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731081705",
+          "qtr": 2,
+          "clock": "4:29",
+          "home_wp": 0.8842,
+          "delta_wp": 0.0014,
+          "label": "O.Oluwatimi and B.Hart reported in as eligible. Direct snap to A.Barner.  A.Barner up the ",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731081826",
+          "qtr": 2,
+          "clock": "4:03",
+          "home_wp": 0.9293,
+          "delta_wp": 0.0057,
+          "label": "(Shotgun) J.Williams right guard to DAL 29 for 1 yard (D.Lawrence; N.Emmanwori).",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731081904",
+          "qtr": 2,
+          "clock": "3:13",
+          "home_wp": 0.9406,
+          "delta_wp": 0.0003,
+          "label": "Official Timeout at 03:13.",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731081998",
+          "qtr": 2,
+          "clock": "2:00",
+          "home_wp": 0.965,
+          "delta_wp": 0.0161,
+          "label": "Z.Charbonnet right end to DAL 20 for 34 yards (D.Winters).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731082103",
+          "qtr": 2,
+          "clock": "0:57",
+          "home_wp": 0.975,
+          "delta_wp": 0.0043,
+          "label": "Z.Charbonnet left tackle to DAL 1 for 7 yards (R.Gary; P.Locke).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731082239",
+          "qtr": 2,
+          "clock": "0:18",
+          "home_wp": 0.968,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) S.Darnold pass short middle to R.Shaheed pushed ob at DAL 1 for 3 yards (J.Thomp",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731082366",
+          "qtr": 3,
+          "clock": "14:55",
+          "home_wp": 0.9665,
+          "delta_wp": -0.0048,
+          "label": "Z.Charbonnet left end to SEA 22 for 3 yards (Q.Williams; M.Lawrence).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731082462",
+          "qtr": 3,
+          "clock": "12:37",
+          "home_wp": 0.9775,
+          "delta_wp": 0.0074,
+          "label": "S.Darnold pass short middle to E.Wilson to 50 for 15 yards (S.James) [C.Downs].",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731082559",
+          "qtr": 3,
+          "clock": "9:49",
+          "home_wp": 0.9759,
+          "delta_wp": 0.0036,
+          "label": "M.Dickson punts 39 yards to DAL 7, Center-J.Bobenmoyer, out of bounds.",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731082631",
+          "qtr": 3,
+          "clock": "8:56",
+          "home_wp": 0.9742,
+          "delta_wp": -0.0013,
+          "label": "(Shotgun) D.Prescott scrambles left end to DAL 16 for 4 yards (J.Jobe).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731082719",
+          "qtr": 3,
+          "clock": "6:18",
+          "home_wp": 0.9749,
+          "delta_wp": -0.0026,
+          "label": "(Shotgun) D.Prescott pass short right to C.Lamb ran ob at DAL 31 for 5 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731082826",
+          "qtr": 3,
+          "clock": "3:51",
+          "home_wp": 0.9675,
+          "delta_wp": -0.0095,
+          "label": "(Shotgun) D.Prescott pass deep right to L.Schoonmaker ran ob at SEA 32 for 19 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731082927",
+          "qtr": 3,
+          "clock": "1:27",
+          "home_wp": 0.9634,
+          "delta_wp": -0.0162,
+          "label": "(Shotgun) D.Prescott pass short left to G.Pickens to SEA 16 for 9 yards (D.Witherspoon).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731083041",
+          "qtr": 4,
+          "clock": "14:20",
+          "home_wp": 0.98,
+          "delta_wp": 0.0136,
+          "label": "(Shotgun) D.Prescott sacked at SEA 10 for -5 yards (B.Murphy).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731083117",
+          "qtr": 4,
+          "clock": "12:46",
+          "home_wp": 0.9967,
+          "delta_wp": 0.001,
+          "label": "Z.Charbonnet up the middle to DAL 40 for 4 yards (D.Overshown; Q.Williams).",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731083205",
+          "qtr": 4,
+          "clock": "9:59",
+          "home_wp": 0.999,
+          "delta_wp": 0.0002,
+          "label": "Z.Charbonnet left end to DAL 22 for 2 yards (D.Ezeiruaku).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731083280",
+          "qtr": 4,
+          "clock": "8:24",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "J.Myers kicks 62 yards from SEA 35 to DAL 3. K.Miller to DAL 31 for 28 yards (C.O'Toole).",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018731083367",
+          "qtr": 4,
+          "clock": "7:25",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) J.Williams right guard to 50 for 8 yards (N.Emmanwori).",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731083467",
+          "qtr": 4,
+          "clock": "6:27",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) D.Prescott pass short right intended for C.Lamb INTERCEPTED by U.Nwos",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018731083559",
+          "qtr": 4,
+          "clock": "5:01",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "E.Wilson left end to DAL 24 for 1 yard (C.Downs).",
+          "is_critical": false
+        },
+        {
+          "step": 39,
+          "play_id": "4018731083616",
+          "qtr": 4,
+          "clock": "4:10",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 04:10.",
+          "is_critical": false
+        },
+        {
+          "step": 40,
+          "play_id": "4018731083707",
+          "qtr": 4,
+          "clock": "2:20",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "K.Miller right guard to SEA 48 for 2 yards (T.Knight).",
+          "is_critical": false
+        },
+        {
+          "step": 41,
+          "play_id": "4018731083806",
+          "qtr": 4,
+          "clock": "0:42",
+          "home_wp": 0.999,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) K.Miller up the middle to SEA 37 for 2 yards (R.Mills; T.Knight).",
           "is_critical": false
         }
       ]
@@ -67465,66 +67967,6 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873108",
-      "week": 13,
-      "season_type": "REG",
-      "name": "Dallas Cowboys at Seattle Seahawks",
-      "short_name": "DAL @ SEA",
-      "date": "2026-12-08T01:15Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/7 - 8:15 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "26",
-        "abbreviation": "SEA",
-        "name": "Seattle Seahawks",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
-      },
-      "away_team": {
-        "id": "6",
-        "abbreviation": "DAL",
-        "name": "Dallas Cowboys",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873108/cowboys-seahawks",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873108",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873108"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
           "is_critical": false
         }
       ]
