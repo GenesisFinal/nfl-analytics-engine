@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15T19:08:27.189114+00:00",
+  "updated_at": "2026-12-18T04:47:50.156005+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
   "preseason_excluded": true,
-  "week": 14,
+  "week": 15,
   "weeks_available": [
     1,
     2,
@@ -19,12 +19,515 @@
     11,
     12,
     13,
-    14
+    14,
+    15
   ],
-  "total_games": 208,
-  "completed_games": 208,
-  "hinge_games_count": 137,
+  "total_games": 224,
+  "completed_games": 209,
+  "hinge_games_count": 138,
   "games": [
+    {
+      "event_id": "401873124",
+      "week": 15,
+      "season_type": "REG",
+      "name": "San Francisco 49ers at Los Angeles Chargers",
+      "short_name": "SF @ LAC",
+      "date": "2026-12-18T01:15Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "24",
+        "abbreviation": "LAC",
+        "name": "Los Angeles Chargers",
+        "score": 21,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png"
+      },
+      "away_team": {
+        "id": "25",
+        "abbreviation": "SF",
+        "name": "San Francisco 49ers",
+        "score": 31,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png"
+      },
+      "win_probability": {
+        "home_wp": 0.0,
+        "away_wp": 1.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873124/49ers-chargers",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873124",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018731241296",
+          "qtr": 2,
+          "clock": "9:57",
+          "description": "C.Waitman kicks 65 yards from SF 35 to LAC 0. K.Mitchell ran ob at LAC 49 for 49 yards (J.Brown). PENALTY on LAC-L.Barton, Offensive Holding, 10 yards, enforced at LAC 30.",
+          "home_wp_before": 0.1774,
+          "home_wp_after": 0.0399,
+          "delta_wp": -0.1375,
+          "abs_delta_wp": 0.1375,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
+          "play_label": "Acarreo: Corliss Waitman (49 yds)",
+          "video_query": "Corliss Waitman 49 yard run 49ers Chargers",
+          "video_query_v2": "Corliss Waitman 49 yard run 49ers Chargers",
+          "video_url": "https://www.youtube.com/results?search_query=Corliss+Waitman+49+yard+run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Acarreo: Corliss Waitman (49 yds) (SF @ LAC Q2)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Corliss+Waitman+49+yard+run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Corliss+Waitman+49+yard+run+49ers+Chargers&f=video"
+        },
+        {
+          "play_id": "4018731241289",
+          "qtr": 2,
+          "clock": "9:57",
+          "description": "Official Timeout at 09:57.",
+          "home_wp_before": 0.0409,
+          "home_wp_after": 0.1774,
+          "delta_wp": 0.1365,
+          "abs_delta_wp": 0.1365,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
+          "play_label": "Jugada:",
+          "video_query": "run 49ers Chargers",
+          "video_query_v2": "run 49ers Chargers",
+          "video_url": "https://www.youtube.com/results?search_query=run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Jugada: (SF @ LAC Q2)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=run+49ers+Chargers&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018731241296",
+        "qtr": 2,
+        "clock": "9:57",
+        "description": "C.Waitman kicks 65 yards from SF 35 to LAC 0. K.Mitchell ran ob at LAC 49 for 49 yards (J.Brown). PENALTY on LAC-L.Barton, Offensive Holding, 10 yards, enforced at LAC 30.",
+        "home_wp_before": 0.1774,
+        "home_wp_after": 0.0399,
+        "delta_wp": -0.1375,
+        "abs_delta_wp": 0.1375,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873124",
+        "play_label": "Acarreo: Corliss Waitman (49 yds)",
+        "video_query": "Corliss Waitman 49 yard run 49ers Chargers",
+        "video_query_v2": "Corliss Waitman 49 yard run 49ers Chargers",
+        "video_url": "https://www.youtube.com/results?search_query=Corliss+Waitman+49+yard+run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Acarreo: Corliss Waitman (49 yds) (SF @ LAC Q2)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Corliss+Waitman+49+yard+run+49ers+Chargers&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Corliss+Waitman+49+yard+run+49ers+Chargers&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187312440",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.1448,
+          "delta_wp": 0.0049,
+          "label": "C.Waitman kicks 58 yards from SF 35 to LAC 7. D.Davis to LAC 34 for 27 yards (J.Brown). PE",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873124165",
+          "qtr": 1,
+          "clock": "12:32",
+          "home_wp": 0.1787,
+          "delta_wp": 0.0155,
+          "label": "(Shotgun) J.Herbert pass short right to Q.Johnston to SF 38 for 7 yards (N.Hobbs).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873124286",
+          "qtr": 1,
+          "clock": "11:22",
+          "home_wp": 0.1204,
+          "delta_wp": 0.0026,
+          "label": "C.McCaffrey right end to LAC 40 for 4 yards (K.Mack).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873124414",
+          "qtr": 1,
+          "clock": "10:30",
+          "home_wp": 0.0941,
+          "delta_wp": 0.0097,
+          "label": "(Shotgun) J.Herbert pass deep right to K.Lambert-Smith to 50 for 20 yards (R.Green). ** In",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873124557",
+          "qtr": 1,
+          "clock": "7:56",
+          "home_wp": 0.1294,
+          "delta_wp": 0.0067,
+          "label": "(Shotgun) O.Hampton up the middle to SF 7 for 7 yards (M.Sigle).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873124678",
+          "qtr": 1,
+          "clock": "5:09",
+          "home_wp": 0.1514,
+          "delta_wp": 0.0011,
+          "label": "Official Timeout at 05:09.",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873124792",
+          "qtr": 1,
+          "clock": "3:34",
+          "home_wp": 0.1199,
+          "delta_wp": 0.0004,
+          "label": "(No Huddle) B.Purdy pass short middle to D.Samuel to LAC 26 for 4 yards (D.Phillips).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873124897",
+          "qtr": 1,
+          "clock": "1:40",
+          "home_wp": 0.0879,
+          "delta_wp": 0.0073,
+          "label": "C.Waitman kicks 61 yards from SF 35 to LAC 4. D.Davis pushed ob at LAC 21 for 17 yards (A.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018731241046",
+          "qtr": 2,
+          "clock": "14:52",
+          "home_wp": 0.0875,
+          "delta_wp": 0.0045,
+          "label": "(Shotgun) K.Black right guard to SF 19 for 2 yards (M.Wax; D.Phillips).",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731241172",
+          "qtr": 2,
+          "clock": "11:40",
+          "home_wp": 0.0607,
+          "delta_wp": -0.0178,
+          "label": "(Shotgun) B.Purdy pass deep left to D.Samuel pushed ob at LAC 26 for 29 yards (D.Jackson).",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731241249",
+          "qtr": 2,
+          "clock": "9:57",
+          "home_wp": 0.0409,
+          "delta_wp": -0.013,
+          "label": "(Shotgun) B.Purdy pass short right to G.Kittle for 6 yards, TOUCHDOWN. Penalty on LAC-M.Wa",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731241289",
+          "qtr": 2,
+          "clock": "9:57",
+          "home_wp": 0.1774,
+          "delta_wp": 0.1365,
+          "label": "Jugada:",
+          "is_critical": true
+        },
+        {
+          "step": 13,
+          "play_id": "4018731241296",
+          "qtr": 2,
+          "clock": "9:57",
+          "home_wp": 0.0399,
+          "delta_wp": -0.1375,
+          "label": "Acarreo: Corliss Waitman (49 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 14,
+          "play_id": "4018731241422",
+          "qtr": 2,
+          "clock": "8:33",
+          "home_wp": 0.0376,
+          "delta_wp": -0.0001,
+          "label": "Official Timeout at 08:33.",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731241547",
+          "qtr": 2,
+          "clock": "6:22",
+          "home_wp": 0.0357,
+          "delta_wp": 0.0014,
+          "label": "C.McCaffrey right guard to SF 38 for 1 yard (C.Murphy; M.Wax).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731241644",
+          "qtr": 2,
+          "clock": "4:55",
+          "home_wp": 0.0315,
+          "delta_wp": -0.0017,
+          "label": "(Shotgun) J.Herbert pass incomplete short left to K.Lambert-Smith (R.Green).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731241781",
+          "qtr": 2,
+          "clock": "2:56",
+          "home_wp": 0.0437,
+          "delta_wp": 0.0114,
+          "label": "(Shotgun) B.Purdy pass deep left intended for D.Robinson INTERCEPTED by C.Hart [T.Tart] at",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731241940",
+          "qtr": 2,
+          "clock": "2:00",
+          "home_wp": 0.038,
+          "delta_wp": -0.0107,
+          "label": "(Shotgun) J.Herbert sacked at LAC 40 for -9 yards (O.Odighizuwa).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731242035",
+          "qtr": 2,
+          "clock": "0:49",
+          "home_wp": 0.0417,
+          "delta_wp": 0.0035,
+          "label": "C.McCaffrey left guard to SF 5 for 3 yards (T.Tuipulotu; D.James).",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731242189",
+          "qtr": 2,
+          "clock": "0:11",
+          "home_wp": 0.0375,
+          "delta_wp": -0.0068,
+          "label": "(No Huddle) J.Herbert spiked the ball to stop the clock.",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731242326",
+          "qtr": 3,
+          "clock": "14:55",
+          "home_wp": 0.0339,
+          "delta_wp": 0.006,
+          "label": "(Shotgun) B.Purdy pass incomplete deep right to K.Allen.",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731242440",
+          "qtr": 3,
+          "clock": "12:26",
+          "home_wp": 0.0162,
+          "delta_wp": -0.0115,
+          "label": "(Shotgun) B.Purdy pass deep left to M.Evans to LAC 6 for 42 yards (C.Hart).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731242583",
+          "qtr": 3,
+          "clock": "11:10",
+          "home_wp": 0.0044,
+          "delta_wp": 0.0007,
+          "label": "K.Black left guard to LAC 12 for 1 yard (T.Tart; D.Tomlinson).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731242703",
+          "qtr": 3,
+          "clock": "8:45",
+          "home_wp": 0.0075,
+          "delta_wp": -0.0001,
+          "label": "Official Timeout at 08:45.",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731242830",
+          "qtr": 3,
+          "clock": "6:35",
+          "home_wp": 0.0082,
+          "delta_wp": -0.0017,
+          "label": "(Shotgun) J.Herbert pass incomplete short right to K.Mitchell.",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731242936",
+          "qtr": 3,
+          "clock": "5:38",
+          "home_wp": 0.0098,
+          "delta_wp": 0.0003,
+          "label": "(Shotgun) B.Purdy pass incomplete short middle to M.Evans [T.Tuipulotu].",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731243068",
+          "qtr": 3,
+          "clock": "4:06",
+          "home_wp": 0.0047,
+          "delta_wp": -0.0001,
+          "label": "K.Black up the middle to SF 40 for 2 yards (M.Wax).",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731243155",
+          "qtr": 3,
+          "clock": "3:11",
+          "home_wp": 0.0042,
+          "delta_wp": -0.0003,
+          "label": "O.Hampton right end to LAC 7 for 3 yards (S.Valdez; N.Hobbs).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731243277",
+          "qtr": 3,
+          "clock": "1:00",
+          "home_wp": 0.0017,
+          "delta_wp": -0.0017,
+          "label": "(Shotgun) J.Herbert pass incomplete short middle to D.Njoku (M.Sigle, R.Green).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731243420",
+          "qtr": 4,
+          "clock": "14:14",
+          "home_wp": 0.0045,
+          "delta_wp": 0.0002,
+          "label": "(Shotgun) J.Herbert pass short right to O.Hampton to LAC 42 for no gain (D.Greenlaw).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731243543",
+          "qtr": 4,
+          "clock": "12:16",
+          "home_wp": 0.004,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) J.Herbert pass short right to D.Davis to SF 36 for 4 yards (U.Stout).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731243656",
+          "qtr": 4,
+          "clock": "11:13",
+          "home_wp": 0.001,
+          "delta_wp": -0.0003,
+          "label": "(Shotgun) B.Purdy pass short middle to G.Kittle to SF 47 for 12 yards (T.Jefferson).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731243769",
+          "qtr": 4,
+          "clock": "8:00",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "J.James up the middle to LAC 23 for -2 yards (T.Tart).",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731243883",
+          "qtr": 4,
+          "clock": "4:55",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(Run formation) PENALTY on SF, Delay of Game, 5 yards, enforced at LAC 2 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731243981",
+          "qtr": 4,
+          "clock": "4:46",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) J.Herbert pass short left to Q.Johnston to LAC 25 for 4 yards (S.Neal; R.Height)",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018731244101",
+          "qtr": 4,
+          "clock": "3:06",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(No Huddle, Shotgun) J.Herbert pass short middle to K.Mitchell to SF 38 for 3 yards (G.Wal",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731244247",
+          "qtr": 4,
+          "clock": "2:00",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) J.Herbert pass incomplete short right to Q.Johnston.",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018731244378",
+          "qtr": 4,
+          "clock": "1:37",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "J.James up the middle to LAC 25 for no gain (T.Tart; K.Mack).",
+          "is_critical": false
+        },
+        {
+          "step": 39,
+          "play_id": "4018731244532",
+          "qtr": 4,
+          "clock": "0:37",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "M.Jones kneels to LAC 47 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
     {
       "event_id": "401873109",
       "week": 14,
@@ -75060,6 +75563,906 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873125",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Seattle Seahawks at Philadelphia Eagles",
+      "short_name": "SEA @ PHI",
+      "date": "2026-12-19T22:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/19 - 5:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "21",
+        "abbreviation": "PHI",
+        "name": "Philadelphia Eagles",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png"
+      },
+      "away_team": {
+        "id": "26",
+        "abbreviation": "SEA",
+        "name": "Seattle Seahawks",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873125/seahawks-eagles",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873125",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873125"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873126",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Chicago Bears at Buffalo Bills",
+      "short_name": "CHI @ BUF",
+      "date": "2026-12-20T01:20Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/19 - 8:20 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "2",
+        "abbreviation": "BUF",
+        "name": "Buffalo Bills",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png"
+      },
+      "away_team": {
+        "id": "3",
+        "abbreviation": "CHI",
+        "name": "Chicago Bears",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873126/bears-bills",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873126",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873126"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873133",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Miami Dolphins at Green Bay Packers",
+      "short_name": "MIA @ GB",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "9",
+        "abbreviation": "GB",
+        "name": "Green Bay Packers",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png"
+      },
+      "away_team": {
+        "id": "15",
+        "abbreviation": "MIA",
+        "name": "Miami Dolphins",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873133/dolphins-packers",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873133",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873133"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873131",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Indianapolis Colts at Tennessee Titans",
+      "short_name": "IND @ TEN",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "10",
+        "abbreviation": "TEN",
+        "name": "Tennessee Titans",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+      },
+      "away_team": {
+        "id": "11",
+        "abbreviation": "IND",
+        "name": "Indianapolis Colts",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873131/colts-titans",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873131",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873131"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873130",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Cleveland Browns at New York Giants",
+      "short_name": "CLE @ NYG",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+      },
+      "away_team": {
+        "id": "5",
+        "abbreviation": "CLE",
+        "name": "Cleveland Browns",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873130/browns-giants",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873130",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873130"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873128",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Baltimore Ravens at Pittsburgh Steelers",
+      "short_name": "BAL @ PIT",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "23",
+        "abbreviation": "PIT",
+        "name": "Pittsburgh Steelers",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png"
+      },
+      "away_team": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873128/ravens-steelers",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873128",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873128"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873134",
+      "week": 15,
+      "season_type": "REG",
+      "name": "New Orleans Saints at Tampa Bay Buccaneers",
+      "short_name": "NO @ TB",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "27",
+        "abbreviation": "TB",
+        "name": "Tampa Bay Buccaneers",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png"
+      },
+      "away_team": {
+        "id": "18",
+        "abbreviation": "NO",
+        "name": "New Orleans Saints",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873134/saints-buccaneers",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873134",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873134"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873127",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Atlanta Falcons at Washington Commanders",
+      "short_name": "ATL @ WSH",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "28",
+        "abbreviation": "WSH",
+        "name": "Washington Commanders",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png"
+      },
+      "away_team": {
+        "id": "1",
+        "abbreviation": "ATL",
+        "name": "Atlanta Falcons",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873127/falcons-commanders",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873127",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873127"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873129",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Cincinnati Bengals at Carolina Panthers",
+      "short_name": "CIN @ CAR",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "29",
+        "abbreviation": "CAR",
+        "name": "Carolina Panthers",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png"
+      },
+      "away_team": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873129/bengals-panthers",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873129",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873129"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873132",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Jacksonville Jaguars at Houston Texans",
+      "short_name": "JAX @ HOU",
+      "date": "2026-12-20T18:00Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 1:00 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "34",
+        "abbreviation": "HOU",
+        "name": "Houston Texans",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png"
+      },
+      "away_team": {
+        "id": "30",
+        "abbreviation": "JAX",
+        "name": "Jacksonville Jaguars",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873132/jaguars-texans",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873132",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873132"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873135",
+      "week": 15,
+      "season_type": "REG",
+      "name": "New York Jets at Arizona Cardinals",
+      "short_name": "NYJ @ ARI",
+      "date": "2026-12-20T21:05Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 4:05 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "22",
+        "abbreviation": "ARI",
+        "name": "Arizona Cardinals",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png"
+      },
+      "away_team": {
+        "id": "20",
+        "abbreviation": "NYJ",
+        "name": "New York Jets",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873135/jets-cardinals",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873135",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873135"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873137",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Denver Broncos at Las Vegas Raiders",
+      "short_name": "DEN @ LV",
+      "date": "2026-12-20T21:25Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 4:25 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "13",
+        "abbreviation": "LV",
+        "name": "Las Vegas Raiders",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png"
+      },
+      "away_team": {
+        "id": "7",
+        "abbreviation": "DEN",
+        "name": "Denver Broncos",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873137/broncos-raiders",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873137",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873137"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873136",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Dallas Cowboys at Los Angeles Rams",
+      "short_name": "DAL @ LAR",
+      "date": "2026-12-20T21:25Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 4:25 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "14",
+        "abbreviation": "LAR",
+        "name": "Los Angeles Rams",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png"
+      },
+      "away_team": {
+        "id": "6",
+        "abbreviation": "DAL",
+        "name": "Dallas Cowboys",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873136/cowboys-rams",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873136",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873136"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873138",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Detroit Lions at Minnesota Vikings",
+      "short_name": "DET @ MIN",
+      "date": "2026-12-21T01:20Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/20 - 8:20 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+      },
+      "away_team": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873138"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873139",
+      "week": 15,
+      "season_type": "REG",
+      "name": "New England Patriots at Kansas City Chiefs",
+      "short_name": "NE @ KC",
+      "date": "2026-12-22T01:15Z",
+      "status": {
+        "state": "pre",
+        "detail": "12/21 - 8:15 PM EST",
+        "period": 0,
+        "clock": "0:00",
+        "completed": false
+      },
+      "home_team": {
+        "id": "12",
+        "abbreviation": "KC",
+        "name": "Kansas City Chiefs",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png"
+      },
+      "away_team": {
+        "id": "17",
+        "abbreviation": "NE",
+        "name": "New England Patriots",
+        "score": 0,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png"
+      },
+      "win_probability": {
+        "home_wp": 0.5,
+        "away_wp": 0.5
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873139/patriots-chiefs",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873139",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873139"
+      },
+      "critical_moments": [],
+      "hinge_play": null,
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff (Inicio 50/50)",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "qtr": 4,
+          "clock": "0:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Final del partido",
           "is_critical": false
         }
       ]
