@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:55:23.045731+00:00",
+  "updated_at": "2026-12-21T04:54:46.804283+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -23,501 +23,9 @@
     15
   ],
   "total_games": 224,
-  "completed_games": 222,
+  "completed_games": 223,
   "hinge_games_count": 149,
   "games": [
-    {
-      "event_id": "401873138",
-      "week": 15,
-      "season_type": "REG",
-      "name": "Detroit Lions at Minnesota Vikings",
-      "short_name": "DET @ MIN",
-      "date": "2026-12-21T01:20Z",
-      "status": {
-        "state": "in",
-        "detail": "6:51 - 4th",
-        "period": 4,
-        "clock": "6:51",
-        "completed": false
-      },
-      "home_team": {
-        "id": "16",
-        "abbreviation": "MIN",
-        "name": "Minnesota Vikings",
-        "score": 17,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
-      },
-      "away_team": {
-        "id": "8",
-        "abbreviation": "DET",
-        "name": "Detroit Lions",
-        "score": 27,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-      },
-      "win_probability": {
-        "home_wp": 0.0575,
-        "away_wp": 0.9425
-      },
-      "game_links": {
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873138",
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873138"
-      },
-      "critical_moments": [
-        {
-          "play_id": "4018731383087",
-          "qtr": 4,
-          "clock": "14:08",
-          "description": "(Shotgun) K.Cousins pass deep middle intended for J.Jefferson INTERCEPTED by D.Reed (T.Nowaske) at MIN 32. D.Reed for 32 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
-          "home_wp_before": 0.4501,
-          "home_wp_after": 0.225,
-          "delta_wp": -0.2251,
-          "abs_delta_wp": 0.2251,
-          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
-          "play_label": "D.J. Reed INT a Kirk Cousins",
-          "video_query": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
-          "video_query_v2": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
-          "video_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
-          "video_source": "Clip Puntual (<4m)",
-          "video_title": "Jugada Puntual: D.J. Reed INT a Kirk Cousins (DET @ MIN Q4)",
-          "has_direct_video": false,
-          "youtube_search_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
-          "x_video_url": "https://x.com/search?q=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&f=video"
-        },
-        {
-          "play_id": "4018731382349",
-          "qtr": 3,
-          "clock": "10:54",
-          "description": "J.Gibbs left guard for 57 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
-          "home_wp_before": 0.4629,
-          "home_wp_after": 0.2856,
-          "delta_wp": -0.1773,
-          "abs_delta_wp": 0.1773,
-          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
-          "play_label": "Jahmyr Gibbs TD (57 yds)",
-          "video_query": "Jahmyr Gibbs 57 yard touchdown run Lions Vikings",
-          "video_query_v2": "Jahmyr Gibbs 57 yard touchdown run Lions Vikings",
-          "video_url": "https://www.youtube.com/results?search_query=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&sp=EgIYAQ%3D%3D",
-          "video_source": "Clip Puntual (<4m)",
-          "video_title": "Jugada Puntual: Jahmyr Gibbs TD (57 yds) (DET @ MIN Q3)",
-          "has_direct_video": false,
-          "youtube_search_url": "https://www.youtube.com/results?search_query=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&sp=EgIYAQ%3D%3D",
-          "x_video_url": "https://x.com/search?q=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&f=video"
-        }
-      ],
-      "hinge_play": {
-        "play_id": "4018731383087",
-        "qtr": 4,
-        "clock": "14:08",
-        "description": "(Shotgun) K.Cousins pass deep middle intended for J.Jefferson INTERCEPTED by D.Reed (T.Nowaske) at MIN 32. D.Reed for 32 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
-        "home_wp_before": 0.4501,
-        "home_wp_after": 0.225,
-        "delta_wp": -0.2251,
-        "abs_delta_wp": 0.2251,
-        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
-        "play_label": "D.J. Reed INT a Kirk Cousins",
-        "video_query": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
-        "video_query_v2": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
-        "video_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
-        "video_source": "Clip Puntual (<4m)",
-        "video_title": "Jugada Puntual: D.J. Reed INT a Kirk Cousins (DET @ MIN Q4)",
-        "has_direct_video": false,
-        "youtube_search_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
-        "x_video_url": "https://x.com/search?q=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&f=video",
-        "exceeds_threshold": true
-      },
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "play_id": "40187313839",
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.4738,
-          "delta_wp": -0.0332,
-          "label": "W.Reichard kicks 56 yards from MIN 35 to DET 9. J.Small to DET 37 for 28 yards (J.Golday).",
-          "is_critical": false
-        },
-        {
-          "step": 2,
-          "play_id": "401873138131",
-          "qtr": 1,
-          "clock": "13:04",
-          "home_wp": 0.4559,
-          "delta_wp": 0.01,
-          "label": "(Shotgun) J.Goff pass short right to J.Gibbs to MIN 41 for 3 yards (B.Murphy).",
-          "is_critical": false
-        },
-        {
-          "step": 3,
-          "play_id": "401873138238",
-          "qtr": 1,
-          "clock": "10:30",
-          "home_wp": 0.3958,
-          "delta_wp": 0.002,
-          "label": "J.Gibbs left tackle to MIN 18 for 3 yards (B.Cashman; E.Williams).",
-          "is_critical": false
-        },
-        {
-          "step": 4,
-          "play_id": "401873138330",
-          "qtr": 1,
-          "clock": "8:27",
-          "home_wp": 0.443,
-          "delta_wp": -0.0159,
-          "label": "J.Bates 36 yard field goal is GOOD, Center-H.Hatten, Holder-J.Fox.",
-          "is_critical": false
-        },
-        {
-          "step": 5,
-          "play_id": "401873138396",
-          "qtr": 1,
-          "clock": "7:53",
-          "home_wp": 0.4459,
-          "delta_wp": -0.0151,
-          "label": "K.Cousins pass incomplete short middle to T.Hockenson.",
-          "is_critical": false
-        },
-        {
-          "step": 6,
-          "play_id": "401873138496",
-          "qtr": 1,
-          "clock": "6:07",
-          "home_wp": 0.4196,
-          "delta_wp": -0.0687,
-          "label": "J.Mason right guard to DET 45 for no gain (D.Wonnum).",
-          "is_critical": false
-        },
-        {
-          "step": 7,
-          "play_id": "401873138599",
-          "qtr": 1,
-          "clock": "3:27",
-          "home_wp": 0.5992,
-          "delta_wp": 0.0816,
-          "label": "K.Cousins pass deep left to J.Addison for 28 yards, TOUCHDOWN. W.Reichard extra point is G",
-          "is_critical": false
-        },
-        {
-          "step": 8,
-          "play_id": "401873138695",
-          "qtr": 1,
-          "clock": "2:43",
-          "home_wp": 0.5599,
-          "delta_wp": -0.0195,
-          "label": "J.Goff pass short middle to T.Conklin to MIN 48 for 15 yards (B.Cashman).",
-          "is_critical": false
-        },
-        {
-          "step": 9,
-          "play_id": "401873138800",
-          "qtr": 1,
-          "clock": "0:23",
-          "home_wp": 0.5393,
-          "delta_wp": -0.0012,
-          "label": "J.Gibbs right tackle to MIN 32 for 4 yards (L.Rodriguez).",
-          "is_critical": false
-        },
-        {
-          "step": 10,
-          "play_id": "401873138923",
-          "qtr": 2,
-          "clock": "13:36",
-          "home_wp": 0.4389,
-          "delta_wp": -0.0019,
-          "label": "Official Timeout at 13:36.",
-          "is_critical": false
-        },
-        {
-          "step": 11,
-          "play_id": "4018731381001",
-          "qtr": 2,
-          "clock": "12:39",
-          "home_wp": 0.4034,
-          "delta_wp": -0.0481,
-          "label": "(Shotgun) K.Cousins pass incomplete short right [D.Wonnum].",
-          "is_critical": false
-        },
-        {
-          "step": 12,
-          "play_id": "4018731381066",
-          "qtr": 2,
-          "clock": "12:24",
-          "home_wp": 0.4577,
-          "delta_wp": 0.0518,
-          "label": "J.Gibbs right guard to DET 23 for 3 yards (J.Metellus). PENALTY on DET-T.Ratledge, Offensi",
-          "is_critical": false
-        },
-        {
-          "step": 13,
-          "play_id": "4018731381164",
-          "qtr": 2,
-          "clock": "11:34",
-          "home_wp": 0.4631,
-          "delta_wp": 0.0182,
-          "label": "(Shotgun) J.Goff pass short left to S.LaPorta to DET 31 for 12 yards (J.Metellus) [D.Turne",
-          "is_critical": false
-        },
-        {
-          "step": 14,
-          "play_id": "4018731381342",
-          "qtr": 2,
-          "clock": "10:02",
-          "home_wp": 0.3643,
-          "delta_wp": -0.0384,
-          "label": "(Shotgun) J.Goff pass short left to J.Williams to 50 for 11 yards (J.Pierre) [J.Redmond].",
-          "is_critical": false
-        },
-        {
-          "step": 15,
-          "play_id": "4018731381440",
-          "qtr": 2,
-          "clock": "8:13",
-          "home_wp": 0.413,
-          "delta_wp": -0.0112,
-          "label": "J.Fox punts 36 yards to MIN 8, Center-H.Hatten, fair catch by M.Price.",
-          "is_critical": false
-        },
-        {
-          "step": 16,
-          "play_id": "4018731381530",
-          "qtr": 2,
-          "clock": "5:58",
-          "home_wp": 0.375,
-          "delta_wp": 0.0112,
-          "label": "B.Thorson punts 63 yards to DET 25, Center-A.DePaola. C.Wilson pushed ob at DET 40 for 15 ",
-          "is_critical": false
-        },
-        {
-          "step": 17,
-          "play_id": "4018731381613",
-          "qtr": 2,
-          "clock": "5:03",
-          "home_wp": 0.4232,
-          "delta_wp": 0.015,
-          "label": "(Shotgun) J.Goff pass short right to J.Williams to DET 48 for 8 yards (B.Murphy; J.Metellu",
-          "is_critical": false
-        },
-        {
-          "step": 18,
-          "play_id": "4018731381705",
-          "qtr": 2,
-          "clock": "3:07",
-          "home_wp": 0.4259,
-          "delta_wp": 0.0029,
-          "label": "(No Huddle) K.Cousins pass short right to J.Addison to MIN 26 for 5 yards (R.McCreary).",
-          "is_critical": false
-        },
-        {
-          "step": 19,
-          "play_id": "4018731381825",
-          "qtr": 2,
-          "clock": "1:34",
-          "home_wp": 0.4558,
-          "delta_wp": 0.0077,
-          "label": "(No Huddle, Shotgun) K.Cousins pass short middle to J.Jefferson to MIN 43 for 5 yards (A.C",
-          "is_critical": false
-        },
-        {
-          "step": 20,
-          "play_id": "4018731381932",
-          "qtr": 2,
-          "clock": "0:36",
-          "home_wp": 0.4121,
-          "delta_wp": -0.0468,
-          "label": "(Shotgun) K.Cousins sacked at MIN 47 for -8 yards (D.Barnes).",
-          "is_critical": false
-        },
-        {
-          "step": 21,
-          "play_id": "4018731382053",
-          "qtr": 2,
-          "clock": "0:16",
-          "home_wp": 0.4813,
-          "delta_wp": 0.0166,
-          "label": "(Shotgun) K.Cousins pass short middle to T.Hockenson to DET 31 for 11 yards (D.Barnes).",
-          "is_critical": false
-        },
-        {
-          "step": 22,
-          "play_id": "4018731382162",
-          "qtr": 3,
-          "clock": "14:56",
-          "home_wp": 0.5069,
-          "delta_wp": -0.0459,
-          "label": "K.Cousins pass incomplete short right to A.Jones.",
-          "is_critical": false
-        },
-        {
-          "step": 23,
-          "play_id": "4018731382253",
-          "qtr": 3,
-          "clock": "13:24",
-          "home_wp": 0.4861,
-          "delta_wp": 0.0004,
-          "label": "J.Gibbs up the middle to DET 29 for 5 yards (D.Turner; J.Metellus).",
-          "is_critical": false
-        },
-        {
-          "step": 24,
-          "play_id": "4018731382327",
-          "qtr": 3,
-          "clock": "11:42",
-          "home_wp": 0.4629,
-          "delta_wp": 0.0014,
-          "label": "J.Gibbs left tackle to DET 43 for 2 yards (I.Pace).",
-          "is_critical": false
-        },
-        {
-          "step": 25,
-          "play_id": "4018731382349",
-          "qtr": 3,
-          "clock": "10:54",
-          "home_wp": 0.2856,
-          "delta_wp": -0.1773,
-          "label": "Jahmyr Gibbs TD (57 yds)",
-          "is_critical": true
-        },
-        {
-          "step": 26,
-          "play_id": "4018731382439",
-          "qtr": 3,
-          "clock": "10:09",
-          "home_wp": 0.2638,
-          "delta_wp": 0.0009,
-          "label": "(Shotgun) K.Cousins pass short left to M.Price to MIN 31 for 4 yards (B.Branch).",
-          "is_critical": false
-        },
-        {
-          "step": 27,
-          "play_id": "4018731382506",
-          "qtr": 3,
-          "clock": "9:14",
-          "home_wp": 0.2596,
-          "delta_wp": -0.0124,
-          "label": "J.Gibbs up the middle to DET 15 for 7 yards (B.Cashman).",
-          "is_critical": false
-        },
-        {
-          "step": 28,
-          "play_id": "4018731382593",
-          "qtr": 3,
-          "clock": "7:46",
-          "home_wp": 0.2392,
-          "delta_wp": 0.0209,
-          "label": "J.Saylors left tackle to DET 38 for no gain (E.Wilson; I.Pace).",
-          "is_critical": false
-        },
-        {
-          "step": 29,
-          "play_id": "4018731382680",
-          "qtr": 3,
-          "clock": "6:17",
-          "home_wp": 0.2598,
-          "delta_wp": -0.0004,
-          "label": "Official Timeout at 06:17.",
-          "is_critical": false
-        },
-        {
-          "step": 30,
-          "play_id": "4018731382776",
-          "qtr": 3,
-          "clock": "4:23",
-          "home_wp": 0.3191,
-          "delta_wp": 0.008,
-          "label": "K.Cousins pass short right to A.Jones to DET 42 for 5 yards (R.Ya-Sin).",
-          "is_critical": false
-        },
-        {
-          "step": 31,
-          "play_id": "4018731382892",
-          "qtr": 3,
-          "clock": "2:16",
-          "home_wp": 0.4904,
-          "delta_wp": 0.0043,
-          "label": "Official Timeout at 02:16.",
-          "is_critical": false
-        },
-        {
-          "step": 32,
-          "play_id": "4018731382982",
-          "qtr": 3,
-          "clock": "1:29",
-          "home_wp": 0.5571,
-          "delta_wp": 0.0715,
-          "label": "(Shotgun) J.Goff sacked at DET 25 for -9 yards (sack split by L.Rodriguez and E.Wilson).",
-          "is_critical": false
-        },
-        {
-          "step": 33,
-          "play_id": "4018731383067",
-          "qtr": 4,
-          "clock": "15:00",
-          "home_wp": 0.4501,
-          "delta_wp": -0.0655,
-          "label": "K.Cousins sacked at MIN 16 for -9 yards (sack split by A.Hassanein and T.Nowaske).",
-          "is_critical": false
-        },
-        {
-          "step": 34,
-          "play_id": "4018731383087",
-          "qtr": 4,
-          "clock": "14:08",
-          "home_wp": 0.225,
-          "delta_wp": -0.2251,
-          "label": "D.J. Reed INT a Kirk Cousins",
-          "is_critical": true
-        },
-        {
-          "step": 35,
-          "play_id": "4018731383194",
-          "qtr": 4,
-          "clock": "13:04",
-          "home_wp": 0.249,
-          "delta_wp": -0.0146,
-          "label": "(Shotgun) J.Mason up the middle to MIN 49 for 3 yards (D.Moore).",
-          "is_critical": false
-        },
-        {
-          "step": 36,
-          "play_id": "4018731383272",
-          "qtr": 4,
-          "clock": "11:09",
-          "home_wp": 0.1686,
-          "delta_wp": -0.0012,
-          "label": "Official Timeout at 11:09.",
-          "is_critical": false
-        },
-        {
-          "step": 37,
-          "play_id": "4018731383368",
-          "qtr": 4,
-          "clock": "9:08",
-          "home_wp": 0.1024,
-          "delta_wp": 0.0089,
-          "label": "J.Gibbs up the middle to MIN 34 for 1 yard (B.Cashman).",
-          "is_critical": false
-        },
-        {
-          "step": 38,
-          "play_id": "4018731383447",
-          "qtr": 4,
-          "clock": "6:51",
-          "home_wp": 0.0575,
-          "delta_wp": 0.0,
-          "label": "Official Timeout at 06:51.",
-          "is_critical": false
-        }
-      ]
-    },
     {
       "event_id": "401873133",
       "week": 15,
@@ -5713,6 +5221,508 @@
           "home_wp": 0.999,
           "delta_wp": 0.0,
           "label": "M.Stafford kneels to DAL 35 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873138",
+      "week": 15,
+      "season_type": "REG",
+      "name": "Detroit Lions at Minnesota Vikings",
+      "short_name": "DET @ MIN",
+      "date": "2026-12-21T01:20Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "16",
+        "abbreviation": "MIN",
+        "name": "Minnesota Vikings",
+        "score": 24,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png"
+      },
+      "away_team": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions",
+        "score": 27,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+      },
+      "win_probability": {
+        "home_wp": 0.0,
+        "away_wp": 1.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873138/lions-vikings",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873138",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018731383087",
+          "qtr": 4,
+          "clock": "14:08",
+          "description": "(Shotgun) K.Cousins pass deep middle intended for J.Jefferson INTERCEPTED by D.Reed (T.Nowaske) at MIN 32. D.Reed for 32 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+          "home_wp_before": 0.4501,
+          "home_wp_after": 0.225,
+          "delta_wp": -0.2251,
+          "abs_delta_wp": 0.2251,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
+          "play_label": "D.J. Reed INT a Kirk Cousins",
+          "video_query": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
+          "video_query_v2": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
+          "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d.mp4",
+          "video_source": "ESPN Video Oficial",
+          "video_title": "D.J. Reed intercepts Kirk Cousins for first career pick-six",
+          "has_direct_video": true,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&f=video"
+        },
+        {
+          "play_id": "4018731382349",
+          "qtr": 3,
+          "clock": "10:54",
+          "description": "J.Gibbs left guard for 57 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+          "home_wp_before": 0.4629,
+          "home_wp_after": 0.2856,
+          "delta_wp": -0.1773,
+          "abs_delta_wp": 0.1773,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
+          "play_label": "Jahmyr Gibbs TD (57 yds)",
+          "video_query": "Jahmyr Gibbs 57 yard touchdown run Lions Vikings",
+          "video_query_v2": "Jahmyr Gibbs 57 yard touchdown run Lions Vikings",
+          "video_url": "https://www.youtube.com/results?search_query=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Jahmyr Gibbs TD (57 yds) (DET @ MIN Q3)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Jahmyr+Gibbs+57+yard+touchdown+run+Lions+Vikings&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018731383087",
+        "qtr": 4,
+        "clock": "14:08",
+        "description": "(Shotgun) K.Cousins pass deep middle intended for J.Jefferson INTERCEPTED by D.Reed (T.Nowaske) at MIN 32. D.Reed for 32 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatten, Holder-J.Fox.",
+        "home_wp_before": 0.4501,
+        "home_wp_after": 0.225,
+        "delta_wp": -0.2251,
+        "abs_delta_wp": 0.2251,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873138",
+        "play_label": "D.J. Reed INT a Kirk Cousins",
+        "video_query": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
+        "video_query_v2": "D.J. Reed Kirk Cousins pick six interception touchdown Lions Vikings",
+        "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d.mp4",
+        "video_source": "ESPN Video Oficial",
+        "video_title": "D.J. Reed intercepts Kirk Cousins for first career pick-six",
+        "has_direct_video": true,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=D.J.+Reed+Kirk+Cousins+pick+six+interception+touchdown+Lions+Vikings&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187313839",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.4738,
+          "delta_wp": -0.0332,
+          "label": "W.Reichard kicks 56 yards from MIN 35 to DET 9. J.Small to DET 37 for 28 yards (J.Golday).",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873138156",
+          "qtr": 1,
+          "clock": "12:21",
+          "home_wp": 0.4208,
+          "delta_wp": -0.0351,
+          "label": "(Shotgun) J.Goff pass short right to J.Gibbs to MIN 30 for 11 yards (E.Wilson; J.Pierre).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873138282",
+          "qtr": 1,
+          "clock": "9:18",
+          "home_wp": 0.4378,
+          "delta_wp": 0.0141,
+          "label": "(Shotgun) J.Goff pass short right to J.Williams to MIN 18 for no gain (B.Cashman).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873138374",
+          "qtr": 1,
+          "clock": "8:27",
+          "home_wp": 0.461,
+          "delta_wp": 0.0013,
+          "label": "A.Jones left end to MIN 40 for 5 yards (C.Izien).",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873138496",
+          "qtr": 1,
+          "clock": "6:07",
+          "home_wp": 0.4196,
+          "delta_wp": -0.0687,
+          "label": "J.Mason right guard to DET 45 for no gain (D.Wonnum).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873138633",
+          "qtr": 1,
+          "clock": "3:27",
+          "home_wp": 0.6017,
+          "delta_wp": 0.0025,
+          "label": "Official Timeout at 03:27.",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873138742",
+          "qtr": 1,
+          "clock": "1:32",
+          "home_wp": 0.5815,
+          "delta_wp": 0.0022,
+          "label": "J.Gibbs right guard to MIN 44 for 3 yards (J.Golday).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873138892",
+          "qtr": 2,
+          "clock": "13:36",
+          "home_wp": 0.4408,
+          "delta_wp": -0.0346,
+          "label": "J.Gibbs up the middle for 14 yards, TOUCHDOWN. J.Bates extra point is GOOD, Center-H.Hatte",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018731381001",
+          "qtr": 2,
+          "clock": "12:39",
+          "home_wp": 0.4034,
+          "delta_wp": -0.0481,
+          "label": "(Shotgun) K.Cousins pass incomplete short right [D.Wonnum].",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731381106",
+          "qtr": 2,
+          "clock": "12:02",
+          "home_wp": 0.4328,
+          "delta_wp": -0.0249,
+          "label": "(Shotgun) J.Goff pass short right to A.St. Brown to DET 19 for 9 yards (B.Cashman; J.Metel",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731381298",
+          "qtr": 2,
+          "clock": "11:20",
+          "home_wp": 0.3925,
+          "delta_wp": 0.0051,
+          "label": "J.Gibbs right tackle to DET 38 for 4 yards (J.Metellus). ** Injury Update: DET-C.Mahogany ",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731381415",
+          "qtr": 2,
+          "clock": "8:54",
+          "home_wp": 0.4242,
+          "delta_wp": 0.0343,
+          "label": "(Shotgun) J.Goff pass short right to S.LaPorta to MIN 44 for 3 yards (B.Cashman). ** Injur",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731381530",
+          "qtr": 2,
+          "clock": "5:58",
+          "home_wp": 0.375,
+          "delta_wp": 0.0112,
+          "label": "B.Thorson punts 63 yards to DET 25, Center-A.DePaola. C.Wilson pushed ob at DET 40 for 15 ",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731381638",
+          "qtr": 2,
+          "clock": "4:22",
+          "home_wp": 0.4024,
+          "delta_wp": -0.0208,
+          "label": "J.Fox punts 46 yards to MIN 6, Center-H.Hatten, fair catch by M.Price.",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731381752",
+          "qtr": 2,
+          "clock": "2:00",
+          "home_wp": 0.4371,
+          "delta_wp": 0.0216,
+          "label": "(Shotgun) K.Cousins pass short left to J.Jefferson pushed ob at MIN 32 for 5 yards (R.Ya-S",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731381907",
+          "qtr": 2,
+          "clock": "0:41",
+          "home_wp": 0.4638,
+          "delta_wp": 0.0365,
+          "label": "(No Huddle, Shotgun) K.Cousins pass short right to C.White to DET 45 for 10 yards (R.McCre",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731382053",
+          "qtr": 2,
+          "clock": "0:16",
+          "home_wp": 0.4813,
+          "delta_wp": 0.0166,
+          "label": "(Shotgun) K.Cousins pass short middle to T.Hockenson to DET 31 for 11 yards (D.Barnes).",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731382185",
+          "qtr": 3,
+          "clock": "14:52",
+          "home_wp": 0.4978,
+          "delta_wp": -0.0091,
+          "label": "A.Jones right end to MIN 28 for 1 yard (B.Wagner).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731382305",
+          "qtr": 3,
+          "clock": "12:14",
+          "home_wp": 0.4615,
+          "delta_wp": -0.012,
+          "label": "J.Gibbs right end to DET 41 for 6 yards (E.Wilson).",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731382327",
+          "qtr": 3,
+          "clock": "11:42",
+          "home_wp": 0.4629,
+          "delta_wp": 0.0014,
+          "label": "J.Gibbs left tackle to DET 43 for 2 yards (I.Pace).",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731382349",
+          "qtr": 3,
+          "clock": "10:54",
+          "home_wp": 0.2856,
+          "delta_wp": -0.1773,
+          "label": "Jahmyr Gibbs TD (57 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 22,
+          "play_id": "4018731382417",
+          "qtr": 3,
+          "clock": "10:48",
+          "home_wp": 0.2629,
+          "delta_wp": -0.0327,
+          "label": "J.Mason left end to MIN 27 for -3 yards (T.Nowaske).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731382506",
+          "qtr": 3,
+          "clock": "9:14",
+          "home_wp": 0.2596,
+          "delta_wp": -0.0124,
+          "label": "J.Gibbs up the middle to DET 15 for 7 yards (B.Cashman).",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731382622",
+          "qtr": 3,
+          "clock": "7:05",
+          "home_wp": 0.2488,
+          "delta_wp": 0.0096,
+          "label": "(Shotgun) J.Goff pass incomplete short left to J.Williams (D.Turner).",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731382724",
+          "qtr": 3,
+          "clock": "5:37",
+          "home_wp": 0.3018,
+          "delta_wp": 0.0372,
+          "label": "(Shotgun) K.Cousins pass deep right to J.Addison pushed ob at MIN 47 for 23 yards (R.McCre",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731382858",
+          "qtr": 3,
+          "clock": "2:16",
+          "home_wp": 0.4861,
+          "delta_wp": 0.0831,
+          "label": "K.Cousins pass short left to J.Jefferson for 7 yards, TOUCHDOWN. W.Reichard extra point is",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731382982",
+          "qtr": 3,
+          "clock": "1:29",
+          "home_wp": 0.5571,
+          "delta_wp": 0.0715,
+          "label": "(Shotgun) J.Goff sacked at DET 25 for -9 yards (sack split by L.Rodriguez and E.Wilson).",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731383067",
+          "qtr": 4,
+          "clock": "15:00",
+          "home_wp": 0.4501,
+          "delta_wp": -0.0655,
+          "label": "K.Cousins sacked at MIN 16 for -9 yards (sack split by A.Hassanein and T.Nowaske).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731383087",
+          "qtr": 4,
+          "clock": "14:08",
+          "home_wp": 0.225,
+          "delta_wp": -0.2251,
+          "label": "D.J. Reed INT a Kirk Cousins",
+          "is_critical": true
+        },
+        {
+          "step": 30,
+          "play_id": "4018731383130",
+          "qtr": 4,
+          "clock": "14:08",
+          "home_wp": 0.2439,
+          "delta_wp": 0.0189,
+          "label": "J.Bates kicks 65 yards from DET 35 to end zone, Touchback to the MIN 35.",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731383236",
+          "qtr": 4,
+          "clock": "11:56",
+          "home_wp": 0.1521,
+          "delta_wp": -0.029,
+          "label": "(Shotgun) K.Cousins sacked at MIN 29 for -9 yards (B.Branch).",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731383343",
+          "qtr": 4,
+          "clock": "9:57",
+          "home_wp": 0.0935,
+          "delta_wp": -0.0947,
+          "label": "(No Huddle, Shotgun) J.Goff pass short middle to J.Williams to MIN 35 for 42 yards (H.Smit",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731383447",
+          "qtr": 4,
+          "clock": "6:51",
+          "home_wp": 0.0575,
+          "delta_wp": 0.0,
+          "label": "Official Timeout at 06:51.",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731383569",
+          "qtr": 4,
+          "clock": "5:17",
+          "home_wp": 0.0825,
+          "delta_wp": 0.0109,
+          "label": "(No Huddle, Shotgun) K.Cousins pass short right to T.Hockenson to DET 48 for 7 yards (D.Ba",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731383686",
+          "qtr": 4,
+          "clock": "2:56",
+          "home_wp": 0.1173,
+          "delta_wp": 0.0545,
+          "label": "(Shotgun) K.Cousins pass short middle to T.Hockenson to DET 20 for 9 yards (D.Barnes; K.Jo",
+          "is_critical": false
+        },
+        {
+          "step": 36,
+          "play_id": "4018731383844",
+          "qtr": 4,
+          "clock": "2:04",
+          "home_wp": 0.1157,
+          "delta_wp": -0.0246,
+          "label": "W.Reichard kicks 65 yards from MIN 35 to end zone, Touchback to the DET 35.",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731383970",
+          "qtr": 4,
+          "clock": "1:44",
+          "home_wp": 0.163,
+          "delta_wp": -0.0051,
+          "label": "(Shotgun) K.Cousins pass short left to T.Hockenson to MIN 16 for 3 yards (D.Barnes). ** In",
+          "is_critical": false
+        },
+        {
+          "step": 38,
+          "play_id": "4018731384095",
+          "qtr": 4,
+          "clock": "0:39",
+          "home_wp": 0.001,
+          "delta_wp": -0.0785,
+          "label": "(Shotgun) K.Cousins pass short left intended for J.Addison INTERCEPTED by A.Cisco (D.White",
+          "is_critical": false
+        },
+        {
+          "step": 39,
+          "play_id": "4018731384122",
+          "qtr": 4,
+          "clock": "0:33",
+          "home_wp": 0.001,
+          "delta_wp": 0.0,
+          "label": "J.Goff kneels to MIN 22 for -1 yards.",
           "is_critical": false
         }
       ]
