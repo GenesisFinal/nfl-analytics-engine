@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T15:31:49.177215+00:00",
+  "updated_at": "2026-12-26T14:44:19.774086+00:00",
   "season": 2026,
   "generation_mode": "deterministic_template",
-  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.5/100, EPA competitivo total de +143.18 (+0.348 EPA/jugada), WPA acumulado de +4.381, CPOE de +7.33% y Success Rate de 59.1%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 891 yardas brutas pero solo 689 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +21.56 a un EPA competitivo de +11.76 (WPA de +0.161, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 42.04.",
+  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.5/100, EPA competitivo total de +143.18 (+0.348 EPA/jugada), WPA acumulado de +4.381, CPOE de +7.33% y Success Rate de 59.1%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 891 yardas brutas pero solo 689 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +21.56 a un EPA competitivo de +11.76 (WPA de +0.161, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 42.14.",
   "mvp_real": {
     "player_id": "00-0037834",
     "raw_opportunities": 453,
@@ -46,7 +46,7 @@
     "epa_per_dropback": 0.348,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.0,
-    "z_score": 2.415,
+    "z_score": 2.4058,
     "impact_score": 99.5,
     "garbage_time_plays": 42,
     "garbage_time_yards": 240.0,
@@ -116,13 +116,13 @@
     "epa_per_dropback": 0.0,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.105,
-    "z_score": -0.6845,
+    "z_score": -0.6824,
     "impact_score": 21.5,
     "garbage_time_plays": 25,
     "garbage_time_yards": 202.0,
     "epa_inflation_delta": 9.794,
     "yards_inflation_pct": 22.67,
-    "inflation_index": 42.04,
+    "inflation_index": 42.14,
     "pff_grade": 64.7,
     "pff_tier": "BACKUP",
     "rbsdm_composite": 0.094,
@@ -141,7 +141,7 @@
     "cap_roi_score": 24.5,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 55.4,
-    "rank": 105
+    "rank": 103
   },
   "inflated_stat_leader": {
     "player_id": "00-0037744",
@@ -186,13 +186,13 @@
     "epa_per_dropback": 0.0,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.105,
-    "z_score": -0.6845,
+    "z_score": -0.6824,
     "impact_score": 21.5,
     "garbage_time_plays": 25,
     "garbage_time_yards": 202.0,
     "epa_inflation_delta": 9.794,
     "yards_inflation_pct": 22.67,
-    "inflation_index": 42.04,
+    "inflation_index": 42.14,
     "pff_grade": 64.7,
     "pff_tier": "BACKUP",
     "rbsdm_composite": 0.094,
@@ -211,7 +211,7 @@
     "cap_roi_score": 24.5,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 55.4,
-    "rank": 105
+    "rank": 103
   },
   "critiques": [
     {
@@ -235,14 +235,14 @@
     {
       "id": "inflated-00-0037744",
       "title": "Estadistico Inflado: Trey McBride (ARI)",
-      "subtitle": "Inflacion 42.04 - 202 yds en minutos basura - EPA +11.76",
+      "subtitle": "Inflacion 42.14 - 202 yds en minutos basura - EPA +11.76",
       "category": "Estadístico Inflado",
       "teams": [
         "ARI"
       ],
-      "body": "Alerta de Estadistico Inflado: Trey McBride (TE - ARI) acumula 891 yardas brutas, pero 202 yardas provienen de 25 jugadas en minutos basura (4to cuarto con WP < 5% o WP > 95%). Su produccion real se reduce a 689 yardas competitivas con EPA competitivo de +11.76 (frente a +21.56 EPA bruto), WPA de +0.161, CPOE de +0.00% e Indice de Inflacion Estadistica de 42.04.",
+      "body": "Alerta de Estadistico Inflado: Trey McBride (TE - ARI) acumula 891 yardas brutas, pero 202 yardas provienen de 25 jugadas en minutos basura (4to cuarto con WP < 5% o WP > 95%). Su produccion real se reduce a 689 yardas competitivas con EPA competitivo de +11.76 (frente a +21.56 EPA bruto), WPA de +0.161, CPOE de +0.00% e Indice de Inflacion Estadistica de 42.14.",
       "metrics_cited": {
-        "inflation_index": 42.04,
+        "inflation_index": 42.14,
         "raw_yards": 891.0,
         "competitive_yards": 689.0,
         "garbage_time_yards": 202.0,
@@ -255,14 +255,14 @@
     {
       "id": "pos-leader-rb-00-0033280",
       "title": "Referente RB: Christian McCaffrey (SF)",
-      "subtitle": "Impact Score 99.0 - EPA/jugada +0.165 - WPA +1.419",
+      "subtitle": "Impact Score 98.9 - EPA/jugada +0.165 - WPA +1.419",
       "category": "Lider RB",
       "teams": [
         "SF"
       ],
-      "body": "Lider posicional RB: Christian McCaffrey (SF) registra Impact Score de 99.0/100 con EPA competitivo total de +38.50 (+0.165 EPA/oportunidad), WPA de +1.419, CPOE de +0.00%, YAC EPA de +28.64 y Success Rate de 50.0%.",
+      "body": "Lider posicional RB: Christian McCaffrey (SF) registra Impact Score de 98.9/100 con EPA competitivo total de +38.50 (+0.165 EPA/oportunidad), WPA de +1.419, CPOE de +0.00%, YAC EPA de +28.64 y Success Rate de 50.0%.",
       "metrics_cited": {
-        "impact_score": 99.0,
+        "impact_score": 98.9,
         "epa_total": 38.5,
         "epa_per_play": 0.165,
         "wpa_total": 1.419,
@@ -273,19 +273,19 @@
     {
       "id": "pos-leader-wr-00-0038543",
       "title": "Referente WR: Jaxon Smith-Njigba (SEA)",
-      "subtitle": "Impact Score 99.0 - EPA/jugada +0.614 - WPA +2.618",
+      "subtitle": "Impact Score 99.3 - EPA/jugada +0.603 - WPA +2.831",
       "category": "Lider WR",
       "teams": [
         "SEA"
       ],
-      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.0/100 con EPA competitivo total de +81.04 (+0.614 EPA/oportunidad), WPA de +2.618, CPOE de +0.00%, YAC EPA de -18.20 y Success Rate de 65.9%.",
+      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.3/100 con EPA competitivo total de +86.20 (+0.603 EPA/oportunidad), WPA de +2.831, CPOE de +0.00%, YAC EPA de -13.56 y Success Rate de 66.4%.",
       "metrics_cited": {
-        "impact_score": 99.0,
-        "epa_total": 81.04,
-        "epa_per_play": 0.614,
-        "wpa_total": 2.618,
+        "impact_score": 99.3,
+        "epa_total": 86.2,
+        "epa_per_play": 0.603,
+        "wpa_total": 2.831,
         "cpoe": 0.0,
-        "yac_epa": -18.2
+        "yac_epa": -13.56
       }
     },
     {
@@ -323,6 +323,54 @@
       }
     },
     {
+      "id": "game-critique-401873141",
+      "title": "Auditoria de Partido: GB 19 - CHI 21",
+      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.346",
+      "category": "Partido",
+      "teams": [
+        "GB",
+        "CHI"
+      ],
+      "body": "Marcador GB 19 - CHI 21 (WP local: 100.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de +0.346 (|delta_wp| = 0.346, WPA equivalente +0.346): T.Smack kicks onside 11 yards from GB 35 to GB 46, impetus ends at GB 48. T.Edwards (didn't try to advance) to GB 46 for no gain.",
+      "metrics_cited": {
+        "home_wp": 1.0,
+        "delta_wp": 0.3458,
+        "critical_plays_count": 2
+      }
+    },
+    {
+      "id": "game-critique-401873142",
+      "title": "Auditoria de Partido: BUF 24 - DEN 20",
+      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.553",
+      "category": "Partido",
+      "teams": [
+        "BUF",
+        "DEN"
+      ],
+      "body": "Marcador BUF 24 - DEN 20 (WP local: 50.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de -0.553 (|delta_wp| = 0.553, WPA equivalente -0.553): (Shotgun) J.Allen pass deep middle to D.Moore for 46 yards, TOUCHDOWN [M.Roach]. T.Bass extra point is GOOD, Center-R.Ferguson, Holder-T.Doman.",
+      "metrics_cited": {
+        "home_wp": 0.5,
+        "delta_wp": -0.5534,
+        "critical_plays_count": 3
+      }
+    },
+    {
+      "id": "game-critique-401873143",
+      "title": "Auditoria de Partido: LAR 13 - SEA 20",
+      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.142",
+      "category": "Partido",
+      "teams": [
+        "LAR",
+        "SEA"
+      ],
+      "body": "Marcador LAR 13 - SEA 20 (WP local: 100.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de +0.142 (|delta_wp| = 0.142, WPA equivalente +0.142): (Shotgun) S.Darnold pass deep left to J.Smith-Njigba for 29 yards, TOUCHDOWN. ** Injury Update: LA-N.Landman has returned to the game. J.Myers extra point is GOOD, Center-J.Bobenmoyer, Holder-M.Dickson.",
+      "metrics_cited": {
+        "home_wp": 1.0,
+        "delta_wp": 0.1416,
+        "critical_plays_count": 1
+      }
+    },
+    {
       "id": "game-critique-401873124",
       "title": "Auditoria de Partido: SF 31 - LAC 21",
       "subtitle": "WP Local 50.0% - Max |delta_wp| 0.138",
@@ -352,54 +400,6 @@
         "home_wp": 0.5,
         "delta_wp": 0.2296,
         "critical_plays_count": 2
-      }
-    },
-    {
-      "id": "game-critique-401873126",
-      "title": "Auditoria de Partido: CHI 28 - BUF 34",
-      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.171",
-      "category": "Partido",
-      "teams": [
-        "CHI",
-        "BUF"
-      ],
-      "body": "Marcador CHI 28 - BUF 34 (WP local: 100.0%). Momento critico principal en Q3 con variacion de probabilidad de victoria delta_wp de +0.171 (|delta_wp| = 0.171, WPA equivalente +0.171): J.Allen pass short left to D.Moore for 4 yards, TOUCHDOWN. TWO-POINT CONVERSION ATTEMPT. J.Allen rushes left guard. ATTEMPT SUCCEEDS.",
-      "metrics_cited": {
-        "home_wp": 1.0,
-        "delta_wp": 0.1714,
-        "critical_plays_count": 3
-      }
-    },
-    {
-      "id": "game-critique-401873133",
-      "title": "Auditoria de Partido: MIA 7 - GB 28",
-      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.000",
-      "category": "Partido",
-      "teams": [
-        "MIA",
-        "GB"
-      ],
-      "body": "Marcador MIA 7 - GB 28 (WP local: 100.0%). Sin jugadas con variacion |delta_wp| >= 0.12 registradas en el corte actual (EPA/WPA neutral: 0.000).",
-      "metrics_cited": {
-        "home_wp": 1.0,
-        "delta_wp": 0.0,
-        "critical_plays_count": 0
-      }
-    },
-    {
-      "id": "game-critique-401873131",
-      "title": "Auditoria de Partido: IND 14 - TEN 20",
-      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.295",
-      "category": "Partido",
-      "teams": [
-        "IND",
-        "TEN"
-      ],
-      "body": "Marcador IND 14 - TEN 20 (WP local: 100.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de +0.295 (|delta_wp| = 0.295, WPA equivalente +0.295): (Shotgun) A.Richardson sacked at TEN 19 for -9 yards (J.Johnson).",
-      "metrics_cited": {
-        "home_wp": 1.0,
-        "delta_wp": 0.2954,
-        "critical_plays_count": 3
       }
     }
   ]
