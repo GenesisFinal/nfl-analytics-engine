@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-26T14:44:19.774086+00:00",
+  "updated_at": "2026-12-27T15:08:49.756143+00:00",
   "season": 2026,
   "generation_mode": "deterministic_template",
-  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.5/100, EPA competitivo total de +143.18 (+0.348 EPA/jugada), WPA acumulado de +4.381, CPOE de +7.33% y Success Rate de 59.1%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 891 yardas brutas pero solo 689 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +21.56 a un EPA competitivo de +11.76 (WPA de +0.161, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 42.14.",
+  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.5/100, EPA competitivo total de +143.18 (+0.348 EPA/jugada), WPA acumulado de +4.381, CPOE de +7.33% y Success Rate de 59.1%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 891 yardas brutas pero solo 689 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +21.56 a un EPA competitivo de +11.76 (WPA de +0.161, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 41.63.",
   "mvp_real": {
     "player_id": "00-0037834",
     "raw_opportunities": 453,
@@ -46,7 +46,7 @@
     "epa_per_dropback": 0.348,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.0,
-    "z_score": 2.4058,
+    "z_score": 2.4053,
     "impact_score": 99.5,
     "garbage_time_plays": 42,
     "garbage_time_yards": 240.0,
@@ -116,14 +116,14 @@
     "epa_per_dropback": 0.0,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.105,
-    "z_score": -0.6824,
-    "impact_score": 21.5,
+    "z_score": -0.6544,
+    "impact_score": 22.3,
     "garbage_time_plays": 25,
     "garbage_time_yards": 202.0,
     "epa_inflation_delta": 9.794,
     "yards_inflation_pct": 22.67,
-    "inflation_index": 42.14,
-    "pff_grade": 64.7,
+    "inflation_index": 41.63,
+    "pff_grade": 65.1,
     "pff_tier": "BACKUP",
     "rbsdm_composite": 0.094,
     "explosive_play_rate_pct": 5.4,
@@ -138,7 +138,7 @@
     "contract_apy_m": 19.0,
     "contract_guaranteed_m": 32.5,
     "contract_cap_pct": 6.8,
-    "cap_roi_score": 24.5,
+    "cap_roi_score": 25.3,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 55.4,
     "rank": 103
@@ -186,14 +186,14 @@
     "epa_per_dropback": 0.0,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.105,
-    "z_score": -0.6824,
-    "impact_score": 21.5,
+    "z_score": -0.6544,
+    "impact_score": 22.3,
     "garbage_time_plays": 25,
     "garbage_time_yards": 202.0,
     "epa_inflation_delta": 9.794,
     "yards_inflation_pct": 22.67,
-    "inflation_index": 42.14,
-    "pff_grade": 64.7,
+    "inflation_index": 41.63,
+    "pff_grade": 65.1,
     "pff_tier": "BACKUP",
     "rbsdm_composite": 0.094,
     "explosive_play_rate_pct": 5.4,
@@ -208,7 +208,7 @@
     "contract_apy_m": 19.0,
     "contract_guaranteed_m": 32.5,
     "contract_cap_pct": 6.8,
-    "cap_roi_score": 24.5,
+    "cap_roi_score": 25.3,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 55.4,
     "rank": 103
@@ -235,14 +235,14 @@
     {
       "id": "inflated-00-0037744",
       "title": "Estadistico Inflado: Trey McBride (ARI)",
-      "subtitle": "Inflacion 42.14 - 202 yds en minutos basura - EPA +11.76",
+      "subtitle": "Inflacion 41.63 - 202 yds en minutos basura - EPA +11.76",
       "category": "Estadístico Inflado",
       "teams": [
         "ARI"
       ],
-      "body": "Alerta de Estadistico Inflado: Trey McBride (TE - ARI) acumula 891 yardas brutas, pero 202 yardas provienen de 25 jugadas en minutos basura (4to cuarto con WP < 5% o WP > 95%). Su produccion real se reduce a 689 yardas competitivas con EPA competitivo de +11.76 (frente a +21.56 EPA bruto), WPA de +0.161, CPOE de +0.00% e Indice de Inflacion Estadistica de 42.14.",
+      "body": "Alerta de Estadistico Inflado: Trey McBride (TE - ARI) acumula 891 yardas brutas, pero 202 yardas provienen de 25 jugadas en minutos basura (4to cuarto con WP < 5% o WP > 95%). Su produccion real se reduce a 689 yardas competitivas con EPA competitivo de +11.76 (frente a +21.56 EPA bruto), WPA de +0.161, CPOE de +0.00% e Indice de Inflacion Estadistica de 41.63.",
       "metrics_cited": {
-        "inflation_index": 42.14,
+        "inflation_index": 41.63,
         "raw_yards": 891.0,
         "competitive_yards": 689.0,
         "garbage_time_yards": 202.0,
@@ -273,14 +273,14 @@
     {
       "id": "pos-leader-wr-00-0038543",
       "title": "Referente WR: Jaxon Smith-Njigba (SEA)",
-      "subtitle": "Impact Score 99.3 - EPA/jugada +0.603 - WPA +2.831",
+      "subtitle": "Impact Score 99.2 - EPA/jugada +0.603 - WPA +2.831",
       "category": "Lider WR",
       "teams": [
         "SEA"
       ],
-      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.3/100 con EPA competitivo total de +86.20 (+0.603 EPA/oportunidad), WPA de +2.831, CPOE de +0.00%, YAC EPA de -13.56 y Success Rate de 66.4%.",
+      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.2/100 con EPA competitivo total de +86.20 (+0.603 EPA/oportunidad), WPA de +2.831, CPOE de +0.00%, YAC EPA de -13.56 y Success Rate de 66.4%.",
       "metrics_cited": {
-        "impact_score": 99.3,
+        "impact_score": 99.2,
         "epa_total": 86.2,
         "epa_per_play": 0.603,
         "wpa_total": 2.831,
@@ -291,14 +291,14 @@
     {
       "id": "pos-leader-te-00-0040663",
       "title": "Referente TE: Harold Fannin Jr. (CLE)",
-      "subtitle": "Impact Score 94.5 - EPA/jugada +0.329 - WPA +1.465",
+      "subtitle": "Impact Score 95.5 - EPA/jugada +0.329 - WPA +1.465",
       "category": "Lider TE",
       "teams": [
         "CLE"
       ],
-      "body": "Lider posicional TE: Harold Fannin Jr. (CLE) registra Impact Score de 94.5/100 con EPA competitivo total de +27.97 (+0.329 EPA/oportunidad), WPA de +1.465, CPOE de +0.00%, YAC EPA de +18.54 y Success Rate de 57.6%.",
+      "body": "Lider posicional TE: Harold Fannin Jr. (CLE) registra Impact Score de 95.5/100 con EPA competitivo total de +27.97 (+0.329 EPA/oportunidad), WPA de +1.465, CPOE de +0.00%, YAC EPA de +18.54 y Success Rate de 57.6%.",
       "metrics_cited": {
-        "impact_score": 94.5,
+        "impact_score": 95.5,
         "epa_total": 27.97,
         "epa_per_play": 0.329,
         "wpa_total": 1.465,
@@ -371,35 +371,35 @@
       }
     },
     {
-      "id": "game-critique-401873124",
-      "title": "Auditoria de Partido: SF 31 - LAC 21",
-      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.138",
+      "id": "game-critique-401873145",
+      "title": "Auditoria de Partido: CIN 41 - IND 23",
+      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.000",
       "category": "Partido",
       "teams": [
-        "SF",
-        "LAC"
+        "CIN",
+        "IND"
       ],
-      "body": "Marcador SF 31 - LAC 21 (WP local: 50.0%). Momento critico principal en Q2 con variacion de probabilidad de victoria delta_wp de -0.138 (|delta_wp| = 0.138, WPA equivalente -0.138): C.Waitman kicks 65 yards from SF 35 to LAC 0. K.Mitchell ran ob at LAC 49 for 49 yards (J.Brown). PENALTY on LAC-L.Barton, Offensive Holding, 10 yards, enforced at LAC 30.",
+      "body": "Marcador CIN 41 - IND 23 (WP local: 50.0%). Sin jugadas con variacion |delta_wp| >= 0.12 registradas en el corte actual (EPA/WPA neutral: 0.000).",
       "metrics_cited": {
         "home_wp": 0.5,
-        "delta_wp": -0.1375,
-        "critical_plays_count": 2
+        "delta_wp": 0.0,
+        "critical_plays_count": 0
       }
     },
     {
-      "id": "game-critique-401873125",
-      "title": "Auditoria de Partido: SEA 25 - PHI 17",
-      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.230",
+      "id": "game-critique-401873147",
+      "title": "Auditoria de Partido: WSH 17 - MIN 10",
+      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.318",
       "category": "Partido",
       "teams": [
-        "SEA",
-        "PHI"
+        "WSH",
+        "MIN"
       ],
-      "body": "Marcador SEA 25 - PHI 17 (WP local: 50.0%). Momento critico principal en Q3 con variacion de probabilidad de victoria delta_wp de +0.230 (|delta_wp| = 0.230, WPA equivalente +0.230): (Shotgun) J.Milton pass short middle to D.Smith for 73 yards, TOUCHDOWN. J.Elliott extra point is GOOD, Center-R.Underwood, Holder-B.Mann.",
+      "body": "Marcador WSH 17 - MIN 10 (WP local: 50.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de -0.318 (|delta_wp| = 0.318, WPA equivalente -0.318): K.Cousins pass short middle intended for T.Hockenson INTERCEPTED by K.Chaisson (D.Ekuale) at WAS 0. K.Chaisson to WAS 2 for 2 yards (J.Addison).",
       "metrics_cited": {
         "home_wp": 0.5,
-        "delta_wp": 0.2296,
-        "critical_plays_count": 2
+        "delta_wp": -0.3179,
+        "critical_plays_count": 3
       }
     }
   ]
