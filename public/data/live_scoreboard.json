@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T18:41:28.475827+00:00",
+  "updated_at": "2026-12-29T06:40:32.085802+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -24,7 +24,7 @@
     16
   ],
   "total_games": 240,
-  "completed_games": 239,
+  "completed_games": 240,
   "hinge_games_count": 162,
   "games": [
     {
@@ -7290,6 +7290,427 @@
           "home_wp": 0.001,
           "delta_wp": 0.0,
           "label": "T.Lawrence kneels to JAX 9 for -1 yards.",
+          "is_critical": false
+        }
+      ]
+    },
+    {
+      "event_id": "401873155",
+      "week": 16,
+      "season_type": "REG",
+      "name": "New York Giants at Detroit Lions",
+      "short_name": "NYG @ DET",
+      "date": "2026-12-29T01:15Z",
+      "status": {
+        "state": "post",
+        "detail": "Final",
+        "period": 4,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "8",
+        "abbreviation": "DET",
+        "name": "Detroit Lions",
+        "score": 17,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
+      },
+      "away_team": {
+        "id": "19",
+        "abbreviation": "NYG",
+        "name": "New York Giants",
+        "score": 10,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+      },
+      "win_probability": {
+        "home_wp": 1.0,
+        "away_wp": 0.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873155",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155"
+      },
+      "critical_moments": [],
+      "hinge_play": {
+        "play_id": "4018731553271",
+        "qtr": 4,
+        "clock": "11:50",
+        "description": "(Shotgun) J.Goff sacked at NYG 44 for -8 yards (A.Carter). FUMBLES (A.Carter) [A.Carter], RECOVERED by NYG-D.Smoot at NYG 45.",
+        "home_wp_before": 0.9325,
+        "home_wp_after": 0.8319,
+        "delta_wp": -0.1006,
+        "abs_delta_wp": 0.1006,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155",
+        "play_label": "Fumble: Jared Goff / Dawuane Smoot",
+        "video_query": "Jared Goff Dawuane Smoot fumble Giants Lions",
+        "video_query_v2": "Jared Goff Dawuane Smoot fumble Giants Lions",
+        "video_url": "https://www.youtube.com/results?search_query=Jared+Goff+Dawuane+Smoot+fumble+Giants+Lions&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Fumble: Jared Goff / Dawuane Smoot (NYG @ DET Q4)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Jared+Goff+Dawuane+Smoot+fumble+Giants+Lions&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Jared+Goff+Dawuane+Smoot+fumble+Giants+Lions&f=video",
+        "exceeds_threshold": false
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187315541",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.7295,
+          "delta_wp": -0.0197,
+          "label": "J.Bates kicks 64 yards from DET 35 to NYG 1. D.Singletary to NYG 31 for 30 yards (S.Vaki).",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873155186",
+          "qtr": 1,
+          "clock": "12:46",
+          "home_wp": 0.7547,
+          "delta_wp": -0.0046,
+          "label": "J.Stout punts 61 yards to end zone, Center-B.Mann, Touchback.",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "401873155321",
+          "qtr": 1,
+          "clock": "11:34",
+          "home_wp": 0.7735,
+          "delta_wp": 0.0228,
+          "label": "(Shotgun) J.Gibbs left tackle to DET 43 for 9 yards (A.Reese; C.Hood).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "401873155437",
+          "qtr": 1,
+          "clock": "8:17",
+          "home_wp": 0.7739,
+          "delta_wp": -0.0261,
+          "label": "J.Gibbs left guard to NYG 33 for -3 yards (A.Washington).",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "401873155535",
+          "qtr": 1,
+          "clock": "6:27",
+          "home_wp": 0.6916,
+          "delta_wp": -0.012,
+          "label": "(Shotgun) J.McCarthy pass short left to M.Nabers to NYG 48 for 10 yards (R.McCreary).  The",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "401873155660",
+          "qtr": 1,
+          "clock": "2:54",
+          "home_wp": 0.6683,
+          "delta_wp": 0.0091,
+          "label": "(Shotgun) J.McCarthy pass short right to C.Skattebo to DET 32 for 2 yards (B.Wagner).",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "401873155751",
+          "qtr": 1,
+          "clock": "1:21",
+          "home_wp": 0.7649,
+          "delta_wp": 0.0107,
+          "label": "J.Goff pass short right to A.St. Brown to DET 49 for 10 yards (J.Holland; D.Reader).",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "401873155892",
+          "qtr": 2,
+          "clock": "14:46",
+          "home_wp": 0.7099,
+          "delta_wp": -0.0003,
+          "label": "Official Timeout at 14:46.",
+          "is_critical": false
+        },
+        {
+          "step": 9,
+          "play_id": "4018731551057",
+          "qtr": 2,
+          "clock": "13:55",
+          "home_wp": 0.7296,
+          "delta_wp": -0.0168,
+          "label": "J.Stout punts 55 yards to DET 21, Center-B.Mann, fair catch by C.Wilson.",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731551181",
+          "qtr": 2,
+          "clock": "11:19",
+          "home_wp": 0.8419,
+          "delta_wp": 0.0432,
+          "label": "(Shotgun) J.Goff pass short middle to J.Gibbs for 4 yards, TOUCHDOWN [D.Reader]. J.Bates e",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731551302",
+          "qtr": 2,
+          "clock": "10:26",
+          "home_wp": 0.8584,
+          "delta_wp": 0.0041,
+          "label": "(Shotgun) J.McCarthy pass incomplete short left to I.Likely (B.Branch).",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731551399",
+          "qtr": 2,
+          "clock": "8:55",
+          "home_wp": 0.8398,
+          "delta_wp": -0.0002,
+          "label": "(Shotgun) J.Goff pass short right to J.Williams to DET 15 for 3 yards (B.Jamison-Travis).",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731551501",
+          "qtr": 2,
+          "clock": "6:58",
+          "home_wp": 0.8188,
+          "delta_wp": -0.0081,
+          "label": "(Shotgun) T.Tracy up the middle to NYG 48 for 6 yards (B.Branch; D.White).",
+          "is_critical": false
+        },
+        {
+          "step": 14,
+          "play_id": "4018731551635",
+          "qtr": 2,
+          "clock": "3:58",
+          "home_wp": 0.8575,
+          "delta_wp": 0.037,
+          "label": "(Shotgun) J.McCarthy pass incomplete short middle to I.Likely (D.Barnes, R.McCreary). ** I",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731551775",
+          "qtr": 2,
+          "clock": "2:00",
+          "home_wp": 0.9049,
+          "delta_wp": 0.0165,
+          "label": "(Shotgun) J.Goff pass short middle to J.Williams to NYG 20 for 15 yards (K.Black).",
+          "is_critical": false
+        },
+        {
+          "step": 16,
+          "play_id": "4018731551926",
+          "qtr": 2,
+          "clock": "0:33",
+          "home_wp": 0.9358,
+          "delta_wp": 0.0019,
+          "label": "(Shotgun) T.Tracy up the middle to NYG 35 for 2 yards (B.Branch; D.Barnes).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731552149",
+          "qtr": 3,
+          "clock": "14:55",
+          "home_wp": 0.9446,
+          "delta_wp": -0.0107,
+          "label": "J.Gibbs up the middle to DET 30 for -1 yards (A.Reese). ** Injury Update: DET-C.Hubbard ha",
+          "is_critical": false
+        },
+        {
+          "step": 18,
+          "play_id": "4018731552248",
+          "qtr": 3,
+          "clock": "13:50",
+          "home_wp": 0.9344,
+          "delta_wp": 0.0006,
+          "label": "(Shotgun) J.McCarthy pass short right to X.Gipson to NYG 38 for 3 yards (R.Ya-Sin). ** Inj",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731552373",
+          "qtr": 3,
+          "clock": "12:14",
+          "home_wp": 0.9514,
+          "delta_wp": 0.0071,
+          "label": "J.Goff pass short middle to J.Gibbs to DET 21 for 8 yards (M.Harrison).",
+          "is_critical": false
+        },
+        {
+          "step": 20,
+          "play_id": "4018731552493",
+          "qtr": 3,
+          "clock": "9:02",
+          "home_wp": 0.9596,
+          "delta_wp": 0.0094,
+          "label": "(Shotgun) J.Goff pass incomplete deep left to A.St. Brown (J.Holland). PENALTY on NYG-A.Re",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731552635",
+          "qtr": 3,
+          "clock": "6:34",
+          "home_wp": 0.957,
+          "delta_wp": 0.0045,
+          "label": "(Shotgun) PENALTY on NYG-B.Okoye, Encroachment, 5 yards, enforced at DET 40 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 22,
+          "play_id": "4018731552735",
+          "qtr": 3,
+          "clock": "4:45",
+          "home_wp": 0.9614,
+          "delta_wp": -0.0003,
+          "label": "C.Skattebo up the middle to NYG 13 for 3 yards (D.Wonnum).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731552838",
+          "qtr": 3,
+          "clock": "2:52",
+          "home_wp": 0.9582,
+          "delta_wp": -0.0105,
+          "label": "J.Goff pass short middle to S.Vaki to DET 43 for 8 yards (A.Reese) [A.Carter]. PENALTY on ",
+          "is_critical": false
+        },
+        {
+          "step": 24,
+          "play_id": "4018731553020",
+          "qtr": 3,
+          "clock": "0:23",
+          "home_wp": 0.9394,
+          "delta_wp": -0.0053,
+          "label": "(Shotgun) D.Singletary left end to DET 35 for 8 yards (R.McCreary).",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731553157",
+          "qtr": 4,
+          "clock": "14:48",
+          "home_wp": 0.8967,
+          "delta_wp": 0.0116,
+          "label": "J.Gibbs right tackle to DET 38 for 11 yards (K.Thibodeaux).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731553249",
+          "qtr": 4,
+          "clock": "12:32",
+          "home_wp": 0.9325,
+          "delta_wp": 0.018,
+          "label": "J.Gibbs right tackle to NYG 36 for 9 yards (J.Holland).",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731553271",
+          "qtr": 4,
+          "clock": "11:50",
+          "home_wp": 0.8319,
+          "delta_wp": -0.1006,
+          "label": "(Shotgun) J.Goff sacked at NYG 44 for -8 yards (A.Carter). FUMBLES (A.Carter) [A.Carter], ",
+          "is_critical": false
+        },
+        {
+          "step": 28,
+          "play_id": "4018731553402",
+          "qtr": 4,
+          "clock": "10:07",
+          "home_wp": 0.8426,
+          "delta_wp": 0.0312,
+          "label": "(Shotgun) J.McCarthy pass incomplete deep left to M.Fields (D.Reed).",
+          "is_critical": false
+        },
+        {
+          "step": 29,
+          "play_id": "4018731553515",
+          "qtr": 4,
+          "clock": "9:47",
+          "home_wp": 0.8344,
+          "delta_wp": 0.0453,
+          "label": "J.Goff pass short right to J.Williams pushed ob at DET 36 for 14 yards (C.Hood).",
+          "is_critical": false
+        },
+        {
+          "step": 30,
+          "play_id": "4018731553645",
+          "qtr": 4,
+          "clock": "6:47",
+          "home_wp": 0.887,
+          "delta_wp": -0.0034,
+          "label": "(Shotgun) J.Gibbs left tackle to NYG 29 for 3 yards (A.Reese; C.Hood).",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731553769",
+          "qtr": 4,
+          "clock": "3:10",
+          "home_wp": 0.9071,
+          "delta_wp": 0.0246,
+          "label": "J.Bates 37 yard field goal is GOOD, Center-H.Hatten, Holder-J.Fox.",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731553884",
+          "qtr": 4,
+          "clock": "1:54",
+          "home_wp": 0.9715,
+          "delta_wp": -0.0097,
+          "label": "J.Stout punts 60 yards to DET 23, Center-B.Mann. C.Wilson to DET 27 for 4 yards (J.Kelly).",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731554011",
+          "qtr": 4,
+          "clock": "1:26",
+          "home_wp": 0.9524,
+          "delta_wp": -0.0222,
+          "label": "(Shotgun) J.McCarthy pass short middle to I.Likely to NYG 18 for 8 yards (R.McCreary; D.Ba",
+          "is_critical": false
+        },
+        {
+          "step": 34,
+          "play_id": "4018731554139",
+          "qtr": 4,
+          "clock": "0:24",
+          "home_wp": 0.9861,
+          "delta_wp": -0.0129,
+          "label": "J.Winston pass short middle to I.Likely to NYG 37 for 21 yards (D.White).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731554201",
+          "qtr": 4,
+          "clock": "0:02",
+          "home_wp": 0.9986,
+          "delta_wp": 0.0,
+          "label": "(Shotgun) J.Winston pass incomplete deep middle (C.Clark).",
           "is_critical": false
         }
       ]
@@ -89938,66 +90359,6 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873155",
-      "week": 16,
-      "season_type": "REG",
-      "name": "New York Giants at Detroit Lions",
-      "short_name": "NYG @ DET",
-      "date": "2026-12-29T01:15Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/28 - 8:15 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "8",
-        "abbreviation": "DET",
-        "name": "Detroit Lions",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png"
-      },
-      "away_team": {
-        "id": "19",
-        "abbreviation": "NYG",
-        "name": "New York Giants",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873155/giants-lions",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873155",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873155"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
           "is_critical": false
         }
       ]
