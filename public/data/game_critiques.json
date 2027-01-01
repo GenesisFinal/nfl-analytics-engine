@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-31T16:03:59.200652+00:00",
+  "updated_at": "2027-01-01T16:27:37.115405+00:00",
   "season": 2026,
   "generation_mode": "deterministic_template",
-  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.4/100, EPA competitivo total de +139.44 (+0.315 EPA/jugada), WPA acumulado de +4.414, CPOE de +6.80% y Success Rate de 57.6%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 913 yardas brutas pero solo 711 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +16.37 a un EPA competitivo de +8.62 (WPA de +0.112, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 40.19.",
+  "executive_summary": "Auditoria cuantitativa temporada 2026 (excluyendo jugadas de 4to cuarto con WP < 5% o WP > 95%): El MVP Real es Brock Purdy (QB - SF) con Impact Score de 99.3/100, EPA competitivo total de +139.44 (+0.315 EPA/jugada), WPA acumulado de +4.414, CPOE de +6.80% y Success Rate de 57.6%. En contraste, el Estadistico Inflado es Trey McBride (TE - ARI), quien registra 913 yardas brutas pero solo 711 yardas en tiempo competitivo (202 yardas en minutos basura), pasando de un EPA bruto de +16.37 a un EPA competitivo de +8.62 (WPA de +0.112, CPOE de +0.00%) con un Indice de Inflacion Estadistica de 40.19.",
   "mvp_real": {
     "player_id": "00-0037834",
     "raw_opportunities": 491,
@@ -46,8 +46,8 @@
     "epa_per_dropback": 0.315,
     "epa_per_rush_and_rec": 0.0,
     "epa_per_target": 0.0,
-    "z_score": 2.3374,
-    "impact_score": 99.4,
+    "z_score": 2.2684,
+    "impact_score": 99.3,
     "garbage_time_plays": 48,
     "garbage_time_yards": 246.0,
     "epa_inflation_delta": -2.228,
@@ -68,7 +68,7 @@
     "contract_apy_m": 53.0,
     "contract_guaranteed_m": 100.0,
     "contract_cap_pct": 19.0,
-    "cap_roi_score": 75.6,
+    "cap_roi_score": 75.5,
     "cap_roi_tier": "Alto Retorno Cap",
     "success_rate_pct": 57.6,
     "rank": 1
@@ -141,7 +141,7 @@
     "cap_roi_score": 19.7,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 54.2,
-    "rank": 114
+    "rank": 111
   },
   "inflated_stat_leader": {
     "player_id": "00-0037744",
@@ -211,20 +211,20 @@
     "cap_roi_score": 19.7,
     "cap_roi_tier": "Contrato Pesado",
     "success_rate_pct": 54.2,
-    "rank": 114
+    "rank": 111
   },
   "critiques": [
     {
       "id": "mvp-real-00-0037834",
       "title": "MVP Real: Brock Purdy (SF)",
-      "subtitle": "Impact Score 99.4 - EPA +139.44 - WPA +4.414",
+      "subtitle": "Impact Score 99.3 - EPA +139.44 - WPA +4.414",
       "category": "MVP Real",
       "teams": [
         "SF"
       ],
-      "body": "Designacion de MVP Real: Brock Purdy (QB - SF) lidera el modelo de valoracion con Impact Score de 99.4/100 tras filtrar minutos basura. En situaciones competitivas genera +139.44 EPA total (+0.315 EPA/jugada), WPA de +4.414, CPOE de +6.80%, Success Rate de 57.6% y 3598 yardas netas competitivas.",
+      "body": "Designacion de MVP Real: Brock Purdy (QB - SF) lidera el modelo de valoracion con Impact Score de 99.3/100 tras filtrar minutos basura. En situaciones competitivas genera +139.44 EPA total (+0.315 EPA/jugada), WPA de +4.414, CPOE de +6.80%, Success Rate de 57.6% y 3598 yardas netas competitivas.",
       "metrics_cited": {
-        "impact_score": 99.4,
+        "impact_score": 99.3,
         "epa_total": 139.44,
         "epa_per_play": 0.315,
         "wpa_total": 4.414,
@@ -255,14 +255,14 @@
     {
       "id": "pos-leader-rb-00-0033280",
       "title": "Referente RB: Christian McCaffrey (SF)",
-      "subtitle": "Impact Score 98.6 - EPA/jugada +0.140 - WPA +1.295",
+      "subtitle": "Impact Score 98.4 - EPA/jugada +0.140 - WPA +1.295",
       "category": "Lider RB",
       "teams": [
         "SF"
       ],
-      "body": "Lider posicional RB: Christian McCaffrey (SF) registra Impact Score de 98.6/100 con EPA competitivo total de +34.76 (+0.140 EPA/oportunidad), WPA de +1.295, CPOE de +0.00%, YAC EPA de +31.42 y Success Rate de 48.8%.",
+      "body": "Lider posicional RB: Christian McCaffrey (SF) registra Impact Score de 98.4/100 con EPA competitivo total de +34.76 (+0.140 EPA/oportunidad), WPA de +1.295, CPOE de +0.00%, YAC EPA de +31.42 y Success Rate de 48.8%.",
       "metrics_cited": {
-        "impact_score": 98.6,
+        "impact_score": 98.4,
         "epa_total": 34.76,
         "epa_per_play": 0.14,
         "wpa_total": 1.295,
@@ -273,14 +273,14 @@
     {
       "id": "pos-leader-wr-00-0038543",
       "title": "Referente WR: Jaxon Smith-Njigba (SEA)",
-      "subtitle": "Impact Score 99.2 - EPA/jugada +0.603 - WPA +2.831",
+      "subtitle": "Impact Score 99.1 - EPA/jugada +0.603 - WPA +2.831",
       "category": "Lider WR",
       "teams": [
         "SEA"
       ],
-      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.2/100 con EPA competitivo total de +86.20 (+0.603 EPA/oportunidad), WPA de +2.831, CPOE de +0.00%, YAC EPA de -13.56 y Success Rate de 66.4%.",
+      "body": "Lider posicional WR: Jaxon Smith-Njigba (SEA) registra Impact Score de 99.1/100 con EPA competitivo total de +86.20 (+0.603 EPA/oportunidad), WPA de +2.831, CPOE de +0.00%, YAC EPA de -13.56 y Success Rate de 66.4%.",
       "metrics_cited": {
-        "impact_score": 99.2,
+        "impact_score": 99.1,
         "epa_total": 86.2,
         "epa_per_play": 0.603,
         "wpa_total": 2.831,
@@ -304,6 +304,22 @@
         "wpa_total": 1.486,
         "cpoe": 0.0,
         "yac_epa": 17.18
+      }
+    },
+    {
+      "id": "game-critique-401873156",
+      "title": "Auditoria de Partido: BAL 30 - CIN 37",
+      "subtitle": "WP Local 100.0% - Max |delta_wp| 0.431",
+      "category": "Partido",
+      "teams": [
+        "BAL",
+        "CIN"
+      ],
+      "body": "Marcador BAL 30 - CIN 37 (WP local: 100.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de +0.431 (|delta_wp| = 0.431, WPA equivalente +0.431): J.Brissett FUMBLES (Aborted) at CIN 29, touched at CIN 30, RECOVERED by CIN-D.Knight at CIN 31.",
+      "metrics_cited": {
+        "home_wp": 1.0,
+        "delta_wp": 0.431,
+        "critical_plays_count": 3
       }
     },
     {
@@ -384,22 +400,6 @@
         "home_wp": 0.5,
         "delta_wp": 0.0,
         "critical_plays_count": 0
-      }
-    },
-    {
-      "id": "game-critique-401873147",
-      "title": "Auditoria de Partido: WSH 17 - MIN 10",
-      "subtitle": "WP Local 50.0% - Max |delta_wp| 0.318",
-      "category": "Partido",
-      "teams": [
-        "WSH",
-        "MIN"
-      ],
-      "body": "Marcador WSH 17 - MIN 10 (WP local: 50.0%). Momento critico principal en Q4 con variacion de probabilidad de victoria delta_wp de -0.318 (|delta_wp| = 0.318, WPA equivalente -0.318): K.Cousins pass short middle intended for T.Hockenson INTERCEPTED by K.Chaisson (D.Ekuale) at WAS 0. K.Chaisson to WAS 2 for 2 yards (J.Addison).",
-      "metrics_cited": {
-        "home_wp": 0.5,
-        "delta_wp": -0.3179,
-        "critical_plays_count": 3
       }
     }
   ]
