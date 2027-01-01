@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:03:28.247452+00:00",
+  "updated_at": "2027-01-01T06:07:28.328129+00:00",
   "source": "ESPN JSON API",
   "season": 2026,
   "season_type": "REG",
@@ -25,9 +25,511 @@
     17
   ],
   "total_games": 256,
-  "completed_games": 240,
-  "hinge_games_count": 162,
+  "completed_games": 241,
+  "hinge_games_count": 163,
   "games": [
+    {
+      "event_id": "401873156",
+      "week": 17,
+      "season_type": "REG",
+      "name": "Baltimore Ravens at Cincinnati Bengals",
+      "short_name": "BAL @ CIN",
+      "date": "2027-01-01T01:15Z",
+      "status": {
+        "state": "post",
+        "detail": "Final/OT",
+        "period": 5,
+        "clock": "0:00",
+        "completed": true
+      },
+      "home_team": {
+        "id": "4",
+        "abbreviation": "CIN",
+        "name": "Cincinnati Bengals",
+        "score": 37,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+      },
+      "away_team": {
+        "id": "33",
+        "abbreviation": "BAL",
+        "name": "Baltimore Ravens",
+        "score": 30,
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
+      },
+      "win_probability": {
+        "home_wp": 1.0,
+        "away_wp": 0.0
+      },
+      "game_links": {
+        "summary": "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
+        "recap": "https://www.espn.com/nfl/recap?gameId=401873156",
+        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156"
+      },
+      "critical_moments": [
+        {
+          "play_id": "4018731564016",
+          "qtr": 4,
+          "clock": "1:00",
+          "description": "J.Brissett FUMBLES (Aborted) at CIN 29, touched at CIN 30, RECOVERED by CIN-D.Knight at CIN 31.",
+          "home_wp_before": 0.202,
+          "home_wp_after": 0.633,
+          "delta_wp": 0.431,
+          "abs_delta_wp": 0.431,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156",
+          "play_label": "Fumble: Jacoby Brissett / Demetrius Knight Jr",
+          "video_query": "Jacoby Brissett Demetrius Knight Jr fumble Ravens Bengals",
+          "video_query_v2": "Jacoby Brissett Demetrius Knight Jr fumble Ravens Bengals",
+          "video_url": "https://www.youtube.com/results?search_query=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Fumble: Jacoby Brissett / Demetrius Knight Jr (BAL @ CIN Q4)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&f=video"
+        },
+        {
+          "play_id": "4018731564445",
+          "qtr": 5,
+          "clock": "8:35",
+          "description": "(Shotgun) J.Burrow pass short right to J.Chase to BLT 10 for 31 yards (M.Starks).",
+          "home_wp_before": 0.5278,
+          "home_wp_after": 0.814,
+          "delta_wp": 0.2862,
+          "abs_delta_wp": 0.2862,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156",
+          "play_label": "Joe Burrow a Ja'Marr Chase (31 yds)",
+          "video_query": "Joe Burrow Ja'Marr Chase 31 yard catch Ravens Bengals",
+          "video_query_v2": "Joe Burrow Ja'Marr Chase 31 yard catch Ravens Bengals",
+          "video_url": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/80d7e6c4-af3f-4c07-98e0-b9b0394b352f/80d7e6c4-af3f-4c07-98e0-b9b0394b352f.mp4",
+          "video_source": "ESPN Video Oficial",
+          "video_title": "Joe Burrow connects with Ja'Marr Chase for a Bengals TD",
+          "has_direct_video": true,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Joe+Burrow+Ja%27Marr+Chase+31+yard+catch+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Joe+Burrow+Ja%27Marr+Chase+31+yard+catch+Ravens+Bengals&f=video"
+        },
+        {
+          "play_id": "4018731564213",
+          "qtr": 4,
+          "clock": "0:01",
+          "description": "(No Huddle) J.Burrow spiked the ball to stop the clock. The Replay Official reviewed the game clock ruling, and the play was Upheld. The ruling on the field stands.",
+          "home_wp_before": 0.7838,
+          "home_wp_after": 0.5052,
+          "delta_wp": -0.2786,
+          "abs_delta_wp": 0.2786,
+          "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156",
+          "play_label": "Jugada: Joe Burrow",
+          "video_query": "Joe Burrow run Ravens Bengals",
+          "video_query_v2": "Joe Burrow run Ravens Bengals",
+          "video_url": "https://www.youtube.com/results?search_query=Joe+Burrow+run+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+          "video_source": "Clip Puntual (<4m)",
+          "video_title": "Jugada Puntual: Jugada: Joe Burrow (BAL @ CIN Q4)",
+          "has_direct_video": false,
+          "youtube_search_url": "https://www.youtube.com/results?search_query=Joe+Burrow+run+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+          "x_video_url": "https://x.com/search?q=Joe+Burrow+run+Ravens+Bengals&f=video"
+        }
+      ],
+      "hinge_play": {
+        "play_id": "4018731564016",
+        "qtr": 4,
+        "clock": "1:00",
+        "description": "J.Brissett FUMBLES (Aborted) at CIN 29, touched at CIN 30, RECOVERED by CIN-D.Knight at CIN 31.",
+        "home_wp_before": 0.202,
+        "home_wp_after": 0.633,
+        "delta_wp": 0.431,
+        "abs_delta_wp": 0.431,
+        "espn_play_url": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156",
+        "play_label": "Fumble: Jacoby Brissett / Demetrius Knight Jr",
+        "video_query": "Jacoby Brissett Demetrius Knight Jr fumble Ravens Bengals",
+        "video_query_v2": "Jacoby Brissett Demetrius Knight Jr fumble Ravens Bengals",
+        "video_url": "https://www.youtube.com/results?search_query=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+        "video_source": "Clip Puntual (<4m)",
+        "video_title": "Jugada Puntual: Fumble: Jacoby Brissett / Demetrius Knight Jr (BAL @ CIN Q4)",
+        "has_direct_video": false,
+        "youtube_search_url": "https://www.youtube.com/results?search_query=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&sp=EgIYAQ%3D%3D",
+        "x_video_url": "https://x.com/search?q=Jacoby+Brissett+Demetrius+Knight+Jr+fumble+Ravens+Bengals&f=video",
+        "exceeds_threshold": true
+      },
+      "wp_timeline": [
+        {
+          "step": 0,
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.5,
+          "delta_wp": 0.0,
+          "label": "Kickoff",
+          "is_critical": false
+        },
+        {
+          "step": 1,
+          "play_id": "40187315640",
+          "qtr": 1,
+          "clock": "15:00",
+          "home_wp": 0.8157,
+          "delta_wp": -0.01,
+          "label": "E.McPherson kicks 61 yards from CIN 35 to BLT 4. D.Duvernay to BLT 24 for 20 yards (J.Gile",
+          "is_critical": false
+        },
+        {
+          "step": 2,
+          "play_id": "401873156706",
+          "qtr": 1,
+          "clock": "3:20",
+          "home_wp": 0.8965,
+          "delta_wp": -0.0023,
+          "label": "(Shotgun) J.Burrow pass short right to C.Brown to BLT 44 for 3 yards (K.Wallace).",
+          "is_critical": false
+        },
+        {
+          "step": 3,
+          "play_id": "4018731561434",
+          "qtr": 2,
+          "clock": "7:00",
+          "home_wp": 0.7544,
+          "delta_wp": 0.0085,
+          "label": "(Shotgun) J.Burrow pass short right to J.Chase to BLT 47 for 7 yards (N.Wiggins).",
+          "is_critical": false
+        },
+        {
+          "step": 4,
+          "play_id": "4018731562239",
+          "qtr": 3,
+          "clock": "13:35",
+          "home_wp": 0.7766,
+          "delta_wp": -0.0071,
+          "label": "S.Perine left guard to CIN 47 for 3 yards (E.Burke).",
+          "is_critical": false
+        },
+        {
+          "step": 5,
+          "play_id": "4018731562537",
+          "qtr": 3,
+          "clock": "8:16",
+          "home_wp": 0.7091,
+          "delta_wp": -0.0499,
+          "label": "J.Brissett pass deep left to Z.Flowers to CIN 22 for 24 yards (P.Jules).",
+          "is_critical": false
+        },
+        {
+          "step": 6,
+          "play_id": "4018731562562",
+          "qtr": 3,
+          "clock": "7:22",
+          "home_wp": 0.6058,
+          "delta_wp": -0.1033,
+          "label": "(Shotgun) J.Brissett pass short right to G.Larvadain for 22 yards, TOUCHDOWN. T.Loop extra",
+          "is_critical": false
+        },
+        {
+          "step": 7,
+          "play_id": "4018731562836",
+          "qtr": 3,
+          "clock": "3:37",
+          "home_wp": 0.6919,
+          "delta_wp": 0.0628,
+          "label": "(Shotgun) J.Burrow pass short right to T.Higgins pushed ob at BLT 21 for 9 yards (T.Tampa)",
+          "is_critical": false
+        },
+        {
+          "step": 8,
+          "play_id": "4018731562873",
+          "qtr": 3,
+          "clock": "3:01",
+          "home_wp": 0.5609,
+          "delta_wp": -0.131,
+          "label": "J.Burrow sacked at BLT 36 for -15 yards (E.Burke).",
+          "is_critical": true
+        },
+        {
+          "step": 9,
+          "play_id": "4018731562988",
+          "qtr": 3,
+          "clock": "1:21",
+          "home_wp": 0.5501,
+          "delta_wp": -0.0772,
+          "label": "(Shotgun) J.Brissett pass deep right to J.Cuevas to CIN 45 for 21 yards (D.Ivey). Penalty ",
+          "is_critical": false
+        },
+        {
+          "step": 10,
+          "play_id": "4018731563443",
+          "qtr": 4,
+          "clock": "9:23",
+          "home_wp": 0.4683,
+          "delta_wp": -0.0534,
+          "label": "(Shotgun) J.Burrow pass incomplete deep middle to T.Higgins.",
+          "is_critical": false
+        },
+        {
+          "step": 11,
+          "play_id": "4018731563466",
+          "qtr": 4,
+          "clock": "9:18",
+          "home_wp": 0.3519,
+          "delta_wp": -0.1164,
+          "label": "E.McPherson 50 yard field goal is No Good, Wide Right, Center-W.Wagner, Holder-R.Rehkow.",
+          "is_critical": false
+        },
+        {
+          "step": 12,
+          "play_id": "4018731563645",
+          "qtr": 4,
+          "clock": "5:32",
+          "home_wp": 0.2206,
+          "delta_wp": 0.02,
+          "label": "T.Loop kicks 62 yards from BLT 35 to CIN 3. D.Meyers to CIN 30 for 27 yards (J.Higgins; T.",
+          "is_critical": false
+        },
+        {
+          "step": 13,
+          "play_id": "4018731563675",
+          "qtr": 4,
+          "clock": "5:27",
+          "home_wp": 0.3553,
+          "delta_wp": 0.1347,
+          "label": "(Shotgun) J.Burrow pass deep left to J.Chase ran ob at BLT 23 for 47 yards.",
+          "is_critical": true
+        },
+        {
+          "step": 14,
+          "play_id": "4018731563705",
+          "qtr": 4,
+          "clock": "4:41",
+          "home_wp": 0.2666,
+          "delta_wp": -0.0887,
+          "label": "(Shotgun) PENALTY on CIN, Delay of Game, 5 yards, enforced at BLT 23 - No Play.",
+          "is_critical": false
+        },
+        {
+          "step": 15,
+          "play_id": "4018731563734",
+          "qtr": 4,
+          "clock": "4:41",
+          "home_wp": 0.4084,
+          "delta_wp": 0.1418,
+          "label": "(Shotgun) J.Burrow pass incomplete deep left to T.Higgins. PENALTY on BLT-T.Tampa, Defensi",
+          "is_critical": true
+        },
+        {
+          "step": 16,
+          "play_id": "4018731563793",
+          "qtr": 4,
+          "clock": "3:51",
+          "home_wp": 0.3686,
+          "delta_wp": -0.0597,
+          "label": "(Shotgun) S.Perine left guard to BLT 5 for 1 yard (N.Madubuike; Z.Young).",
+          "is_critical": false
+        },
+        {
+          "step": 17,
+          "play_id": "4018731563815",
+          "qtr": 4,
+          "clock": "3:00",
+          "home_wp": 0.5092,
+          "delta_wp": 0.1406,
+          "label": "(Shotgun) J.Burrow pass short middle to J.Chase for 5 yards, TOUCHDOWN. E.McPherson extra ",
+          "is_critical": true
+        },
+        {
+          "step": 18,
+          "play_id": "4018731563879",
+          "qtr": 4,
+          "clock": "2:55",
+          "home_wp": 0.5558,
+          "delta_wp": 0.0462,
+          "label": "D.Henry right end to BLT 27 for 2 yards (B.Mafe; D.Lawrence).",
+          "is_critical": false
+        },
+        {
+          "step": 19,
+          "play_id": "4018731563901",
+          "qtr": 4,
+          "clock": "2:20",
+          "home_wp": 0.406,
+          "delta_wp": -0.1498,
+          "label": "(Shotgun) J.Brissett pass short left to Z.Flowers to BLT 40 for 13 yards (R.Yeast).",
+          "is_critical": true
+        },
+        {
+          "step": 20,
+          "play_id": "4018731563926",
+          "qtr": 4,
+          "clock": "2:00",
+          "home_wp": 0.4234,
+          "delta_wp": 0.0485,
+          "label": "D.Henry right tackle to BLT 44 for 4 yards (M.Murphy; D.Lawrence).",
+          "is_critical": false
+        },
+        {
+          "step": 21,
+          "play_id": "4018731563955",
+          "qtr": 4,
+          "clock": "1:54",
+          "home_wp": 0.2638,
+          "delta_wp": -0.1633,
+          "label": "(Shotgun) J.Brissett pass short middle to J.Lane to CIN 39 for 17 yards (D.Turner; J.Battl",
+          "is_critical": true
+        },
+        {
+          "step": 22,
+          "play_id": "4018731563987",
+          "qtr": 4,
+          "clock": "1:45",
+          "home_wp": 0.202,
+          "delta_wp": -0.0374,
+          "label": "D.Henry right end to CIN 28 for 11 yards (B.Carter; R.Yeast).",
+          "is_critical": false
+        },
+        {
+          "step": 23,
+          "play_id": "4018731564016",
+          "qtr": 4,
+          "clock": "1:00",
+          "home_wp": 0.633,
+          "delta_wp": 0.431,
+          "label": "Fumble: Jacoby Brissett / Demetrius Knight Jr",
+          "is_critical": true
+        },
+        {
+          "step": 24,
+          "play_id": "4018731564043",
+          "qtr": 4,
+          "clock": "0:56",
+          "home_wp": 0.5325,
+          "delta_wp": -0.1005,
+          "label": "(Shotgun) J.Burrow pass deep right to T.Higgins to BLT 33 for 36 yards (T.Tampa). The Repl",
+          "is_critical": false
+        },
+        {
+          "step": 25,
+          "play_id": "4018731564108",
+          "qtr": 4,
+          "clock": "0:50",
+          "home_wp": 0.6479,
+          "delta_wp": 0.1154,
+          "label": "(Shotgun) J.Burrow pass short right to M.Gesicki to CIN 39 for 8 yards (R.Smith; T.Tampa).",
+          "is_critical": false
+        },
+        {
+          "step": 26,
+          "play_id": "4018731564133",
+          "qtr": 4,
+          "clock": "0:25",
+          "home_wp": 0.7277,
+          "delta_wp": 0.0798,
+          "label": "(No Huddle, Shotgun) J.Burrow pass short middle to J.Chase to BLT 49 for 12 yards (C.River",
+          "is_critical": false
+        },
+        {
+          "step": 27,
+          "play_id": "4018731564158",
+          "qtr": 4,
+          "clock": "0:11",
+          "home_wp": 0.557,
+          "delta_wp": -0.1707,
+          "label": "(No Huddle) J.Burrow spiked the ball to stop the clock.",
+          "is_critical": true
+        },
+        {
+          "step": 28,
+          "play_id": "4018731564181",
+          "qtr": 4,
+          "clock": "0:10",
+          "home_wp": 0.7838,
+          "delta_wp": 0.227,
+          "label": "(Shotgun) J.Burrow pass short middle to D.Sample to BLT 35 for 14 yards (K.Wallace).",
+          "is_critical": true
+        },
+        {
+          "step": 29,
+          "play_id": "4018731564213",
+          "qtr": 4,
+          "clock": "0:01",
+          "home_wp": 0.5052,
+          "delta_wp": -0.2786,
+          "label": "Jugada: Joe Burrow",
+          "is_critical": true
+        },
+        {
+          "step": 30,
+          "play_id": "4018731564301",
+          "qtr": 5,
+          "clock": "9:52",
+          "home_wp": 0.5266,
+          "delta_wp": -0.0492,
+          "label": "(Shotgun) J.Burrow pass incomplete deep middle to J.Chase. BLT-N.Wiggins was injured durin",
+          "is_critical": false
+        },
+        {
+          "step": 31,
+          "play_id": "4018731564336",
+          "qtr": 5,
+          "clock": "9:46",
+          "home_wp": 0.6312,
+          "delta_wp": 0.1046,
+          "label": "(Shotgun) J.Burrow pass short left to J.Chase ran ob at BLT 48 for 13 yards.",
+          "is_critical": false
+        },
+        {
+          "step": 32,
+          "play_id": "4018731564422",
+          "qtr": 5,
+          "clock": "8:39",
+          "home_wp": 0.5278,
+          "delta_wp": -0.0846,
+          "label": "(Shotgun) J.Burrow pass incomplete short left to M.Gesicki.",
+          "is_critical": false
+        },
+        {
+          "step": 33,
+          "play_id": "4018731564445",
+          "qtr": 5,
+          "clock": "8:35",
+          "home_wp": 0.814,
+          "delta_wp": 0.2862,
+          "label": "Joe Burrow a Ja'Marr Chase (31 yds)",
+          "is_critical": true
+        },
+        {
+          "step": 34,
+          "play_id": "4018731564477",
+          "qtr": 5,
+          "clock": "7:47",
+          "home_wp": 0.779,
+          "delta_wp": -0.035,
+          "label": "(Shotgun) J.Burrow pass short left to J.Chase to BLT 8 for 2 yards (C.Rivers).",
+          "is_critical": false
+        },
+        {
+          "step": 35,
+          "play_id": "4018731564502",
+          "qtr": 5,
+          "clock": "7:07",
+          "home_wp": 0.9073,
+          "delta_wp": 0.1283,
+          "label": "(Shotgun) J.Burrow pass short right to A.Iosivas for 8 yards, TOUCHDOWN. E.McPherson extra",
+          "is_critical": true
+        },
+        {
+          "step": 36,
+          "play_id": "4018731564620",
+          "qtr": 5,
+          "clock": "5:40",
+          "home_wp": 0.9012,
+          "delta_wp": 0.0136,
+          "label": "(Shotgun) J.Brissett pass incomplete short middle to Z.Flowers.",
+          "is_critical": false
+        },
+        {
+          "step": 37,
+          "play_id": "4018731564663",
+          "qtr": 5,
+          "clock": "4:50",
+          "home_wp": 1.0,
+          "delta_wp": 0.0323,
+          "label": "(Shotgun) J.Brissett sacked at BLT 26 for -12 yards (D.Lawrence).",
+          "is_critical": false
+        }
+      ]
+    },
     {
       "event_id": "401873140",
       "week": 16,
@@ -90360,66 +90862,6 @@
           "home_wp": 1.0,
           "delta_wp": 0.0914,
           "label": "Resultado Final",
-          "is_critical": false
-        }
-      ]
-    },
-    {
-      "event_id": "401873156",
-      "week": 17,
-      "season_type": "REG",
-      "name": "Baltimore Ravens at Cincinnati Bengals",
-      "short_name": "BAL @ CIN",
-      "date": "2027-01-01T01:15Z",
-      "status": {
-        "state": "pre",
-        "detail": "12/31 - 8:15 PM EST",
-        "period": 0,
-        "clock": "0:00",
-        "completed": false
-      },
-      "home_team": {
-        "id": "4",
-        "abbreviation": "CIN",
-        "name": "Cincinnati Bengals",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
-      },
-      "away_team": {
-        "id": "33",
-        "abbreviation": "BAL",
-        "name": "Baltimore Ravens",
-        "score": 0,
-        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png"
-      },
-      "win_probability": {
-        "home_wp": 0.5,
-        "away_wp": 0.5
-      },
-      "game_links": {
-        "summary": "https://www.espn.com/nfl/game/_/gameId/401873156/ravens-bengals",
-        "pbp": "https://www.espn.com/nfl/playbyplay/_/gameId/401873156",
-        "recap": "https://www.espn.com/nfl/recap?gameId=401873156"
-      },
-      "critical_moments": [],
-      "hinge_play": null,
-      "wp_timeline": [
-        {
-          "step": 0,
-          "qtr": 1,
-          "clock": "15:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Kickoff (Inicio 50/50)",
-          "is_critical": false
-        },
-        {
-          "step": 1,
-          "qtr": 4,
-          "clock": "0:00",
-          "home_wp": 0.5,
-          "delta_wp": 0.0,
-          "label": "Final del partido",
           "is_critical": false
         }
       ]
